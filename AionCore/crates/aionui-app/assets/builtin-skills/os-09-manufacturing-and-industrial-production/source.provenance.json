@@ -1,0 +1,16 @@
+{
+  "slug": "os-09-manufacturing-and-industrial-production",
+  "repo": "https://github.com/TuringWorks/civstack",
+  "source_path": "skills/09-manufacturing-and-industrial-production/SKILL.md",
+  "commit": "dce74595d8d9d33bf7a38e3714707e4c5d47e46f",
+  "raw_url": "https://raw.githubusercontent.com/TuringWorks/civstack/dce74595d8d9d33bf7a38e3714707e4c5d47e46f/skills/09-manufacturing-and-industrial-production/SKILL.md",
+  "source_sha256": "4940ec89e18e11ba4556d2b254a390298654c6dd4f0c68f5dd779245c46db031",
+  "packaged_skill_sha256": "5f51f9df8ede731a858b9e4936884014f9860d8858b7e5a0321a908360875bbd",
+  "imported_at": "2026-07-02T18:22:17.730Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "sha256": "d82166344c79ad466fe7c9e8ea9612c9b7ce3b81ea5b34f8db23c0f996277cc8"
+  },
+  "notes": []
+}

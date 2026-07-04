@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Part Modeling"
+  short_description: "Sketch, feature, and part automation"
+  default_prompt: "Use $solidworks-part-modeling to handle this SolidWorks task with real CAD validation."

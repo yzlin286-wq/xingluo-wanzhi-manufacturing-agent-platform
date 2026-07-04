@@ -1,0 +1,16 @@
+{
+  "slug": "controlplan",
+  "repo": "https://github.com/majiayu000/claude-skill-registry",
+  "source_path": "skills/data/Controlplan/SKILL.md",
+  "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+  "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/8271354d5dc55bdf9161be71af42c4a877f14554/skills/data/Controlplan/SKILL.md",
+  "source_sha256": "e586bfffc71a6a20412ec51bc4c2e5856b07b0b5b053727f0e05eccf1b4f0217",
+  "packaged_skill_sha256": "059ba3f392f829319df9869917edabb23cda078c3239276830739b2c1f79a282",
+  "imported_at": "2026-07-02T18:22:11.930Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+  },
+  "notes": []
+}

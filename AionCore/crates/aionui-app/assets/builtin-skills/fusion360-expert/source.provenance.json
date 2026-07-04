@@ -1,0 +1,18 @@
+{
+  "slug": "fusion360-expert",
+  "repo": "https://github.com/theneoai/awesome-skills",
+  "source_path": "skills/tool/cad/fusion360-expert/SKILL.md",
+  "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+  "raw_url": "https://raw.githubusercontent.com/theneoai/awesome-skills/61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd/skills/tool/cad/fusion360-expert/SKILL.md",
+  "source_sha256": "3a58d97f03ed91426851969c0fcb19ccc07b20ed6dab0c1a9198620296f10ca4",
+  "packaged_skill_sha256": "f4a97d3a3fdcbce941b8d1709e1780c7e76444e7a79ae0041c60659991f2fcf6",
+  "imported_at": "2026-07-02T18:21:52.883Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License with Attribution Requirement",
+    "sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+  },
+  "notes": [
+    "Uses the licensed upstream source instead of the VECTOR mirror, whose repository has no root license."
+  ]
+}

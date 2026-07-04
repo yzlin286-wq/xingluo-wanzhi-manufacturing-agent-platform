@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Assembly Mates"
+  short_description: "Assemblies, mates, and freedoms"
+  default_prompt: "Use $solidworks-assembly-mates to handle this SolidWorks task with real CAD validation."

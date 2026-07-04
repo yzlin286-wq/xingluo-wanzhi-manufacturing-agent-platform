@@ -1,0 +1,2287 @@
+{
+  "version": "xlwz-agent-runtime-v1",
+  "generated_at": "2026-07-04T03:37:55.304Z",
+  "source_due_diligence": "docs\\xlwz-builtins-due-diligence\\agent-index.json",
+  "status_counts_from_due_diligence": {
+    "pass": 9,
+    "partial": 37,
+    "blocked": 3
+  },
+  "expected_agent_count": 49,
+  "agent_count": 49,
+  "adapters": {
+    "grounded_research": {
+      "file": "grounded-research-adapter.md",
+      "schema": "grounding.schema.json",
+      "agents": [
+        "geo-visibility-agent",
+        "deep-research-agent",
+        "research-project-agent",
+        "knowledge-qa-agent"
+      ],
+      "sources": [
+        "https://developers.openai.com/api/docs/guides/tools-web-search",
+        "https://ai.google.dev/gemini-api/docs/google-search"
+      ]
+    },
+    "document_extraction": {
+      "file": "document-extraction-adapter.md",
+      "schema": "document-extraction.schema.json",
+      "agents": [
+        "invoice-organizer-agent",
+        "finance-tax-organizer-agent",
+        "contract-bid-agent",
+        "solution-proposal-agent"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0",
+        "https://docs.cloud.google.com/document-ai/docs/processors-list"
+      ]
+    },
+    "business_object_import": {
+      "file": "business-object-import.md",
+      "schema": "business-object.schema.json",
+      "agents": [
+        "dashboard-creator",
+        "boss-dashboard-agent",
+        "management-dashboard-agent",
+        "procurement-compare-agent",
+        "inquiry-rfq-agent",
+        "quotation-agent",
+        "bom-routing-agent",
+        "work-order-agent",
+        "production-scheduling-agent",
+        "manufacturing-ops-planner",
+        "inquiry-analysis-agent",
+        "drawing-quote-agent",
+        "dfm-cnc-review-agent"
+      ],
+      "sources": [
+        "local XLSX/CSV/JSON import only by default"
+      ]
+    },
+    "manufacturing_object": {
+      "file": "manufacturing-object-adapter.md",
+      "schema": "manufacturing-object.schema.json",
+      "agents": [
+        "inquiry-analysis-agent",
+        "quotation-agent",
+        "bom-routing-agent",
+        "work-order-agent",
+        "production-scheduling-agent",
+        "manufacturing-ops-planner",
+        "quality-apqp-agent",
+        "maintenance-reliability-agent",
+        "machine-tending-cell-agent",
+        "after-sales-service-agent"
+      ],
+      "sources": [
+        "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html",
+        "https://docs.frappe.io/erpnext/work-order"
+      ]
+    },
+    "solidworks_runtime": {
+      "file": "solidworks-runtime.md",
+      "schema": "solidworks-runtime.schema.json",
+      "agents": [
+        "solidworks-session-preflight",
+        "solidworks-general-automation",
+        "solidworks-part-modeling",
+        "solidworks-parametric-parts",
+        "solidworks-assembly-mates",
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-export-review",
+        "solidworks-motion-study",
+        "solidworks-threaded-holes",
+        "solidworks-cnc-fillet-chamfer",
+        "solidworks-vibecad-planner",
+        "solidworks-api-safety",
+        "sw-design-consultant"
+      ],
+      "sources": [
+        "https://help.solidworks.com/2026/english/api/sldworksapiprogguide/Welcome.htm",
+        "https://www.codestack.net/solidworks-tools/"
+      ]
+    }
+  },
+  "contracts": [
+    {
+      "agent_id": "word-creator",
+      "category": "office-productivity",
+      "archetype": "office",
+      "due_diligence_status": "pass",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [],
+      "eval_case_ids": [
+        "word-creator-case-1",
+        "word-creator-case-2",
+        "word-creator-case-3"
+      ]
+    },
+    {
+      "agent_id": "ppt-creator",
+      "category": "office-productivity",
+      "archetype": "office",
+      "due_diligence_status": "pass",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [],
+      "eval_case_ids": [
+        "ppt-creator-case-1",
+        "ppt-creator-case-2",
+        "ppt-creator-case-3"
+      ]
+    },
+    {
+      "agent_id": "excel-creator",
+      "category": "office-productivity",
+      "archetype": "office",
+      "due_diligence_status": "pass",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [],
+      "eval_case_ids": [
+        "excel-creator-case-1",
+        "excel-creator-case-2",
+        "excel-creator-case-3"
+      ]
+    },
+    {
+      "agent_id": "dashboard-creator",
+      "category": "business-dashboard",
+      "archetype": "dashboard",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import"
+      ],
+      "eval_case_ids": [
+        "dashboard-creator-case-1",
+        "dashboard-creator-case-2",
+        "dashboard-creator-case-3"
+      ]
+    },
+    {
+      "agent_id": "geo-visibility-agent",
+      "category": "research-growth",
+      "archetype": "research",
+      "due_diligence_status": "blocked",
+      "home_visible": true,
+      "roadmap_priority": "P0",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "grounded_citation_missing_or_unverifiable"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "grounded_research"
+      ],
+      "eval_case_ids": [
+        "geo-visibility-agent-case-1",
+        "geo-visibility-agent-case-2",
+        "geo-visibility-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "procurement-compare-agent",
+      "category": "procurement",
+      "archetype": "procurement",
+      "due_diligence_status": "pass",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import"
+      ],
+      "eval_case_ids": [
+        "procurement-compare-agent-case-1",
+        "procurement-compare-agent-case-2",
+        "procurement-compare-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "invoice-organizer-agent",
+      "category": "finance-docs",
+      "archetype": "finance",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "review_completed_not_formal_approval",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "source_span_or_confidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "document_extraction"
+      ],
+      "eval_case_ids": [
+        "invoice-organizer-agent-case-1",
+        "invoice-organizer-agent-case-2",
+        "invoice-organizer-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "finance-tax-organizer-agent",
+      "category": "finance-docs",
+      "archetype": "finance",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "review_completed_not_formal_approval",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "source_span_or_confidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "document_extraction"
+      ],
+      "eval_case_ids": [
+        "finance-tax-organizer-agent-case-1",
+        "finance-tax-organizer-agent-case-2",
+        "finance-tax-organizer-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "research-project-agent",
+      "category": "research-growth",
+      "archetype": "research",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "grounded_citation_missing_or_unverifiable"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "grounded_research"
+      ],
+      "eval_case_ids": [
+        "research-project-agent-case-1",
+        "research-project-agent-case-2",
+        "research-project-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "deep-research-agent",
+      "category": "research-growth",
+      "archetype": "research",
+      "due_diligence_status": "blocked",
+      "home_visible": true,
+      "roadmap_priority": "P0",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "grounded_citation_missing_or_unverifiable"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "grounded_research"
+      ],
+      "eval_case_ids": [
+        "deep-research-agent-case-1",
+        "deep-research-agent-case-2",
+        "deep-research-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "inquiry-analysis-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "inquiry-analysis-agent-case-1",
+        "inquiry-analysis-agent-case-2",
+        "inquiry-analysis-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "drawing-quote-agent",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "drawing-quote-agent-case-1",
+        "drawing-quote-agent-case-2",
+        "drawing-quote-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "cad-2d-3d-agent",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "pass",
+      "home_visible": true,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "cad-2d-3d-agent-case-1",
+        "cad-2d-3d-agent-case-2",
+        "cad-2d-3d-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "dfm-cnc-review-agent",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "dfm-cnc-review-agent-case-1",
+        "dfm-cnc-review-agent-case-2",
+        "dfm-cnc-review-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "contract-bid-agent",
+      "category": "contract-bid",
+      "archetype": "contract",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "review_completed_not_formal_approval",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "source_span_or_confidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "document_extraction"
+      ],
+      "eval_case_ids": [
+        "contract-bid-agent-case-1",
+        "contract-bid-agent-case-2",
+        "contract-bid-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "boss-dashboard-agent",
+      "category": "business-dashboard",
+      "archetype": "dashboard",
+      "due_diligence_status": "partial",
+      "home_visible": true,
+      "roadmap_priority": "P1",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import"
+      ],
+      "eval_case_ids": [
+        "boss-dashboard-agent-case-1",
+        "boss-dashboard-agent-case-2",
+        "boss-dashboard-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "manufacturing-cad-router",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "manufacturing-cad-router-case-1",
+        "manufacturing-cad-router-case-2",
+        "manufacturing-cad-router-case-3"
+      ]
+    },
+    {
+      "agent_id": "parametric-cad-workbench",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "pass",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "parametric-cad-workbench-case-1",
+        "parametric-cad-workbench-case-2",
+        "parametric-cad-workbench-case-3"
+      ]
+    },
+    {
+      "agent_id": "dfm-cnc-reviewer",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "dfm-cnc-reviewer-case-1",
+        "dfm-cnc-reviewer-case-2",
+        "dfm-cnc-reviewer-case-3"
+      ]
+    },
+    {
+      "agent_id": "commercial-cad-cam-advisor",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "commercial-cad-cam-advisor-case-1",
+        "commercial-cad-cam-advisor-case-2",
+        "commercial-cad-cam-advisor-case-3"
+      ]
+    },
+    {
+      "agent_id": "manufacturing-ops-planner",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "manufacturing-ops-planner-case-1",
+        "manufacturing-ops-planner-case-2",
+        "manufacturing-ops-planner-case-3"
+      ]
+    },
+    {
+      "agent_id": "quality-apqp-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "quality-apqp-agent-case-1",
+        "quality-apqp-agent-case-2",
+        "quality-apqp-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "maintenance-reliability-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "maintenance-reliability-agent-case-1",
+        "maintenance-reliability-agent-case-2",
+        "maintenance-reliability-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "machine-tending-cell-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "blocked",
+      "home_visible": false,
+      "roadmap_priority": "P0",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "manufacturing_object_missing_or_writeback_requested",
+          "robot_plc_safety_machine_data_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "machine-tending-cell-agent-case-1",
+        "machine-tending-cell-agent-case-2",
+        "machine-tending-cell-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "inquiry-rfq-agent",
+      "category": "procurement",
+      "archetype": "procurement",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import"
+      ],
+      "eval_case_ids": [
+        "inquiry-rfq-agent-case-1",
+        "inquiry-rfq-agent-case-2",
+        "inquiry-rfq-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "solution-proposal-agent",
+      "category": "contract-bid",
+      "archetype": "contract",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "review_completed_not_formal_approval",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "source_span_or_confidence_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "document_extraction"
+      ],
+      "eval_case_ids": [
+        "solution-proposal-agent-case-1",
+        "solution-proposal-agent-case-2",
+        "solution-proposal-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "quotation-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P2",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "quotation-agent-case-1",
+        "quotation-agent-case-2",
+        "quotation-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "bom-routing-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P2",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "bom-routing-agent-case-1",
+        "bom-routing-agent-case-2",
+        "bom-routing-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "work-order-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P2",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "work-order-agent-case-1",
+        "work-order-agent-case-2",
+        "work-order-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "production-scheduling-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P2",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import",
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "production-scheduling-agent-case-1",
+        "production-scheduling-agent-case-2",
+        "production-scheduling-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "drawing-document-agent",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "drawing-document-agent-case-1",
+        "drawing-document-agent-case-2",
+        "drawing-document-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "knowledge-qa-agent",
+      "category": "research-growth",
+      "archetype": "research",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "grounded_citation_missing_or_unverifiable"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "grounded_research"
+      ],
+      "eval_case_ids": [
+        "knowledge-qa-agent-case-1",
+        "knowledge-qa-agent-case-2",
+        "knowledge-qa-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "after-sales-service-agent",
+      "category": "manufacturing-ops",
+      "archetype": "manufacturing",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "manufacturing_object_missing_or_writeback_requested"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "manufacturing_object"
+      ],
+      "eval_case_ids": [
+        "after-sales-service-agent-case-1",
+        "after-sales-service-agent-case-2",
+        "after-sales-service-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "management-dashboard-agent",
+      "category": "business-dashboard",
+      "archetype": "dashboard",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "business_object_import_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "business_object_import"
+      ],
+      "eval_case_ids": [
+        "management-dashboard-agent-case-1",
+        "management-dashboard-agent-case-2",
+        "management-dashboard-agent-case-3"
+      ]
+    },
+    {
+      "agent_id": "cad-capability-router",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "cad-capability-router-case-1",
+        "cad-capability-router-case-2",
+        "cad-capability-router-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-session-preflight",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "pass",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-session-preflight-case-1",
+        "solidworks-session-preflight-case-2",
+        "solidworks-session-preflight-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-general-automation",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-general-automation-case-1",
+        "solidworks-general-automation-case-2",
+        "solidworks-general-automation-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-part-modeling",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-part-modeling-case-1",
+        "solidworks-part-modeling-case-2",
+        "solidworks-part-modeling-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-parametric-parts",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-parametric-parts-case-1",
+        "solidworks-parametric-parts-case-2",
+        "solidworks-parametric-parts-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-assembly-mates",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-assembly-mates-case-1",
+        "solidworks-assembly-mates-case-2",
+        "solidworks-assembly-mates-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-drawing-3d-to-2d",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-drawing-3d-to-2d-case-1",
+        "solidworks-drawing-3d-to-2d-case-2",
+        "solidworks-drawing-3d-to-2d-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-export-review",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-export-review-case-1",
+        "solidworks-export-review-case-2",
+        "solidworks-export-review-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-motion-study",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-motion-study-case-1",
+        "solidworks-motion-study-case-2",
+        "solidworks-motion-study-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-threaded-holes",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-threaded-holes-case-1",
+        "solidworks-threaded-holes-case-2",
+        "solidworks-threaded-holes-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-cnc-fillet-chamfer",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-cnc-fillet-chamfer-case-1",
+        "solidworks-cnc-fillet-chamfer-case-2",
+        "solidworks-cnc-fillet-chamfer-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-vibecad-planner",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-vibecad-planner-case-1",
+        "solidworks-vibecad-planner-case-2",
+        "solidworks-vibecad-planner-case-3"
+      ]
+    },
+    {
+      "agent_id": "solidworks-api-safety",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "pass",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "solidworks-api-safety-case-1",
+        "solidworks-api-safety-case-2",
+        "solidworks-api-safety-case-3"
+      ]
+    },
+    {
+      "agent_id": "sw-design-consultant",
+      "category": "solidworks-automation",
+      "archetype": "solidworks",
+      "due_diligence_status": "partial",
+      "home_visible": false,
+      "roadmap_priority": "P3",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "solidworks_com_unavailable_or_cleanup_unverified"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "solidworks_runtime"
+      ],
+      "eval_case_ids": [
+        "sw-design-consultant-case-1",
+        "sw-design-consultant-case-2",
+        "sw-design-consultant-case-3"
+      ]
+    },
+    {
+      "agent_id": "parametric-step-generator",
+      "category": "cad-manufacturing",
+      "archetype": "cad",
+      "due_diligence_status": "pass",
+      "home_visible": false,
+      "roadmap_priority": "P4",
+      "structured_json_required": true,
+      "output_contract": {
+        "schema_ref": "schemas/agent-evidence.schema.json",
+        "allowed_statuses": [
+          "blocked",
+          "missing",
+          "estimate_only",
+          "completed"
+        ],
+        "required_fields": [
+          "agent_id",
+          "status",
+          "pm_status",
+          "input_files",
+          "tool_calls",
+          "citations",
+          "artifacts",
+          "blocked_conditions"
+        ],
+        "artifact_policy": "Artifacts must be real files with exists=true and size_bytes>0 before a completed status is allowed."
+      },
+      "blocked_contract": {
+        "conditions": [
+          "input_files_missing_or_unreadable",
+          "required_tool_evidence_missing",
+          "cad_or_cost_artifact_missing"
+        ],
+        "missing_policy": "Return blocked or missing with these exact conditions; do not synthesize unavailable citations, OCR fields, prices, CAD files, ERP objects, or SolidWorks outputs."
+      },
+      "adapters_required": [
+        "cad_artifact_gate"
+      ],
+      "eval_case_ids": [
+        "parametric-step-generator-case-1",
+        "parametric-step-generator-case-2",
+        "parametric-step-generator-case-3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "agent_id": "procurement-compare-agent",
+  "display_name": "Procurement Compare Agent",
+  "display_name_zh": "采购比价智能体",
+  "category": "procurement",
+  "archetype": "procurement",
+  "manifest_rule_file": "rules/procurement-compare-agent.md",
+  "home_visible": true,
+  "status": "pass",
+  "score": 85,
+  "target_user": "Procurement manager, supply-chain lead, founder, or operations owner comparing supplier options.",
+  "paid_motivation": "Directly targets cost, lead time, terms, and supplier risk decisions.",
+  "real_cases": [
+    {
+      "title": "RFQ and supplier price workflow",
+      "organization_or_project": "Odoo Purchase",
+      "source_id": "odooRfq",
+      "evidence_url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/manage_deals/rfq.html",
+      "source_type": "official_doc",
+      "evidence_summary": "Official documentation shows RFQs for vendors with prices and delivery times.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "RFQ automation with productivity and savings metrics",
+      "organization_or_project": "Teric RFQ automation client",
+      "source_id": "tericRfqCase",
+      "evidence_url": "https://www.terictechnology.com/our-work/faster-quotes-smarter-wins/",
+      "source_type": "customer_case",
+      "evidence_summary": "Case study reports measurable quote-processing productivity and savings.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://aimultiple.com/ai-procurement"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/manage_deals/rfq.html"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/products/pricelist.html"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Fits local RFQ, quote, and spreadsheet comparison workflows; ERP synchronization stays out of scope.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Compare at least two real supplier quotes and produce a recommendation with evidence table.",
+    "blocked_when": [
+      "No ERP write-back or supplier portal integration by default.",
+      "No generated prices without real quotes."
+    ]
+  },
+  "capability_gaps": [
+    "No ERP write-back or supplier portal integration by default.",
+    "No generated prices without real quotes."
+  ],
+  "evidence_urls": [
+    "https://aimultiple.com/ai-procurement",
+    "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/manage_deals/rfq.html",
+    "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/products/pricelist.html",
+    "https://frappe.io/erpnext/open-source-procurement",
+    "https://github.com/openprocurement",
+    "https://github.com/topics/procurement",
+    "https://www.kavida.ai/use-cases/quote-comparison/",
+    "https://www.terictechnology.com/our-work/faster-quotes-smarter-wins/",
+    "https://spiralscout.com/blog/ai-manufacturing-rfq-automation"
+  ],
+  "evidence_source_ids": [
+    "aiProcurement",
+    "odooRfq",
+    "odooVendorPricelist",
+    "erpnextProcurement",
+    "openProcurement",
+    "githubProcurement",
+    "kavidaQuoteComparison",
+    "tericRfqCase",
+    "spiralRfq"
+  ],
+  "pm_decision": "PASS: procurement-compare-agent has real external usage evidence and a current local-platform path. It can be sold only with the stated input requirements and blocked conditions."
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Grounded Research Evidence",
+  "type": "object",
+  "required": [
+    "agent_id",
+    "provider",
+    "claims",
+    "citations"
+  ],
+  "properties": {
+    "agent_id": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string",
+      "enum": [
+        "openai_responses_web_search",
+        "gemini_grounding_google_search"
+      ]
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "citation_urls"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "citation_urls": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "title",
+          "claim_span"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "claim_span": {
+            "type": "string"
+          },
+          "supports_claim": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

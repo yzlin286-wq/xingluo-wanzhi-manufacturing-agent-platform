@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T10:50:17.780056+00:00",
+  "installer": "C:\\Users\\Vision\\Documents\\AionUI\\out\\XingluoWanzhi-2.1.27-windows-x64.exe",
+  "installer_size": 290311377,
+  "installer_sha256": "2FA16F25050F0EA24C0ADC7BF3116369820F76CA3EA70C91E44740EE56ED8DE9",
+  "installer_signed": false,
+  "install_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\installer-smoke-v04-final2\\XingluoWanzhi",
+  "install_exit_code": 0,
+  "user_data": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-v04-final2-20260703184617",
+  "backend_source": "local-cad-enabled-aioncore",
+  "bundled_aioncore_sha256": "4435E36FE86D2A5768DDDAE028852305CA9A8DD0D7467A47C734A0BDE1CD57F1",
+  "local_aioncore_sha256": "4435E36FE86D2A5768DDDAE028852305CA9A8DD0D7467A47C734A0BDE1CD57F1",
+  "backend_matches_local": true,
+  "provider_present": true,
+  "provider_rows": [
+    {
+      "id": "xlwz-default-openai",
+      "name": "星罗万智",
+      "enabled": 1
+    }
+  ],
+  "assistant_definition_count": 39,
+  "skill_count": 46,
+  "mcp_count": 4,
+  "cad_mcp_rows": [
+    {
+      "id": "builtin-cad-generator",
+      "name": "aionui-cad-generator",
+      "enabled": 0,
+      "builtin": 1
+    },
+    {
+      "id": "builtin-solidworks-cad",
+      "name": "aionui-solidworks-cad",
+      "enabled": 0,
+      "builtin": 1
+    }
+  ],
+  "missing_expected_assistants": [],
+  "assistant_i18n_question_mark_ids": [],
+  "warnings": [
+    "chrome-devtools MCP may report disabled/preflight warnings in smoke environments; it is disabled and not part of the manufacturing/CAD acceptance path.",
+    "Mac packaging was intentionally not performed for this Windows-only V0.4 goal."
+  ],
+  "blockers": []
+}

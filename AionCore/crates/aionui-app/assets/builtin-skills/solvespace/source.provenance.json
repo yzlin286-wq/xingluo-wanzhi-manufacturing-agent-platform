@@ -1,0 +1,16 @@
+{
+  "slug": "solvespace",
+  "repo": "https://github.com/znlgis/opengis-skills",
+  "source_path": "cad/solvespace/SKILL.md",
+  "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+  "raw_url": "https://raw.githubusercontent.com/znlgis/opengis-skills/68a528e15d27f8706afbcf5b8700248a8f3928ec/cad/solvespace/SKILL.md",
+  "source_sha256": "791068a57d2408b3849ab66ca5db2d8583a77d8c72eda45e644189cd2a1b78b0",
+  "packaged_skill_sha256": "ac82b51fabbe9f80fb0685b7ba67d3f666c1298ebc35b4da62625f9d57f97667",
+  "imported_at": "2026-07-02T18:21:44.786Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+  },
+  "notes": []
+}

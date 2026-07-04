@@ -1,0 +1,16 @@
+{
+  "slug": "odoo-manufacturing-advisor-v2",
+  "repo": "https://github.com/diegosouzapw/awesome-omni-skills",
+  "source_path": "skills/odoo-manufacturing-advisor-v2/SKILL.md",
+  "commit": "eb0888e610c027b5ac37daec092e64e83cd802a3",
+  "raw_url": "https://raw.githubusercontent.com/diegosouzapw/awesome-omni-skills/eb0888e610c027b5ac37daec092e64e83cd802a3/skills/odoo-manufacturing-advisor-v2/SKILL.md",
+  "source_sha256": "2d97df7d6b17bc75c0404bcd54a0c1fc5a91c75f0f49a1dc0ad270918625cfd4",
+  "packaged_skill_sha256": "a093fbe6fe1081af452cdbc2095a33c03009b05ad5c267b91bacbe2d00710a54",
+  "imported_at": "2026-07-02T18:22:05.225Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "3a472645cdbafc4388bb5fb973a8784a76837584cf5354df3fbd7b4565393204"
+  },
+  "notes": []
+}

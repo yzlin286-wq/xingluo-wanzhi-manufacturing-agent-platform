@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "google/or-tools;PyJobShop/PyJobShop",
+  "url": "https://github.com/google/or-tools;https://github.com/PyJobShop/PyJobShop",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/production-scheduling-agent.md",
+  "commit": "98c165af62df62b3056c2ee0fca66b24e79097cb;20d51abc40c11d32880898f038c4addc1e6e77c5",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "c64b7d7208acb21ccf90319625c5d63fb849fc1371f45bce384d4abf39cbcada",
+  "license": "Apache-2.0;MIT",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

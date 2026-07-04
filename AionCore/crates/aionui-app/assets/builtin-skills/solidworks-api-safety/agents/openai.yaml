@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks API Safety"
+  short_description: "COM signatures and API guardrails"
+  default_prompt: "Use $solidworks-api-safety to handle this SolidWorks task with real CAD validation."

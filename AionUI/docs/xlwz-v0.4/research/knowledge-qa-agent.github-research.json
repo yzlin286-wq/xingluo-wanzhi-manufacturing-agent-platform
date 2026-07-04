@@ -1,0 +1,47 @@
+{
+  "id": "knowledge-qa-agent",
+  "research_status": "pass",
+  "searched_at": "2026-07-03T07:13:39.142Z",
+  "queries": [
+    "enterprise RAG citations github",
+    "document QA source citations github",
+    "multimodal RAG framework github"
+  ],
+  "selected_repositories": [
+    {
+      "repo": "andresrodriguez55/knowledge-base",
+      "url": "https://github.com/andresrodriguez55/knowledge-base",
+      "commit": "e21c9a29257c12f19e2a013fe31866d681332b86",
+      "license": "Apache-2.0",
+      "stars": 6,
+      "last_activity": "2026-04-08",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    },
+    {
+      "repo": "hkuds/rag-anything",
+      "url": "https://github.com/HKUDS/RAG-Anything",
+      "commit": "32eef6ecc2cc9d84befe9fa042b0559b2a862901",
+      "license": "MIT",
+      "stars": 21893,
+      "last_activity": "2026-06-15",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    }
+  ],
+  "rejected_repositories": [],
+  "implementation_decision": "adapt",
+  "blockers": []
+}

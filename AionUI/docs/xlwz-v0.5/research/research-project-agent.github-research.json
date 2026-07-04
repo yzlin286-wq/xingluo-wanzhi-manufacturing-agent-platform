@@ -1,0 +1,26 @@
+{
+  "research_status": "pass",
+  "agent_id": "research-project-agent",
+  "selected_repositories": [
+    {
+      "repo": "ourresearch/openalex-docs",
+      "url": "https://github.com/ourresearch/openalex-docs",
+      "license": "MIT",
+      "usage": "reference_only",
+      "note": "Reference for scholarly metadata model only."
+    },
+    {
+      "repo": "Crossref/rest-api-doc",
+      "url": "https://github.com/Crossref/rest-api-doc",
+      "license": "CC0-1.0",
+      "usage": "reference_only",
+      "note": "Reference for bibliographic metadata workflow only."
+    }
+  ],
+  "copied_code": false,
+  "adapter_decision": "reference_only_for_v0.5",
+  "blocked_conditions": [
+    "license_or_provenance_missing_for_future_adapter",
+    "runtime_adapter_not_configured"
+  ]
+}

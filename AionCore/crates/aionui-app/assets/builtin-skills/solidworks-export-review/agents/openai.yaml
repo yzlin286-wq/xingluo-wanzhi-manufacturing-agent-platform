@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Export Review"
+  short_description: "Exports and visual review"
+  default_prompt: "Use $solidworks-export-review to handle this SolidWorks task with real CAD validation."

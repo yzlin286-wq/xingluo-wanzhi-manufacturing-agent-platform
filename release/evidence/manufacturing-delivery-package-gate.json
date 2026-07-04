@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T07:18:45.657Z",
+  "verification_type": "real_backend_unit_tests_with_temp_files",
+  "commands": [
+    "cargo test -p aionui-manufacturing"
+  ],
+  "covered_behaviors": [
+    "copies real registered project and evidence files",
+    "records sha256 and size for copied files",
+    "fails when registered source file is missing",
+    "includes business_objects in manifest/report path"
+  ],
+  "blockers": []
+}

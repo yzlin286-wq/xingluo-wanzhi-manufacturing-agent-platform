@@ -1,0 +1,18 @@
+{
+  "slug": "cnc-operator",
+  "repo": "https://github.com/theneoai/awesome-skills",
+  "source_path": "skills/persona/factory-worker/cnc-operator/SKILL.md",
+  "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+  "raw_url": "https://raw.githubusercontent.com/theneoai/awesome-skills/61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd/skills/persona/factory-worker/cnc-operator/SKILL.md",
+  "source_sha256": "f517509721fafcc021b37c5e6427e66d974f626b41a6d0b8ea7868af7438016a",
+  "packaged_skill_sha256": "e38cc39965c072866b752b4bedf4da90c5019f5d1928fd6dee1f3f7b6a584652",
+  "imported_at": "2026-07-02T18:21:54.466Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License with Attribution Requirement",
+    "sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+  },
+  "notes": [
+    "Uses the licensed upstream source instead of the VECTOR mirror, whose repository has no root license."
+  ]
+}

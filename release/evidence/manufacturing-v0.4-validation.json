@@ -1,0 +1,66 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T10:50:17.780056+00:00",
+  "installed_package": "C:\\Users\\Vision\\Documents\\AionUI\\out\\XingluoWanzhi-2.1.27-windows-x64.exe",
+  "installed_package_size": 290311377,
+  "installed_package_sha256": "2FA16F25050F0EA24C0ADC7BF3116369820F76CA3EA70C91E44740EE56ED8DE9",
+  "installed_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\installer-smoke-v04-final2\\XingluoWanzhi",
+  "install_user_data": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-v04-final2-20260703184617",
+  "backend_source": "local-cad-enabled-aioncore",
+  "bundled_aioncore_sha256": "4435E36FE86D2A5768DDDAE028852305CA9A8DD0D7467A47C734A0BDE1CD57F1",
+  "provider_present": true,
+  "tracked_secret_scan": "pass",
+  "assistant_definition_count": 39,
+  "skill_count": 46,
+  "manufacturing_agent_count": 22,
+  "missing_expected_assistants": [],
+  "assistant_i18n_question_mark_ids": [],
+  "cad_outputs": [
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.py",
+      "size": 4861
+    },
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.step",
+      "size": 791797
+    },
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.facts.json",
+      "size": 752
+    },
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.png",
+      "size": 96195
+    }
+  ],
+  "solidworks_outputs": [
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\solidworks-matrix-gate.json",
+      "status": "pass"
+    }
+  ],
+  "active_conversation_count": 0,
+  "gates": {
+    "github_research": "pass",
+    "agent_registry": "pass",
+    "business_objects": "pass",
+    "agent_dialogue": "pass",
+    "retrieval": "pass",
+    "delivery_package": "pass",
+    "cad_generator_source": "pass",
+    "cad_generator_installed": "pass",
+    "solidworks_matrix": "pass",
+    "install_validation": "pass"
+  },
+  "notes": [
+    "Installed smoke DB has zero business object rows because persistent sample project creation was not done in user-facing install; object/retrieval/delivery gates ran isolated.",
+    "Agent dialogue gate used real white-label provider calls with redacted endpoint/model/key; it did not claim UI conversation persistence.",
+    "Windows x64 only; Mac packaging was not performed.",
+    "The final package includes corrected zh-CN/zh-TW manufacturing workspace text and corrected zh-CN business-agent manifest i18n."
+  ],
+  "warnings": [
+    "chrome-devtools MCP may report disabled/preflight warnings in smoke environments; it is disabled and not part of the manufacturing/CAD acceptance path.",
+    "Mac packaging was intentionally not performed for this Windows-only V0.4 goal."
+  ],
+  "blockers": []
+}

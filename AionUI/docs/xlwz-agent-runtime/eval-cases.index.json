@@ -1,0 +1,12 @@
+{
+  "version": "xlwz-agent-evals-v1",
+  "generated_at": "2026-07-04T03:37:55.296Z",
+  "agent_count": 49,
+  "case_count": 147,
+  "cases_per_agent": 3,
+  "policy": {
+    "no_fake_success": true,
+    "real_execution_cases_are_acceptance_specs_not_claimed_passes": true,
+    "missing_and_blocked_are_valid_pm_results": true
+  }
+}

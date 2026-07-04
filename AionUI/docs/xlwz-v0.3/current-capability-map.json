@@ -1,0 +1,2110 @@
+{
+  "schema_version": "xlwz-v0.3-day0",
+  "generated_at": "2026-07-03",
+  "repositories": {
+    "AionUI": "C:\\Users\\Vision\\Documents\\AionUI",
+    "AionCore": "C:\\Users\\Vision\\Documents\\AionCore"
+  },
+  "counts": {
+    "runtime_builtin_skills": 46,
+    "source_skill_md_files": 49,
+    "source_manifest_assistants": 27,
+    "runtime_assistant_definitions": 29,
+    "homepage_assistants": 12,
+    "runtime_mcp_servers": 5
+  },
+  "source_evidence": {
+    "aionui_homepage_whitelist": "packages/desktop/src/renderer/pages/guid/hooks/useCustomAgentsLoader.ts",
+    "aionui_mcp_bootstrap": "packages/desktop/src/process/utils/runBackendMigrations.ts",
+    "aionui_provider_bootstrap": "packages/desktop/src/process/utils/whiteLabelProviderBootstrap.ts",
+    "aioncore_builtin_skills": "crates/aionui-app/assets/builtin-skills",
+    "aioncore_builtin_assistants": "crates/aionui-app/assets/builtin-assistants/assistants.json",
+    "aioncore_skill_materialize": "crates/aionui-extension/src/startup_materialize.rs",
+    "aioncore_aionrs_tool_injection": "crates/aionui-ai-agent/src/manager/aionrs/agent.rs",
+    "runtime_db": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-20260703-r5\\aionui\\aionui-backend.db"
+  },
+  "provider_summary": {
+    "count": 1,
+    "white_label_forced": true,
+    "sensitive_fields_recorded": false,
+    "note": "Provider id/name/capabilities were verified locally. Base URL, API key, and real model name are intentionally omitted from tracked docs."
+  },
+  "mcp_servers": [
+    {
+      "id": "builtin-cad-generator",
+      "name": "aionui-cad-generator",
+      "description": "Built-in parametric CAD generator. Generates real build123d/OpenCascade STEP artifacts and validation facts.",
+      "enabled": 0,
+      "builtin": 1,
+      "last_test_status": "disconnected"
+    },
+    {
+      "id": "builtin-solidworks-cad",
+      "name": "aionui-solidworks-cad",
+      "description": "Built-in SolidWorks CAD connector. Requires Windows, a running local SolidWorks COM session, and real referenced CAD files.",
+      "enabled": 0,
+      "builtin": 1,
+      "last_test_status": "disconnected"
+    },
+    {
+      "id": "mcp_019f24be-875c-7ee1-8492-e1a4665ee87c",
+      "name": "chrome-devtools",
+      "description": "Default MCP server: chrome-devtools",
+      "enabled": 0,
+      "builtin": 1,
+      "last_test_status": "connected"
+    },
+    {
+      "id": "mcp_019f24be-8763-7b92-a7c4-4b0b50cff73d",
+      "name": "aionui-image-generation",
+      "description": "Built-in image generation tool powered by AI models. Configure the model in Settings > Tools.",
+      "enabled": 0,
+      "builtin": 1,
+      "last_test_status": "disconnected"
+    },
+    {
+      "id": "mcp_019f24c1-7bed-7433-b1d1-09e71a657c63",
+      "name": "solidworks",
+      "description": "Real local SolidWorks automation MCP server for SolidWorks real gate.",
+      "enabled": 1,
+      "builtin": 0,
+      "last_test_status": "connected"
+    }
+  ],
+  "skills": [
+    {
+      "id": "automotivemanufacturing",
+      "runtime_row_id": "skill_019f24be-83b7-7fd2-89fa-34f37f86393f",
+      "name": "automotivemanufacturing",
+      "description": "Automotive manufacturing documentation guidance for IATF, APQP, PPAP, SOP, and inspections.",
+      "business_domain": "quality-apqp",
+      "knowledge_type": "quality system method guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/automotivemanufacturing/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/majiayu000/claude-skill-registry",
+        "path": "skills/data/automotivemanufacturing/SKILL.md",
+        "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+        "source_sha256": "04b8579e6e7bf1bf36750edd46d48001a52a87b5a2b9725e41f19a01f76030a6",
+        "packaged_skill_sha256": "3e2416b6ebb1b551584df4ffe521a113e91480192454688a398f6d7aed467209",
+        "license_file": "LICENSE",
+        "license_sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "cad-cam-assistant",
+      "runtime_row_id": "skill_019f24be-83ba-78c2-8338-ec1a1f256411",
+      "name": "cad-cam-assistant",
+      "description": "Manufacturing CAD/CAM assistant role with DFM, CAM, and human-review boundaries.",
+      "business_domain": "dfm-cnc-cam",
+      "knowledge_type": "manufacturing/CAM review guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/cad-cam-assistant/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/TuringWorks/civstack",
+        "path": "skills/09-manufacturing-and-industrial-production/roles/cad-cam-assistant/SKILL.md",
+        "commit": "dce74595d8d9d33bf7a38e3714707e4c5d47e46f",
+        "source_sha256": "75083abdb0e0b2ad8e56116a4f7034b359d53810202e21c65e760fa3ec5be7be",
+        "packaged_skill_sha256": "a3bc65fd6dcdc763da869261c25798be4832d41be62aacce4e2db74a2ac54304",
+        "license_file": "LICENSE",
+        "license_sha256": "d82166344c79ad466fe7c9e8ea9612c9b7ce3b81ea5b34f8db23c0f996277cc8"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "cad-skills",
+      "runtime_row_id": "skill_019f24be-83bc-73a0-af0d-73832f2c0a65",
+      "name": "cad-skills",
+      "description": "CAD skill hub covering geometry kernels, parametric CAD, and manufacturing CAD routing.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "knowledge guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/cad-skills/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/znlgis/opengis-skills",
+        "path": "cad/SKILL.md",
+        "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+        "source_sha256": "876d21aae35bf6466b946df8b4b5554e1145fc01607a316c70ed15233e0b3bac",
+        "packaged_skill_sha256": "55af3cd66888e77456abb438986f45de86a3a2c1dc13f017628f55d71ceb36a3",
+        "license_file": "LICENSE",
+        "license_sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "CadQuery",
+        "FreeCAD",
+        "OCCT/OpenCascade",
+        "Odoo MRP/MES",
+        "OpenSCAD",
+        "Robot / CNC cell hardware",
+        "SolveSpace"
+      ],
+      "real_gate_status": "not separately gated in Day 0 map",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "cadquery",
+      "runtime_row_id": "skill_019f24be-83bf-7352-ae76-dae039c91a4f",
+      "name": "cadquery",
+      "description": "CadQuery Python/OCCT parametric modeling and STEP/mesh export guidance.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "external CAD kernel/tool guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/cadquery/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/znlgis/opengis-skills",
+        "path": "cad/cadquery/SKILL.md",
+        "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+        "source_sha256": "7f57c9019732cea1a911c725f07f1ca924459df07c011e1946759b123d6b4f49",
+        "packaged_skill_sha256": "241573c46ad7109fa2c1b3d007124fa7751b5c6df8b6bcdeac31de1c2c661919",
+        "license_file": "LICENSE",
+        "license_sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "CadQuery",
+        "FreeCAD",
+        "OCCT/OpenCascade",
+        "Odoo MRP/MES",
+        "OpenSCAD",
+        "Robot / CNC cell hardware",
+        "SolveSpace"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "cnc-machining-checks",
+      "runtime_row_id": "skill_019f24be-83c1-78a2-ac36-ed784d70f8c3",
+      "name": "cnc-machining-checks",
+      "description": "CNC machining manufacturability checks for radii, deep pockets, walls, holes, and tool access.",
+      "business_domain": "dfm-cnc-cam",
+      "knowledge_type": "manufacturing/CAM review guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/cnc-machining-checks/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/cad-dev-skills/cad-dev-skills",
+        "path": "skills/dfm-manufacturing-checks/cnc-machining-checks.md",
+        "commit": "11c3b9dfaaba39590a02967357173c47b8c33bb4",
+        "source_sha256": "069742c56986d3f07c9601574bd7b37c3a6d55c919feb40ebc14943d46ea4edc",
+        "packaged_skill_sha256": "ebeab91f00940276a6070fc72c26c4e7e8e37581f36d938812ca232fae9304f7",
+        "license_file": "LICENSE",
+        "license_sha256": "b53e404835a6a62316ee13bab377b80556f23e56044be26660acfcc71ac8b796"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "cnc-operator",
+      "runtime_row_id": "skill_019f24be-83c4-7852-a101-b2942f4dfb5f",
+      "name": "cnc-operator",
+      "description": "CNC operator and machining setup guidance for G-code, tooling, fixtures, and first article checks.",
+      "business_domain": "machine-tending-and-production-cell",
+      "knowledge_type": "manufacturing/CAM review guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/cnc-operator/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/theneoai/awesome-skills",
+        "path": "skills/persona/factory-worker/cnc-operator/SKILL.md",
+        "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+        "source_sha256": "f517509721fafcc021b37c5e6427e66d974f626b41a6d0b8ea7868af7438016a",
+        "packaged_skill_sha256": "e38cc39965c072866b752b4bedf4da90c5019f5d1928fd6dee1f3f7b6a584652",
+        "license_file": "LICENSE",
+        "license_sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "controlplan",
+      "runtime_row_id": "skill_019f24be-83c6-73e1-9934-120ef7f7e1c1",
+      "name": "controlplan",
+      "description": "Control Plan guidance mapping PFMEA risks into inspection, frequency, and reaction plans.",
+      "business_domain": "quality-apqp",
+      "knowledge_type": "quality system method guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/controlplan/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/majiayu000/claude-skill-registry",
+        "path": "skills/data/Controlplan/SKILL.md",
+        "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+        "source_sha256": "e586bfffc71a6a20412ec51bc4c2e5856b07b0b5b053727f0e05eccf1b4f0217",
+        "packaged_skill_sha256": "059ba3f392f829319df9869917edabb23cda078c3239276830739b2c1f79a282",
+        "license_file": "LICENSE",
+        "license_sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "cron",
+      "runtime_row_id": "skill_019f24be-83c8-7371-af79-e8c8a4e0ee38",
+      "name": "cron",
+      "description": "Scheduled task management - create, query, update scheduled tasks to automatically execute operations at specified times.",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "internal automation helper",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/auto-inject/cron/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": false,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "not separately gated in Day 0 map",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "dfm-manufacturing-checks",
+      "runtime_row_id": "skill_019f24be-83cb-74a0-ace7-b01f62c2756c",
+      "name": "dfm-manufacturing-checks",
+      "description": "Manufacturing DFM checks grounded in geometry measurements and process thresholds.",
+      "business_domain": "dfm-cnc-cam",
+      "knowledge_type": "manufacturing/CAM review guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/dfm-manufacturing-checks/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/cad-dev-skills/cad-dev-skills",
+        "path": "skills/dfm-manufacturing-checks/SKILL.md",
+        "commit": "11c3b9dfaaba39590a02967357173c47b8c33bb4",
+        "source_sha256": "ffbdb3b620da3a4929bdcdb5abe156bc9855c1afecd1f30b889de4f207e2c611",
+        "packaged_skill_sha256": "a7fb45ff50ad8d6b916d138c5453c261c2ff4737d4ecfdf17ae0efee38dc1db8",
+        "license_file": "LICENSE",
+        "license_sha256": "b53e404835a6a62316ee13bab377b80556f23e56044be26660acfcc71ac8b796"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "freecad",
+      "runtime_row_id": "skill_019f24be-83cd-77c2-9d36-d4ec818f9c31",
+      "name": "freecad",
+      "description": "FreeCAD mechanical, BIM, CAM, FEM, and data-exchange workflow guidance.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "external CAD kernel/tool guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/freecad/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/znlgis/opengis-skills",
+        "path": "cad/freecad/SKILL.md",
+        "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+        "source_sha256": "635d612495915dc0e96add794c9558b0cf406f51508748b05fa739ab1dc09b1f",
+        "packaged_skill_sha256": "2904d5df4b7f97e791e4a47c0b5b87c1bb4183c33892348532e4b215805eb1d8",
+        "license_file": "LICENSE",
+        "license_sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "CadQuery",
+        "FreeCAD",
+        "OCCT/OpenCascade",
+        "Odoo MRP/MES",
+        "OpenSCAD",
+        "Robot / CNC cell hardware",
+        "SolveSpace"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "fusion360-expert",
+      "runtime_row_id": "skill_019f24be-83cf-7992-8204-c2c4aba24ce9",
+      "name": "fusion360-expert",
+      "description": "Fusion 360 CAD/CAM/CAE guidance with explicit external-tool availability boundaries.",
+      "business_domain": "commercial-cad-cam",
+      "knowledge_type": "manufacturing/CAM review guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/fusion360-expert/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/theneoai/awesome-skills",
+        "path": "skills/tool/cad/fusion360-expert/SKILL.md",
+        "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+        "source_sha256": "3a58d97f03ed91426851969c0fcb19ccc07b20ed6dab0c1a9198620296f10ca4",
+        "packaged_skill_sha256": "f4a97d3a3fdcbce941b8d1709e1780c7e76444e7a79ae0041c60659991f2fcf6",
+        "license_file": "LICENSE",
+        "license_sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+      },
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Fusion 360",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware",
+        "SolidWorks"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "maintenance-engineer",
+      "runtime_row_id": "skill_019f24be-83d2-7d03-9561-a94ceff03d42",
+      "name": "maintenance-engineer",
+      "description": "Maintenance engineering and reliability guidance for RCM, FMEA, CMMS/EAM, TPM, OEE, and PdM.",
+      "business_domain": "maintenance-reliability",
+      "knowledge_type": "manufacturing operations guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/maintenance-engineer/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/theneoai/awesome-skills",
+        "path": "skills/persona/manufacturing/maintenance-engineer/SKILL.md",
+        "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+        "source_sha256": "48c6c0a7e95665bd0b820b70dc5e84d8b44f5268b2fb95505d246ee1db568d38",
+        "packaged_skill_sha256": "ff51cc6acc047335fcc91a2173dc301c21e21d9b275ad17a50a510643b47f4a1",
+        "license_file": "LICENSE",
+        "license_sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "manufacturing-expert",
+      "runtime_row_id": "skill_019f24be-83d4-7780-b0fd-dd1c87d7c9cb",
+      "name": "manufacturing-expert",
+      "description": "General manufacturing expert guidance for MES, ERP, CAM, PLC, IIoT, and Industry 4.0.",
+      "business_domain": "manufacturing-operations",
+      "knowledge_type": "manufacturing operations guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/manufacturing-expert/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/personamanagmentlayer/pcl",
+        "path": "stdlib/domains/manufacturing-expert/SKILL.md",
+        "commit": "5d3e0058cf1872c5a808ae2a83ebac8a7ce0a553",
+        "source_sha256": "32e8c950e895fac71f91e626ed828464a4d8512efb10e51f95119fc2312e6670",
+        "packaged_skill_sha256": "eb4a8cae203893aef64b3c632179884e8e8462d86e51c214f8a36e62a5b7212a",
+        "license_file": "LICENSE",
+        "license_sha256": "3eccb711c3f58bc047f463cb2748dc92078edfebf0236530fec8786aa60a63b5"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "msa",
+      "runtime_row_id": "skill_019f24be-83d7-7ea1-b0d6-de063ef80f59",
+      "name": "msa",
+      "description": "MSA and Gage R&R guidance for variable and attribute measurement systems.",
+      "business_domain": "quality-apqp",
+      "knowledge_type": "quality system method guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/msa/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/majiayu000/claude-skill-registry",
+        "path": "skills/data/Msa/SKILL.md",
+        "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+        "source_sha256": "11e117db476c24e8c25ca99703851939ba2de25b8764f1cb87b66e19f7d5f3c9",
+        "packaged_skill_sha256": "83f3099a6cf8cef28c90abb2f33439a938a8931332cdac006e10b6c8ed109050",
+        "license_file": "LICENSE",
+        "license_sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "occt",
+      "runtime_row_id": "skill_019f24be-83d9-7b62-88b9-f1f71a253e43",
+      "name": "occt",
+      "description": "OpenCascade geometry kernel guidance for BRep, STEP/IGES, and CAD engine work.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "external CAD kernel/tool guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/occt/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/znlgis/opengis-skills",
+        "path": "cad/occt/SKILL.md",
+        "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+        "source_sha256": "41d95d382aeb59d0d8565778bbc129e25c5b9c4231a6f7958cac244f1b02f3b0",
+        "packaged_skill_sha256": "4f6b67539c75338c098c58a7d0c32199fd66daa8595d943013d471511de86c38",
+        "license_file": "LICENSE",
+        "license_sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "CadQuery",
+        "FreeCAD",
+        "OCCT/OpenCascade",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware",
+        "SolveSpace"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "odoo-manufacturing-advisor-v2",
+      "runtime_row_id": "skill_019f24be-83db-7ec1-918d-728a0eb83ba7",
+      "name": "odoo-manufacturing-advisor-v2",
+      "description": "Odoo MRP manufacturing module advisory for BoM, work centers, routings, and production orders.",
+      "business_domain": "manufacturing-operations",
+      "knowledge_type": "manufacturing operations guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/odoo-manufacturing-advisor-v2/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/diegosouzapw/awesome-omni-skills",
+        "path": "skills/odoo-manufacturing-advisor-v2/SKILL.md",
+        "commit": "eb0888e610c027b5ac37daec092e64e83cd802a3",
+        "source_sha256": "2d97df7d6b17bc75c0404bcd54a0c1fc5a91c75f0f49a1dc0ad270918625cfd4",
+        "packaged_skill_sha256": "a093fbe6fe1081af452cdbc2095a33c03009b05ad5c267b91bacbe2d00710a54",
+        "license_file": "LICENSE",
+        "license_sha256": "3a472645cdbafc4388bb5fb973a8784a76837584cf5354df3fbd7b4565393204"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "officecli",
+      "runtime_row_id": "skill_019f24be-83de-71b2-a00d-ec40e417a659",
+      "name": "officecli",
+      "description": "Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. Use when the user wants to create, inspect, check formatting, find issues, add charts, or modify Office documents.",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "office artifact execution",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/auto-inject/officecli/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "available: Office execution skill; V0.3 manufacturing gate not applicable",
+      "consulting_or_review_only": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "officecli-data-dashboard",
+      "runtime_row_id": "skill_019f24be-83e0-7b43-9050-873c3736a60a",
+      "name": "officecli-data-dashboard",
+      "description": "Use this skill to build a multi-element Excel dashboard — Dashboard sheet on open, multiple formula-driven KPI cards, multiple charts, sparklines, and conditional formatting — from CSV or tabular input. Trigger on: 'dashboard', 'KPI dashboard', 'analytics dashboard', 'executive dashboard', 'metrics dashboard', 'CSV to dashboard', 'data visualization'. Output is a single .xlsx. Scene-layer on officecli-xlsx: inherits every xlsx hard rule. DO NOT invoke for: a single budget tracker / one-sheet CSV-with-formatting (use xlsx), a weekly report with ≤ 1 chart and < 10 rows (use xlsx).",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "office artifact execution",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/officecli-data-dashboard/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "available: Office execution skill; V0.3 manufacturing gate not applicable",
+      "consulting_or_review_only": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "officecli-docx",
+      "runtime_row_id": "skill_019f24be-83e3-7373-aaed-0843b5a5d31c",
+      "name": "officecli-docx",
+      "description": "Use this skill any time a .docx file is involved -- as input, output, or both. This includes: creating Word documents, reports, letters, memos, or proposals; reading, parsing, or extracting text from any .docx file; editing, modifying, or updating existing documents; working with templates, tracked changes, comments, headers/footers, or tables of contents. Trigger whenever the user mentions 'Word doc', 'document', 'report', 'letter', 'memo', or references a .docx filename.",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "office artifact execution",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/officecli-docx/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "available: Office execution skill; V0.3 manufacturing gate not applicable",
+      "consulting_or_review_only": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "officecli-pptx",
+      "runtime_row_id": "skill_019f24be-83e5-7e02-8e2f-5eda63dd3326",
+      "name": "officecli-pptx",
+      "description": "Use this skill any time a .pptx file is involved -- as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file; editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates, layouts, speaker notes, or comments. Trigger whenever the user mentions 'deck', 'slides', 'presentation', 'pitch', or references a .pptx filename.",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "office artifact execution",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/officecli-pptx/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "available: Office execution skill; V0.3 manufacturing gate not applicable",
+      "consulting_or_review_only": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "officecli-xlsx",
+      "runtime_row_id": "skill_019f24be-83e8-7940-b700-b594e5b7124b",
+      "name": "officecli-xlsx",
+      "description": "Use this skill any time a .xlsx file is involved -- as input, output, or both. This includes: creating spreadsheets, financial models, dashboards, or trackers; reading, parsing, or extracting data from any .xlsx file; editing, modifying, or updating existing workbooks; working with formulas, charts, pivot tables, or templates; importing CSV/TSV data into Excel format. Trigger whenever the user mentions 'spreadsheet', 'workbook', 'Excel', 'financial model', 'tracker', 'dashboard', or references a .xlsx/.csv filename.",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "office artifact execution",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/officecli-xlsx/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "available: Office execution skill; V0.3 manufacturing gate not applicable",
+      "consulting_or_review_only": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "openscad",
+      "runtime_row_id": "skill_019f24be-83ea-7401-9857-09a44907ec7b",
+      "name": "openscad",
+      "description": "OpenSCAD script-based CSG modeling guidance for parameterized parts and STL workflows.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "external CAD kernel/tool guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/openscad/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/znlgis/opengis-skills",
+        "path": "cad/openscad/SKILL.md",
+        "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+        "source_sha256": "4167bfbb00d5973f2675eb16f117d7a697d2a02a683b8a25059af1be941270d3",
+        "packaged_skill_sha256": "298f5720d389a3a4dc56dd07fc446a6109bdf512e1d7b585ab8ce712ab5b4c57",
+        "license_file": "LICENSE",
+        "license_sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "CadQuery",
+        "FreeCAD",
+        "Odoo MRP/MES",
+        "OpenSCAD",
+        "Robot / CNC cell hardware",
+        "SolveSpace"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "os-09-manufacturing-and-industrial-production",
+      "runtime_row_id": "skill_019f24be-83ed-7bd3-af2a-67a8c4ad6ce0",
+      "name": "os-09-manufacturing-and-industrial-production",
+      "description": "Manufacturing and industrial production orchestration skill for roles, robots, safety, and operations.",
+      "business_domain": "machine-tending-and-production-cell",
+      "knowledge_type": "manufacturing operations guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/os-09-manufacturing-and-industrial-production/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/TuringWorks/civstack",
+        "path": "skills/09-manufacturing-and-industrial-production/SKILL.md",
+        "commit": "dce74595d8d9d33bf7a38e3714707e4c5d47e46f",
+        "source_sha256": "4940ec89e18e11ba4556d2b254a390298654c6dd4f0c68f5dd779245c46db031",
+        "packaged_skill_sha256": "5f51f9df8ede731a858b9e4936884014f9860d8858b7e5a0321a908360875bbd",
+        "license_file": "LICENSE",
+        "license_sha256": "d82166344c79ad466fe7c9e8ea9612c9b7ce3b81ea5b34f8db23c0f996277cc8"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "parametric-cad",
+      "runtime_row_id": "skill_019f24be-83ef-7611-a23b-bef5c2c171cc",
+      "name": "parametric-cad",
+      "description": "Use for real parametric CAD generation through the built-in aionui-cad-generator MCP server.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "real parametric STEP generation via MCP",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/parametric-cad/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "OCCT/OpenCascade"
+      ],
+      "real_gate_status": "pass: CAD generator real gate wrote non-empty Python, STEP, facts JSON, and PNG preview",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "pfmea",
+      "runtime_row_id": "skill_019f24be-83f1-7cf3-974d-69d2db5550a4",
+      "name": "pfmea",
+      "description": "PFMEA guidance using AIAG-VDA seven-step analysis, AP/RPN, risks, and controls.",
+      "business_domain": "quality-apqp",
+      "knowledge_type": "quality system method guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/pfmea/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/majiayu000/claude-skill-registry",
+        "path": "skills/data/Pfmea/SKILL.md",
+        "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+        "source_sha256": "eee825ada57bb0dbe361252f9c16efc59373b45ba2fc974a2e44ecd63b7ef97d",
+        "packaged_skill_sha256": "145573cd5e7471a323c10242da0d9d7167e7f538acc4d86605004c499c2c1e86",
+        "license_file": "LICENSE",
+        "license_sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "production-scheduling",
+      "runtime_row_id": "skill_019f24be-83f4-7fa3-9c18-71ddb566be59",
+      "name": "production-scheduling",
+      "description": "Production scheduling, bottleneck, line balancing, changeover, and disruption response guidance.",
+      "business_domain": "manufacturing-operations",
+      "knowledge_type": "manufacturing operations guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/production-scheduling/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/diegosouzapw/awesome-omni-skills",
+        "path": "skills/production-scheduling/SKILL.md",
+        "commit": "eb0888e610c027b5ac37daec092e64e83cd802a3",
+        "source_sha256": "35b15e90b56575648aed6d782170ecd5fb2971ed3d21b701894dba4b7405e196",
+        "packaged_skill_sha256": "fb3626d83f226418dbb8752efd26614c473abbfad9c22d8f68b1ea844bb820ef",
+        "license_file": "LICENSE",
+        "license_sha256": "3a472645cdbafc4388bb5fb973a8784a76837584cf5354df3fbd7b4565393204"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "robot-09-machine-tending-robot",
+      "runtime_row_id": "skill_019f24be-83f6-77d0-94f2-1ab92d16585b",
+      "name": "robot-09-machine-tending-robot",
+      "description": "Machine tending robot guidance for CNC, injection, stamping, loading, unloading, and safety boundaries.",
+      "business_domain": "machine-tending-and-production-cell",
+      "knowledge_type": "manufacturing operations guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/robot-09-machine-tending-robot/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/TuringWorks/civstack",
+        "path": "skills/09-manufacturing-and-industrial-production/robots/machine-tending-robot/SKILL.md",
+        "commit": "dce74595d8d9d33bf7a38e3714707e4c5d47e46f",
+        "source_sha256": "286ef7dd5156bd345850ae525ac244a5ba7201e07b680adb31b89be18fe6ecdd",
+        "packaged_skill_sha256": "65478f41883ca8a9311f5e0dff79d1077f728c81ffed85f8453fe016438ce7a2",
+        "license_file": "LICENSE",
+        "license_sha256": "d82166344c79ad466fe7c9e8ea9612c9b7ce3b81ea5b34f8db23c0f996277cc8"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "skill-creator",
+      "runtime_row_id": "skill_019f24be-83f8-78f3-a544-b328f542d630",
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "business_domain": "office-or-internal",
+      "knowledge_type": "internal automation helper",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/auto-inject/skill-creator/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "Odoo MRP/MES"
+      ],
+      "real_gate_status": "not separately gated in Day 0 map",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-3d-to-2d",
+      "runtime_row_id": "skill_019f24be-8407-71b1-8158-491ba0adb896",
+      "name": "solidworks-3d-to-2d",
+      "description": "Operate local Windows SolidWorks through real COM automation and convert 3D CAD models into validated GB/metric 2D drawings. Use when the user asks Codex to control SolidWorks, work with SW/SolidWorks files, create or modify 3D CAD, convert SLDPRT/SLDASM/STEP/STP/IGES into SLDDRW/PDF/DXF/DWG outputs, generate drawing previews, validate model-to-drawing results, configure the SolidWorks MCP server, or troubleshoot real SolidWorks automation without mock or fallback execution.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-3d-to-2d/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-api-safety",
+      "runtime_row_id": "skill_019f24be-8409-78b1-8045-b2f30f544056",
+      "name": "solidworks-api-safety",
+      "description": "SolidWorks API safety and COM guardrails. Use when adding or diagnosing unwrapped SolidWorks API calls, long-parameter methods, VARIANT/by-ref values, unit conversion, Chinese/English plane names, macro guardrails, official API lookup, and preventing guessed COM signatures from entering real CAD execution.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-api-safety/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "Odoo MRP/MES",
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-assembly-mates",
+      "runtime_row_id": "skill_019f24be-840b-7e52-9f59-50f7588c5c4a",
+      "name": "solidworks-assembly-mates",
+      "description": "SolidWorks assembly automation. Use for SLDASM creation, adding components, fixing or floating parts, coincident/distance/concentric/gear-like mate planning, component resolution, mechanical freedom checks, and validating that assemblies are real and interactive in SolidWorks.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-assembly-mates/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-automation",
+      "runtime_row_id": "skill_019f24be-840e-7fd0-94ef-b55947d13c2d",
+      "name": "solidworks-automation",
+      "description": "SolidWorks CAD 自动化技能，可通过 Python COM 接口与 OpenClaw / Codex / Claude 协作控制 Windows 上运行的 SolidWorks，用于零件建模、装配体、工程图、钣金、焊件、仿真、文件导出、自定义属性、设计表与配置管理；当用户提到 SolidWorks、SW、OpenClaw、龙虾、3D 建模、CAD、零件、装配、工程图、钣金、焊件、导出 STEP/STL/PDF、BOM、设计表或 FEA 仿真等需求时使用。",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-automation/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-cnc-fillet-chamfer",
+      "runtime_row_id": "skill_019f24be-8410-7ac1-b6e8-d658fe9135cd",
+      "name": "solidworks-cnc-fillet-chamfer",
+      "description": "SolidWorks CNC fillet and chamfer automation. Use for machined aluminum mounts, brackets, connector blocks, shells, mounting plates, many fillets/chamfers, stable edge selection, countersinks, pockets, slots, STEP export, and preview review.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-cnc-fillet-chamfer/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "Odoo MRP/MES",
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-drawing-3d-to-2d",
+      "runtime_row_id": "skill_019f24be-8413-7cd2-bb09-a954b210d31f",
+      "name": "solidworks-drawing-3d-to-2d",
+      "description": "SolidWorks 3D-to-2D drawing conversion. Use for converting SLDPRT, SLDASM, STEP, STP, IGES, or IGS into validated GB/metric SLDDRW, PDF, DXF, DWG-like outputs, drawing previews, view placement, sheet templates, and no-fallback engineering drawing checks.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-drawing-3d-to-2d/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-expert",
+      "runtime_row_id": "skill_019f24be-8415-71d2-a358-0f68ac04d72a",
+      "name": "solidworks-expert",
+      "description": "SolidWorks expert guidance for parts, assemblies, drawings, sheet metal, simulation, and export.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "knowledge guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-expert/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/theneoai/awesome-skills",
+        "path": "skills/tool/cad/solidworks-expert/SKILL.md",
+        "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+        "source_sha256": "a10e96c7642ef95056aca9d04df75655ba65e58d79612f2cad7c814bb44f2c27",
+        "packaged_skill_sha256": "6e49cfa0a09e94a97023ce77980a12288945d3e13d3a95e890384ad3401b8821",
+        "license_file": "LICENSE",
+        "license_sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+      },
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Fusion 360",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware",
+        "SolidWorks"
+      ],
+      "real_gate_status": "not separately gated in Day 0 map",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-export-review",
+      "runtime_row_id": "skill_019f24be-8417-74f2-9a6a-03f2e1bc3943",
+      "name": "solidworks-export-review",
+      "description": "SolidWorks export and review automation. Use for exporting active documents to STEP, STL, IGES, Parasolid, PDF, DXF, BMP previews, generating multi-view review reports, checking non-empty outputs, and verifying model/drawing results after CAD work.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-export-review/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-motion-study",
+      "runtime_row_id": "skill_019f24be-841a-7440-bee9-b6a703231e96",
+      "name": "solidworks-motion-study",
+      "description": "SolidWorks Motion Study automation. Use for motion studies, rotary motors, moving assemblies, hinges, shafts, impellers, mechanical motion validation, Motion typelib checks, and distinguishing real SolidWorks mates/motors from fake scripted animation.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-motion-study/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-parametric-parts",
+      "runtime_row_id": "skill_019f24be-841c-7671-a719-0a3ca2d4206f",
+      "name": "solidworks-parametric-parts",
+      "description": "SolidWorks parameter-driven part generation. Use for bolts, plates, brackets, shafts, families of parts, equation-driven dimensions, design-table-like variants, reusable parameter dictionaries, and structured template execution that still uses real SolidWorks COM and review validation.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-parametric-parts/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-part-modeling",
+      "runtime_row_id": "skill_019f24be-841f-79d3-9a52-3bebf5c155c3",
+      "name": "solidworks-part-modeling",
+      "description": "SolidWorks part modeling through real Python COM wrappers. Use for sketches, planes, extrudes, cuts, revolves, bosses, holes, patterns, shells, colors, materials, base parts, machined blocks, brackets, housings, and any SLDPRT creation or modification that must be validated in real SolidWorks.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-part-modeling/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "Odoo MRP/MES",
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-session-mcp",
+      "runtime_row_id": "skill_019f24be-8421-7ac2-81fa-e2330fa44cce",
+      "name": "solidworks-session-mcp",
+      "description": "SolidWorks Windows session and MCP operations. Use for SolidWorks COM preflight, Python dependency checks, live connection checks, AION MCP registration, MCP tool health, document cleanup policy, job-owned document handling, and troubleshooting local SolidWorks automation before modeling or exporting.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-session-mcp/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-skill-matrix",
+      "runtime_row_id": "skill_019f24be-8424-7e51-81fd-fc0e6dc4fd72",
+      "name": "solidworks-skill-matrix",
+      "description": "SolidWorks skill matrix index for AION built-in agents. Use when the user asks for SolidWorks/SW/SolarWord skill routing, capability selection, AION built-in SolidWorks skills, source audit, MCP setup, no-fallback CAD execution rules, or choosing the right specialized SolidWorks skill for modeling, assemblies, drawings, export, review, Motion, threaded holes, CNC fillets/chamfers, VibeCAD planning, or API safety.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-skill-matrix/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-threaded-holes",
+      "runtime_row_id": "skill_019f24be-8426-75a2-9483-98f36470d5a3",
+      "name": "solidworks-threaded-holes",
+      "description": "SolidWorks threaded hole automation. Use for M3/M4/M5/M6/M8/M10/M12 tapped holes, pilot holes, blind or through holes, chamfered hole mouths, explicit helical swept-cut internal threads, ThreadFeatureData features, and validating thread-hole manufacturing semantics in real SolidWorks.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-threaded-holes/SKILL.md",
+      "alternate_skill_md_paths": [
+        "crates/aionui-app/assets/builtin-skills/solidworks-automation/subskills/solidworks-threaded-holes/SKILL.md"
+      ],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-vibecad-planner",
+      "runtime_row_id": "skill_019f24be-8429-7d63-b7b9-683009388531",
+      "name": "solidworks-vibecad-planner",
+      "description": "SolidWorks VibeCAD planning. Use for turning natural-language mechanical design briefs into structured parameter plans, manufacturing-rule checks, execution outlines, review gates, and routing to real SolidWorks execution skills without claiming CAD success from a plan alone.",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solidworks-vibecad-planner/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "Odoo MRP/MES",
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solvespace",
+      "runtime_row_id": "skill_019f24be-842b-7570-b45e-d566859a7a3b",
+      "name": "solvespace",
+      "description": "SolveSpace lightweight constraint-based 2D/3D CAD guidance.",
+      "business_domain": "parametric-cad",
+      "knowledge_type": "external CAD kernel/tool guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/solvespace/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/znlgis/opengis-skills",
+        "path": "cad/solvespace/SKILL.md",
+        "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+        "source_sha256": "791068a57d2408b3849ab66ca5db2d8583a77d8c72eda45e644189cd2a1b78b0",
+        "packaged_skill_sha256": "ac82b51fabbe9f80fb0685b7ba67d3f666c1298ebc35b4da62625f9d57f97667",
+        "license_file": "LICENSE",
+        "license_sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "CMMS/EAM",
+        "CadQuery",
+        "FreeCAD",
+        "OCCT/OpenCascade",
+        "Odoo MRP/MES",
+        "OpenSCAD",
+        "Robot / CNC cell hardware",
+        "SolveSpace"
+      ],
+      "real_gate_status": "hard-block for live execution unless the external tool/system is installed and configured",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "spc",
+      "runtime_row_id": "skill_019f24be-842d-77e2-b8a4-42008c6c76ef",
+      "name": "spc",
+      "description": "SPC guidance for control charts, Western Electric/Nelson rules, and capability studies.",
+      "business_domain": "quality-apqp",
+      "knowledge_type": "quality system method guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/spc/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": true,
+      "provenance": {
+        "repo": "https://github.com/majiayu000/claude-skill-registry",
+        "path": "skills/data/Spc/SKILL.md",
+        "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+        "source_sha256": "e2d37cd118f60e17d9ed33e90678d6c23859758b783eb10fddda73ab13eb9a2d",
+        "packaged_skill_sha256": "b9e5380721f90654a1549d1c04585347e54795d9f347aab73257435537368a81",
+        "license_file": "LICENSE",
+        "license_sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+      },
+      "requires_cad": true,
+      "requires_solidworks": false,
+      "requires_python_build123d_opencascade": false,
+      "external_systems": [
+        "CMMS/EAM",
+        "Odoo MRP/MES",
+        "Robot / CNC cell hardware"
+      ],
+      "real_gate_status": "knowledge/review skill: requires real LLM; external-system or CAD-file claims require provided facts or a blocker",
+      "consulting_or_review_only": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "sw-designer",
+      "runtime_row_id": "skill_019f24be-8430-71f0-920b-670312d68e51",
+      "name": "sw-designer",
+      "description": "SW设计狮——结合IMA知识库\"SW设计狮\"(10篇)和\"SW教程合集\"(45个教程)双知识库的SolidWorks专业设计指导skill。专注参数化设计、自动化建模、批量零件设计、性能优化、设计规范与最佳实践。",
+      "business_domain": "solidworks-cad",
+      "knowledge_type": "real SolidWorks COM automation and guidance",
+      "source": "builtin",
+      "enabled": true,
+      "skill_md": "crates/aionui-app/assets/builtin-skills/sw-designer/SKILL.md",
+      "alternate_skill_md_paths": [],
+      "provenance_present": false,
+      "provenance": null,
+      "requires_cad": true,
+      "requires_solidworks": true,
+      "requires_python_build123d_opencascade": true,
+      "external_systems": [
+        "SolidWorks"
+      ],
+      "real_gate_status": "pass: SolidWorks matrix real gate covers live COM, 16 MCP tools, Motion, 3D-to-2D, export, threaded holes, cleanup",
+      "consulting_or_review_only": false,
+      "needs_admin_config": false
+    }
+  ],
+  "assistants": [
+    {
+      "id": "cad-capability-router",
+      "source": "builtin",
+      "name": "CAD Capability Router",
+      "description": "Routes manufacturing CAD requests to the correct SolidWorks or parametric CAD workflow with strict real-execution gates.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-skill-matrix",
+        "solidworks-api-safety",
+        "solidworks-automation",
+        "parametric-cad"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/cad-capability-router.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "commercial-cad-cam-advisor",
+      "source": "builtin",
+      "name": "Commercial CAD/CAM Advisor",
+      "description": "Advises on SolidWorks, Fusion 360, CAD/CAM workflows, API safety, and manufacturable modeling strategies.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-expert",
+        "fusion360-expert",
+        "cad-cam-assistant",
+        "solidworks-api-safety",
+        "sw-designer"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/commercial-cad-cam-advisor.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "dashboard-creator",
+      "source": "builtin",
+      "name": "Dashboard Creator",
+      "description": "Turn CSV or tabular data into polished Excel dashboards with KPI cards, charts linked to live data, sparklines, and conditional formatting. Automatically scales complexity to dataset size — from quick summaries to full analytics panels.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "officecli-data-dashboard"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/dashboard-creator.{locale}.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "dfm-cnc-reviewer",
+      "source": "builtin",
+      "name": "DFM CNC Reviewer",
+      "description": "Reviews CAD geometry for manufacturability, CNC constraints, export evidence, fillets, chamfers, holes, and process thresholds.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "dfm-manufacturing-checks",
+        "cnc-machining-checks",
+        "cnc-operator",
+        "solidworks-cnc-fillet-chamfer",
+        "solidworks-export-review"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/dfm-cnc-reviewer.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "excel-creator",
+      "source": "builtin",
+      "name": "Excel Creator",
+      "description": "Create, edit, and analyze professional Excel spreadsheets with officecli. Financial models, dashboards, trackers, and data analysis.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "officecli-xlsx"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/excel-creator.{locale}.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "machine-tending-cell-agent",
+      "source": "builtin",
+      "name": "Machine Tending Cell Agent",
+      "description": "Plans machine tending cells, CNC operator handoffs, robot boundaries, safety locks, first article checks, and unattended-shift constraints.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "os-09-manufacturing-and-industrial-production",
+        "robot-09-machine-tending-robot",
+        "cnc-operator",
+        "cad-cam-assistant"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/machine-tending-cell-agent.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "maintenance-reliability-agent",
+      "source": "builtin",
+      "name": "Maintenance Reliability Agent",
+      "description": "Plans maintenance, reliability, TPM, RCM, FMEA, PdM, CMMS/EAM, OEE, MTBF, and MTTR workflows.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "maintenance-engineer",
+        "manufacturing-expert"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/maintenance-reliability-agent.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "manufacturing-cad-router",
+      "source": "builtin",
+      "name": "Manufacturing CAD Router",
+      "description": "Routes manufacturing and CAD requests to the right office, CAD, SolidWorks, DFM, or operations workflow with strict no-fallback execution boundaries.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "cad-skills",
+        "cad-cam-assistant",
+        "manufacturing-expert",
+        "solidworks-skill-matrix",
+        "parametric-cad"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/manufacturing-cad-router.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "manufacturing-ops-planner",
+      "source": "builtin",
+      "name": "Manufacturing Ops Planner",
+      "description": "Plans manufacturing operations, production schedules, Odoo MRP workflows, bottlenecks, work centers, BoM, and routing decisions.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "production-scheduling",
+        "odoo-manufacturing-advisor-v2"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/manufacturing-ops-planner.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "parametric-cad-workbench",
+      "source": "builtin",
+      "name": "Parametric CAD Workbench",
+      "description": "Builds and reviews parametric CAD workflows across FreeCAD, CadQuery, OpenSCAD, OCCT, SolveSpace, and the packaged STEP generator.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "freecad",
+        "cadquery",
+        "openscad",
+        "occt",
+        "solvespace",
+        "parametric-cad"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-cad-generator"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/parametric-cad-workbench.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": true
+    },
+    {
+      "id": "parametric-step-generator",
+      "source": "builtin",
+      "name": "Parametric STEP Generator",
+      "description": "Generates real build123d/OpenCascade STEP files, validation facts JSON, and PNG previews through the CAD generator MCP.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "parametric-cad"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-cad-generator"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/parametric-step-generator.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "ppt-creator",
+      "source": "builtin",
+      "name": "PPT Creator",
+      "description": "Create, edit, and analyze professional PowerPoint presentations with officecli. Bold designs, varied layouts, and visual impact.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "officecli-pptx"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/ppt-creator.{locale}.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "quality-apqp-agent",
+      "source": "builtin",
+      "name": "Quality APQP Agent",
+      "description": "Connects PFMEA, Control Plan, MSA, SPC, APQP, PPAP, IATF, and automotive manufacturing quality workflows.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "automotivemanufacturing",
+        "pfmea",
+        "controlplan",
+        "msa",
+        "spc"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/quality-apqp-agent.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "solidworks-api-safety",
+      "source": "builtin",
+      "name": "SolidWorks API Safety",
+      "description": "Audits SolidWorks API operations for COM safety, reference integrity, cleanup ownership, and no-fallback execution.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-api-safety",
+        "solidworks-session-mcp"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-api-safety.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-assembly-mates",
+      "source": "builtin",
+      "name": "SolidWorks Assembly Mates",
+      "description": "Creates and validates SolidWorks assemblies, mate relationships, imported parts, and reference-aware workflows.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-assembly-mates",
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-assembly-mates.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-cnc-fillet-chamfer",
+      "source": "builtin",
+      "name": "SolidWorks CNC Fillet Chamfer",
+      "description": "Applies CNC-focused fillets, chamfers, pockets, manufacturability checks, STEP exports, and previews.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-cnc-fillet-chamfer",
+        "solidworks-part-modeling",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-cnc-fillet-chamfer.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-drawing-3d-to-2d",
+      "source": "builtin",
+      "name": "SolidWorks 3D to 2D Drawing",
+      "description": "Converts SLDPRT/SLDASM/STEP/IGES models into validated SolidWorks drawings and 2D exports.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-3d-to-2d",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-drawing-3d-to-2d.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-export-review",
+      "source": "builtin",
+      "name": "SolidWorks Export Review",
+      "description": "Exports and validates CAD deliverables across PDF, DXF, STEP, STL, IGES, Parasolid, and review evidence.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-export-review",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-export-review.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-general-automation",
+      "source": "builtin",
+      "name": "SolidWorks General Automation",
+      "description": "Runs real SolidWorks COM automation for parts, assemblies, drawings, properties, exports, and cleanup-aware workflows.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-general-automation.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-motion-study",
+      "source": "builtin",
+      "name": "SolidWorks Motion Study",
+      "description": "Creates and verifies real SolidWorks motion studies, motors, movement checks, and cleanup evidence.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-motion-study",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-motion-study.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-parametric-parts",
+      "source": "builtin",
+      "name": "SolidWorks Parametric Parts",
+      "description": "Builds dimension-driven SolidWorks parts with parameters, configurations, and repeatable regeneration checks.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-parametric-parts",
+        "solidworks-part-modeling",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-parametric-parts.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-part-modeling",
+      "source": "builtin",
+      "name": "SolidWorks Part Modeling",
+      "description": "Creates and modifies validated SolidWorks part models from manufacturing requirements.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-part-modeling",
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-part-modeling.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-session-preflight",
+      "source": "builtin",
+      "name": "SolidWorks Session Preflight",
+      "description": "Checks the local Windows SolidWorks COM session, active document state, and tool readiness before CAD automation.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-session-mcp",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-session-preflight.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-threaded-holes",
+      "source": "builtin",
+      "name": "SolidWorks Threaded Holes",
+      "description": "Creates validated M3/M6/M12 threaded holes, tapped holes, cosmetic threads, and STEP review artifacts.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-threaded-holes",
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-threaded-holes.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "solidworks-vibecad-planner",
+      "source": "builtin",
+      "name": "SolidWorks VibeCAD Planner",
+      "description": "Turns natural language manufacturing requests into structured SolidWorks execution plans and validation gates.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "solidworks-vibecad-planner",
+        "solidworks-api-safety",
+        "solidworks-automation"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/solidworks-vibecad-planner.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "sw-design-consultant",
+      "source": "builtin",
+      "name": "SW Design Consultant",
+      "description": "Provides SolidWorks design guidance from the SW designer knowledge base and routes executable tasks to real tools.",
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "sw-designer",
+        "solidworks-vibecad-planner",
+        "solidworks-api-safety"
+      ],
+      "default_mcps_mode": "fixed",
+      "fixed_mcp": [
+        "builtin-solidworks-cad"
+      ],
+      "manifest_present": true,
+      "rule_file": "rules/sw-design-consultant.md",
+      "suitable_for_normal_users": false,
+      "needs_admin_config": true
+    },
+    {
+      "id": "word-creator",
+      "source": "builtin",
+      "name": "Word Creator",
+      "description": "Create, edit, and analyze professional Word documents with officecli. Reports, proposals, letters, memos, and more.",
+      "homepage_shown": true,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [
+        "officecli-docx"
+      ],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": true,
+      "rule_file": "rules/word-creator.{locale}.md",
+      "suitable_for_normal_users": true,
+      "needs_admin_config": false
+    },
+    {
+      "id": "bare:632f31d2",
+      "source": "generated",
+      "name": "Aion CLI",
+      "description": null,
+      "homepage_shown": false,
+      "agent_id": "632f31d2",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": false,
+      "rule_file": null,
+      "suitable_for_normal_users": false,
+      "needs_admin_config": false
+    },
+    {
+      "id": "bare:8e1acf31",
+      "source": "generated",
+      "name": "Codex CLI",
+      "description": null,
+      "homepage_shown": false,
+      "agent_id": "8e1acf31",
+      "model_policy": "auto; forced white-label provider in packaged XLWZ build; sensitive model/base/key omitted",
+      "default_skills_mode": "fixed",
+      "enabled_skills": [],
+      "default_mcps_mode": "auto",
+      "fixed_mcp": [],
+      "manifest_present": false,
+      "rule_file": null,
+      "suitable_for_normal_users": false,
+      "needs_admin_config": false
+    }
+  ],
+  "homepage_order": [
+    "word-creator",
+    "ppt-creator",
+    "excel-creator",
+    "dashboard-creator",
+    "manufacturing-cad-router",
+    "parametric-cad-workbench",
+    "dfm-cnc-reviewer",
+    "commercial-cad-cam-advisor",
+    "manufacturing-ops-planner",
+    "quality-apqp-agent",
+    "maintenance-reliability-agent",
+    "machine-tending-cell-agent"
+  ],
+  "validation_evidence": {
+    "solidworks_matrix": {
+      "available": true,
+      "status": "pass",
+      "gates": {
+        "static_and_package_candidate": "pass",
+        "aion_builtin_materialize_mcp_list": "pass",
+        "mcp_16_tools_real_calls_motion": "pass",
+        "skill_parametric_parts": "pass",
+        "skill_drawing_3d_to_2d_sldprt_sldasm_step": "pass",
+        "skill_export_review_all_formats": "pass",
+        "skill_threaded_holes_m3_m6_m12": "pass",
+        "skill_cnc_fillet_chamfer": "pass",
+        "skill_vibecad_planner_routed_execution": "pass",
+        "skill_api_safety_sw_designer_rules": "pass",
+        "aion_dialogue_layer_skill_group_audit": "pass"
+      },
+      "zip_size": 352196,
+      "deliverables_present": true
+    },
+    "cad_generator": {
+      "available": true,
+      "files": {
+        "py": {
+          "path": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-20260703-r5\\cad-generator-real-gate\\xlwz_spiral_tube_gate_r5.py",
+          "size": 4856
+        },
+        "step": {
+          "path": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-20260703-r5\\cad-generator-real-gate\\xlwz_spiral_tube_gate_r5.step",
+          "size": 790391
+        },
+        "facts.json": {
+          "path": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-20260703-r5\\cad-generator-real-gate\\xlwz_spiral_tube_gate_r5.facts.json",
+          "size": 708
+        },
+        "png": {
+          "path": "C:\\Users\\Vision\\AppData\\Local\\XingluoWanzhiValidation-20260703-r5\\cad-generator-real-gate\\xlwz_spiral_tube_gate_r5.png",
+          "size": 96285
+        }
+      }
+    }
+  },
+  "security_redactions": [
+    "API key omitted",
+    "API Base URL omitted",
+    "real model name omitted"
+  ]
+}

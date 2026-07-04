@@ -1,0 +1,37 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T10:48:31.990Z",
+  "installed_server_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\installer-smoke-v04-final2\\XingluoWanzhi\\resources\\app.asar.unpacked\\out\\main\\builtin-mcp-cad-generator.js",
+  "workspace_dir": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2",
+  "tool": "cad_generate_elliptical_spiral_tube",
+  "tools": [
+    "cad_generate_elliptical_spiral_tube"
+  ],
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"ok\": true,\n  \"facts\": {\n    \"basename\": \"xlwz_v04_installed_spiral_tube_gate_final2\",\n    \"material\": \"316L stainless steel\",\n    \"units\": \"mm\",\n    \"bbox_mm\": {\n      \"x\": 418.624,\n      \"y\": 160.001,\n      \"z\": 120\n    },\n    \"expected_bbox_mm\": {\n      \"x\": 420,\n      \"y\": 160,\n      \"z\": 120\n    },\n    \"tube_length_mm\": 1226.17,\n    \"tube_outer_diameter_mm\": 18,\n    \"wall_thickness_mm\": 2,\n    \"solid_count\": 3,\n    \"volume_mm3\": 123307.667,\n    \"step_path\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\installed-cad-generator-real-final2\\\\xlwz_v04_installed_spiral_tube_gate_final2.step\",\n    \"preview_png_path\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\installed-cad-generator-real-final2\\\\xlwz_v04_installed_spiral_tube_gate_final2.png\"\n  },\n  \"files\": {\n    \"source\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\installed-cad-generator-real-final2\\\\xlwz_v04_installed_spiral_tube_gate_final2.py\",\n    \"step\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\installed-cad-generator-real-final2\\\\xlwz_v04_installed_spiral_tube_gate_final2.step\",\n    \"facts\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\installed-cad-generator-real-final2\\\\xlwz_v04_installed_spiral_tube_gate_final2.facts.json\",\n    \"previewPng\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\installed-cad-generator-real-final2\\\\xlwz_v04_installed_spiral_tube_gate_final2.png\"\n  },\n  \"stdout\": \"{\\r\\n  \\\"basename\\\": \\\"xlwz_v04_installed_spiral_tube_gate_final2\\\",\\r\\n  \\\"material\\\": \\\"316L stainless steel\\\",\\r\\n  \\\"units\\\": \\\"mm\\\",\\r\\n  \\\"bbox_mm\\\": {\\r\\n    \\\"x\\\": 418.624,\\r\\n    \\\"y\\\": 160.001,\\r\\n    \\\"z\\\": 120.0\\r\\n  },\\r\\n  \\\"expected_bbox_mm\\\": {\\r\\n    \\\"x\\\": 420.0,\\r\\n    \\\"y\\\": 160.0,\\r\\n    \\\"z\\\": 120.0\\r\\n  },\\r\\n  \\\"tube_length_mm\\\": 1226.17,\\r\\n  \\\"tube_outer_diameter_mm\\\": 18.0,\\r\\n  \\\"wall_thickness_mm\\\": 2.0,\\r\\n  \\\"solid_count\\\": 3,\\r\\n  \\\"volume_mm3\\\": 123307.667,\\r\\n  \\\"step_path\\\": \\\"C:\\\\\\\\Users\\\\\\\\Vision\\\\\\\\Documents\\\\\\\\AionUI\\\\\\\\outputs\\\\\\\\xlwz-v0.4\\\\\\\\installed-cad-generator-real-final2\\\\\\\\xlwz_v04_installed_spiral_tube_gate_final2.step\\\",\\r\\n  \\\"preview_png_path\\\": \\\"C:\\\\\\\\Users\\\\\\\\Vision\\\\\\\\Documents\\\\\\\\AionUI\\\\\\\\outputs\\\\\\\\xlwz-v0.4\\\\\\\\installed-cad-generator-real-final2\\\\\\\\xlwz_v04_installed_spiral_tube_gate_final2.png\\\"\\r\\n}\\r\\n\",\n  \"stderr\": \"\"\n}"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.py",
+      "size": 4861
+    },
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.step",
+      "size": 791797
+    },
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.facts.json",
+      "size": 752
+    },
+    {
+      "path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.png",
+      "size": 96195
+    }
+  ],
+  "blockers": []
+}

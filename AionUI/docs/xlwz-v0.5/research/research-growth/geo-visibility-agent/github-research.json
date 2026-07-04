@@ -1,0 +1,26 @@
+{
+  "research_status": "pass",
+  "agent_id": "geo-visibility-agent",
+  "selected_repositories": [
+    {
+      "repo": "brave/brave-search-skills",
+      "url": "https://github.com/brave/brave-search-skills",
+      "license": "MPL-2.0",
+      "usage": "reference_only",
+      "note": "Reference for future search-skill packaging; not a V0.5 runtime dependency."
+    },
+    {
+      "repo": "brave/brave-search-mcp-server",
+      "url": "https://github.com/brave/brave-search-mcp-server",
+      "license": "MPL-2.0",
+      "usage": "reference_only",
+      "note": "Reference for optional future MCP adapter only."
+    }
+  ],
+  "copied_code": false,
+  "adapter_decision": "reference_only_for_v0.5",
+  "blocked_conditions": [
+    "license_or_provenance_missing_for_future_adapter",
+    "runtime_adapter_not_configured"
+  ]
+}

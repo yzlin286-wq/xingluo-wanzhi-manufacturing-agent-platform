@@ -1,0 +1,466 @@
+{
+  "version": "xlwz-v0.5",
+  "generated_at": "2026-07-03T17:43:12.923Z",
+  "runtime_policy": {
+    "no_mock": true,
+    "no_fake_fallback": true,
+    "default_runtime_external_apis": [
+      "configured-real-llm-provider-only"
+    ],
+    "local_tools": [
+      "officecli",
+      "cad-generator",
+      "solidworks-mcp",
+      "local-files",
+      "aioncore-business-objects"
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "geo-visibility-agent",
+      "display_name_zh": "GEO 可见性智能体",
+      "display_name_en": "GEO Visibility Agent",
+      "category": "research-growth",
+      "buyer_persona": "品牌负责人、市场负责人、内容增长团队",
+      "willingness_to_pay": "high",
+      "market_maturity": "medium",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "brand_name",
+        "official_site",
+        "product_names",
+        "competitors",
+        "target_queries"
+      ],
+      "outputs": [
+        "geo-visibility-report.md",
+        "geo-prompts.json",
+        "geo-competitor-comparison.md",
+        "geo-content-brief.md",
+        "geo-evidence.json"
+      ],
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "required_tools": [
+        "real-llm-provider"
+      ],
+      "external_dependencies": [
+        "optional-llm-grounding"
+      ],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "target_queries_missing",
+        "grounding_or_citations_missing_for_live_visibility_claims"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/geo-gate.json"
+    },
+    {
+      "agent_id": "procurement-compare-agent",
+      "display_name_zh": "采购比价智能体",
+      "display_name_en": "Procurement Compare Agent",
+      "category": "business-ops",
+      "buyer_persona": "采购经理、老板、供应链负责人",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "purchase_requirement",
+        "supplier_quotes_or_template_inputs"
+      ],
+      "outputs": [
+        "procurement-comparison.xlsx",
+        "supplier-risk-report.md",
+        "purchase-recommendation.md",
+        "procurement-evidence.json"
+      ],
+      "enabled_skills": [
+        "officecli-xlsx",
+        "officecli-docx",
+        "manufacturing-expert"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-file-parser",
+        "officecli-xlsx"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "no_real_quote_data_for_price_comparison",
+        "file_parse_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/procurement-gate.json"
+    },
+    {
+      "agent_id": "invoice-organizer-agent",
+      "display_name_zh": "发票整理智能体",
+      "display_name_en": "Invoice Organizer Agent",
+      "category": "finance-docs",
+      "buyer_persona": "财务、行政、报销专员、中小企业老板",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "invoice_files_or_excel"
+      ],
+      "outputs": [
+        "invoice-ledger.xlsx",
+        "invoice-extraction.json",
+        "invoice-risk-report.md",
+        "invoice-evidence.json"
+      ],
+      "enabled_skills": [
+        "officecli-xlsx",
+        "officecli-docx"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-file-parser",
+        "vision-capable-llm-when-images-or-scans-are-used"
+      ],
+      "external_dependencies": [
+        "optional-llm-vision"
+      ],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "vision_model_missing_for_image_invoice",
+        "invoice_file_parse_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/invoice-finance-gate.json"
+    },
+    {
+      "agent_id": "finance-tax-organizer-agent",
+      "display_name_zh": "财税整理智能体",
+      "display_name_en": "Finance Tax Organizer Agent",
+      "category": "finance-docs",
+      "buyer_persona": "财务主管、会计交接人员、中小企业老板",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "invoice_ledger",
+        "expense_records",
+        "bank_statement_or_fee_details"
+      ],
+      "outputs": [
+        "monthly-finance-pack.xlsx",
+        "tax-preparation-checklist.md",
+        "expense-classification.json",
+        "finance-risk-report.md"
+      ],
+      "enabled_skills": [
+        "officecli-xlsx",
+        "officecli-docx"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-file-parser",
+        "officecli-xlsx"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "source_records_missing",
+        "file_parse_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/invoice-finance-gate.json"
+    },
+    {
+      "agent_id": "research-project-agent",
+      "display_name_zh": "科研项目智能体",
+      "display_name_en": "Research Project Agent",
+      "category": "research-growth",
+      "buyer_persona": "高校教师、科研秘书、企业研发负责人、咨询顾问",
+      "willingness_to_pay": "medium",
+      "market_maturity": "medium",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "research_direction",
+        "available_sources_or_policy_files"
+      ],
+      "outputs": [
+        "research-topic-analysis.md",
+        "literature-map.md",
+        "proposal-draft.md",
+        "reviewer-comments.md",
+        "research-evidence.json"
+      ],
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-file-parser"
+      ],
+      "external_dependencies": [
+        "optional-llm-grounding"
+      ],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "missing_sources_for_literature_or_policy_claims"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/research-agent-gate.json"
+    },
+    {
+      "agent_id": "deep-research-agent",
+      "display_name_zh": "深度研究智能体",
+      "display_name_en": "Deep Research Agent",
+      "category": "research-growth",
+      "buyer_persona": "战略分析师、咨询顾问、投研人员、产品经理",
+      "willingness_to_pay": "medium",
+      "market_maturity": "medium",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "research_question",
+        "provided_sources_or_grounded_llm_capability"
+      ],
+      "outputs": [
+        "deep-research-report.md",
+        "source-map.json",
+        "evidence-table.xlsx"
+      ],
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "required_tools": [
+        "real-llm-provider"
+      ],
+      "external_dependencies": [
+        "optional-llm-grounding"
+      ],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "grounding_missing_for_current_news_prices_policy_or_market_data"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/research-agent-gate.json"
+    },
+    {
+      "agent_id": "inquiry-analysis-agent",
+      "display_name_zh": "询盘分析智能体",
+      "display_name_en": "Inquiry Analysis Agent",
+      "category": "cad-manufacturing",
+      "buyer_persona": "外贸业务员、销售工程师、报价工程师、制造业老板",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "existing",
+      "required_inputs": [
+        "customer_message_or_email",
+        "attachments_optional"
+      ],
+      "outputs": [
+        "inquiry-analysis.md",
+        "inquiry.json",
+        "missing-info-checklist.md",
+        "customer-reply-draft.md"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-cam-assistant",
+        "officecli-docx"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-file-parser"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "customer_requirement_missing",
+        "attachment_parse_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/agent-dialogue-gate.json"
+    },
+    {
+      "agent_id": "drawing-quote-agent",
+      "display_name_zh": "图纸报价智能体",
+      "display_name_en": "Drawing Quote Agent",
+      "category": "cad-manufacturing",
+      "buyer_persona": "机加工厂报价员、销售工程师、工艺工程师、老板",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "existing",
+      "required_inputs": [
+        "cad_or_drawing_file",
+        "quantity",
+        "material_optional",
+        "cost_parameters_optional"
+      ],
+      "outputs": [
+        "drawing-facts.json",
+        "dfm-risk-report.md",
+        "quotation-estimate.xlsx",
+        "quotation.md",
+        "quote-assumptions.json"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "dfm-manufacturing-checks",
+        "cad-cam-assistant",
+        "officecli-xlsx"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "cad-generator-or-solidworks-mcp",
+        "officecli-xlsx"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "cad_file_missing_or_empty",
+        "cad_tool_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/drawing-quote-gate.json"
+    },
+    {
+      "agent_id": "cad-2d-3d-agent",
+      "display_name_zh": "2D/3D 图纸制造智能体",
+      "display_name_en": "2D 3D CAD Manufacturing Agent",
+      "category": "cad-manufacturing",
+      "buyer_persona": "机械工程师、制图员、工厂技术负责人",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "existing",
+      "required_inputs": [
+        "cad_brief_or_existing_cad_file",
+        "dimensions",
+        "export_formats"
+      ],
+      "outputs": [
+        "cad-output.step",
+        "cad-preview.png",
+        "cad-facts.json",
+        "drawing.pdf",
+        "drawing.dxf",
+        "cad-evidence.json"
+      ],
+      "enabled_skills": [
+        "cad-skills",
+        "parametric-cad",
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-export-review"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "builtin-cad-generator",
+        "builtin-solidworks-cad"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "cad_generator_failed",
+        "solidworks_required_but_unavailable"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/cad-generator-gate.json"
+    },
+    {
+      "agent_id": "dfm-cnc-review-agent",
+      "display_name_zh": "DFM/CNC 审查智能体",
+      "display_name_en": "DFM CNC Review Agent",
+      "category": "cad-manufacturing",
+      "buyer_persona": "工艺工程师、CNC 主管、报价工程师",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "existing",
+      "required_inputs": [
+        "cad_file_or_drawing",
+        "manufacturing_method"
+      ],
+      "outputs": [
+        "dfm-risk-report.md",
+        "cnc-review.json",
+        "manufacturability-actions.md",
+        "cad-evidence.json"
+      ],
+      "enabled_skills": [
+        "dfm-manufacturing-checks",
+        "cnc-machining-checks",
+        "solidworks-cnc-fillet-chamfer"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "cad-generator-or-solidworks-mcp"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "cad_file_missing_or_unverified",
+        "cad_tool_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/drawing-quote-gate.json"
+    },
+    {
+      "agent_id": "contract-bid-agent",
+      "display_name_zh": "合同/标书智能体",
+      "display_name_en": "Contract Bid Agent",
+      "category": "business-ops",
+      "buyer_persona": "销售、法务助理、投标专员、项目经理",
+      "willingness_to_pay": "high",
+      "market_maturity": "high",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "contract_or_bid_documents"
+      ],
+      "outputs": [
+        "contract-risk-report.md",
+        "bid-requirements.json",
+        "bid-response-draft.md",
+        "missing-documents.md"
+      ],
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-file-parser"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "source_document_missing",
+        "source_position_unavailable_for_clause_claims"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/agent-dialogue-gate.json"
+    },
+    {
+      "agent_id": "boss-dashboard-agent",
+      "display_name_zh": "老板经营看板智能体",
+      "display_name_en": "Boss Dashboard Agent",
+      "category": "business-ops",
+      "buyer_persona": "老板、总经理、经营负责人",
+      "willingness_to_pay": "medium",
+      "market_maturity": "medium",
+      "platform_maturity": "adapter",
+      "required_inputs": [
+        "business_objects_or_uploaded_spreadsheets"
+      ],
+      "outputs": [
+        "boss-daily-report.md",
+        "dashboard-facts.json",
+        "operating-dashboard.xlsx",
+        "risk-action-list.md"
+      ],
+      "enabled_skills": [
+        "officecli-data-dashboard",
+        "officecli-xlsx",
+        "manufacturing-expert"
+      ],
+      "required_tools": [
+        "real-llm-provider",
+        "local-business-objects-or-files",
+        "officecli-data-dashboard"
+      ],
+      "external_dependencies": [],
+      "blocked_conditions": [
+        "llm_provider_missing",
+        "business_data_missing",
+        "file_parse_failed"
+      ],
+      "validation_gate": "outputs/xlwz-v0.5/agent-dialogue-gate.json"
+    }
+  ]
+}

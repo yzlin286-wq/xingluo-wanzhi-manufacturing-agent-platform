@@ -1,0 +1,42 @@
+# Local secrets and provider injection files
+*.local
+*.local.*
+*.secret
+*.secret.*
+.env
+.env.*
+resources/xlwz-provider.local.*
+AionUI/resources/xlwz-provider.local.*
+
+# Dependency and build output directories
+node_modules/
+target/
+out/
+dist/
+coverage/
+.cache/
+.tmp/
+.turbo/
+.vite/
+.parcel-cache/
+${env.ELECTRON_CACHE}/
+
+# Packaged/runtime binaries are distributed through GitHub Releases
+AionUI/resources/bundled-aioncore/
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.app/
+
+# Runtime/user data
+userData/
+appData/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Heavy validation scratch output
+outputs/
+release/raw-outputs/

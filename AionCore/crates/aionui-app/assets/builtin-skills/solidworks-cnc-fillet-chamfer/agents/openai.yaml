@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks CNC Fillet Chamfer"
+  short_description: "CNC fillets, chamfers, pockets"
+  default_prompt: "Use $solidworks-cnc-fillet-chamfer to handle this SolidWorks task with real CAD validation."

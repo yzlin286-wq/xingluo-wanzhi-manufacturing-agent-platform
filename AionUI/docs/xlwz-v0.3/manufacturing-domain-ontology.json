@@ -1,0 +1,255 @@
+{
+  "schema_version": "xlwz-v0.3-domain-ontology",
+  "generated_at": "2026-07-03",
+  "entities": [
+    {
+      "id": "manufacturing_project",
+      "label": "Manufacturing Project",
+      "key_fields": [
+        "project_id",
+        "customer",
+        "part_number",
+        "revision",
+        "owner",
+        "status"
+      ],
+      "missing_in_current_app": true
+    },
+    {
+      "id": "demand_order",
+      "label": "Demand / Order",
+      "key_fields": [
+        "requirements",
+        "quantity",
+        "due_date",
+        "constraints",
+        "input_files"
+      ]
+    },
+    {
+      "id": "cad_model",
+      "label": "3D CAD Model",
+      "file_types": [
+        "SLDPRT",
+        "SLDASM",
+        "STEP",
+        "STP",
+        "IGES",
+        "STL"
+      ],
+      "real_gate": "file exists, non-empty, CAD facts/review"
+    },
+    {
+      "id": "drawing_2d",
+      "label": "2D Engineering Drawing",
+      "file_types": [
+        "SLDDRW",
+        "PDF",
+        "DXF",
+        "DWG-like export"
+      ],
+      "real_gate": "SolidWorks drawing/export validation"
+    },
+    {
+      "id": "dfm_review",
+      "label": "DFM / CNC Review",
+      "key_fields": [
+        "process",
+        "material",
+        "tool_access",
+        "min_radius",
+        "wall_thickness",
+        "hole_depth_ratio"
+      ]
+    },
+    {
+      "id": "bom",
+      "label": "Bill of Materials",
+      "key_fields": [
+        "item",
+        "part_number",
+        "qty",
+        "material",
+        "make_buy",
+        "revision"
+      ],
+      "missing_in_current_app": true
+    },
+    {
+      "id": "routing",
+      "label": "Manufacturing Routing",
+      "key_fields": [
+        "operation",
+        "work_center",
+        "setup_time",
+        "cycle_time",
+        "tooling",
+        "inspection"
+      ]
+    },
+    {
+      "id": "quality_plan",
+      "label": "Quality Plan",
+      "children": [
+        "pfmea",
+        "control_plan",
+        "msa",
+        "spc"
+      ],
+      "standards": [
+        "APQP",
+        "PPAP",
+        "IATF 16949"
+      ]
+    },
+    {
+      "id": "maintenance_plan",
+      "label": "Maintenance Plan",
+      "key_fields": [
+        "asset",
+        "failure_mode",
+        "pm_interval",
+        "spares",
+        "mtbf",
+        "mttr"
+      ]
+    },
+    {
+      "id": "machine_tending_cell",
+      "label": "Machine Tending / Production Cell",
+      "key_fields": [
+        "machine",
+        "robot",
+        "gripper",
+        "safety",
+        "fixture",
+        "handoff",
+        "first_article"
+      ]
+    },
+    {
+      "id": "evidence_package",
+      "label": "Evidence Package",
+      "key_fields": [
+        "inputs",
+        "outputs",
+        "logs",
+        "gate_results",
+        "checksums",
+        "rerun_command"
+      ],
+      "missing_in_current_app": true
+    },
+    {
+      "id": "blocker",
+      "label": "Hard Blocker",
+      "key_fields": [
+        "code",
+        "message",
+        "dependency",
+        "owner",
+        "retry_policy",
+        "evidence_path"
+      ]
+    }
+  ],
+  "relationships": [
+    [
+      "manufacturing_project",
+      "has",
+      "demand_order"
+    ],
+    [
+      "demand_order",
+      "drives",
+      "cad_model"
+    ],
+    [
+      "cad_model",
+      "generates",
+      "drawing_2d"
+    ],
+    [
+      "cad_model",
+      "is_reviewed_by",
+      "dfm_review"
+    ],
+    [
+      "cad_model",
+      "explodes_to",
+      "bom"
+    ],
+    [
+      "bom",
+      "feeds",
+      "routing"
+    ],
+    [
+      "routing",
+      "feeds",
+      "quality_plan"
+    ],
+    [
+      "routing",
+      "feeds",
+      "machine_tending_cell"
+    ],
+    [
+      "machine_tending_cell",
+      "requires",
+      "maintenance_plan"
+    ],
+    [
+      "all_workflow_steps",
+      "emit",
+      "evidence_package"
+    ],
+    [
+      "failed_real_gate",
+      "creates",
+      "blocker"
+    ]
+  ],
+  "agent_groups": {
+    "office": [
+      "word-creator",
+      "ppt-creator",
+      "excel-creator",
+      "dashboard-creator"
+    ],
+    "manufacturing_cad_homepage": [
+      "manufacturing-cad-router",
+      "parametric-cad-workbench",
+      "dfm-cnc-reviewer",
+      "commercial-cad-cam-advisor",
+      "manufacturing-ops-planner",
+      "quality-apqp-agent",
+      "maintenance-reliability-agent",
+      "machine-tending-cell-agent"
+    ],
+    "hidden_specialist_solidworks": [
+      "cad-capability-router",
+      "parametric-step-generator",
+      "solidworks-api-safety",
+      "solidworks-assembly-mates",
+      "solidworks-cnc-fillet-chamfer",
+      "solidworks-drawing-3d-to-2d",
+      "solidworks-export-review",
+      "solidworks-general-automation",
+      "solidworks-motion-study",
+      "solidworks-parametric-parts",
+      "solidworks-part-modeling",
+      "solidworks-session-preflight",
+      "solidworks-threaded-holes",
+      "solidworks-vibecad-planner",
+      "sw-design-consultant"
+    ]
+  },
+  "hard_gate_policy": {
+    "mock_allowed": false,
+    "fake_cad_artifacts_allowed": false,
+    "cad_execution_requires_real_tool": true,
+    "knowledge_answers_require_real_llm": true,
+    "external_connector_unconfigured_behavior": "hard-block with dependency/configuration explanation"
+  }
+}

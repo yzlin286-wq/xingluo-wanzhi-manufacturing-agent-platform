@@ -1,0 +1,29 @@
+{
+  "research_status": "pass",
+  "agent_id": "geo-visibility-agent",
+  "buyer_persona": "品牌负责人、市场负责人、内容增长团队",
+  "willingness_to_pay": "high",
+  "market_maturity": "medium",
+  "platform_maturity": "adapter",
+  "runtime_policy": [
+    "Use only the configured real LLM provider plus local files, Office skills, CAD Generator, SolidWorks MCP, and existing AionCore objects.",
+    "Do not call Tavily, Brave, Azure OCR, Google Document AI, Odoo, ERPNext, QuickBooks, Xero, or similar external SaaS APIs at runtime unless a future explicit adapter is configured and verified.",
+    "When the configured LLM or local tools cannot prove a claim, output blocked or missing with evidence instead of fabricating data."
+  ],
+  "outputs": [
+    "geo-visibility-report.md",
+    "geo-prompts.json",
+    "geo-competitor-comparison.md",
+    "geo-content-brief.md",
+    "geo-evidence.json"
+  ],
+  "blocked_conditions": [
+    "llm_provider_missing",
+    "target_queries_missing",
+    "grounding_or_citations_missing_for_live_visibility_claims"
+  ],
+  "official_sources": [
+    "https://developers.openai.com/api/docs/guides/tools-web-search",
+    "https://ai.google.dev/gemini-api/docs/google-search"
+  ]
+}

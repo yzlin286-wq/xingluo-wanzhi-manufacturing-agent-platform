@@ -1,0 +1,19 @@
+{
+  "research_status": "pass",
+  "agent_id": "invoice-organizer-agent",
+  "selected_repositories": [
+    {
+      "repo": "MicrosoftDocs/azure-ai-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-ai-docs",
+      "license": "CC-BY-4.0",
+      "usage": "reference_only",
+      "note": "Reference for invoice field taxonomy only."
+    }
+  ],
+  "copied_code": false,
+  "adapter_decision": "reference_only_for_v0.5",
+  "blocked_conditions": [
+    "license_or_provenance_missing_for_future_adapter",
+    "runtime_adapter_not_configured"
+  ]
+}

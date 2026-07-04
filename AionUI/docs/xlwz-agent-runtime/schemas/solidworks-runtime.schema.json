@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SolidWorks Runtime Evidence",
+  "type": "object",
+  "required": [
+    "status",
+    "preflight",
+    "outputs",
+    "cleanup"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "blocked"
+      ]
+    },
+    "preflight": {
+      "type": "object",
+      "required": [
+        "com_available",
+        "version_read",
+        "open_document_count"
+      ],
+      "properties": {
+        "com_available": {
+          "type": "boolean"
+        },
+        "version_read": {
+          "type": "boolean"
+        },
+        "revision": {
+          "type": "string"
+        },
+        "open_document_count": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "exists",
+          "size_bytes"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "exists": {
+            "type": "boolean"
+          },
+          "size_bytes": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "cleanup": {
+      "type": "object",
+      "required": [
+        "open_documents_after"
+      ],
+      "properties": {
+        "open_documents_after": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "active_conversations_after": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

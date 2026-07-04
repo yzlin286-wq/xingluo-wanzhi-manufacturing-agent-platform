@@ -1,0 +1,506 @@
+{
+  "pyDocxDocs": {
+    "id": "pyDocxDocs",
+    "title": "python-docx documentation",
+    "url": "https://python-docx.readthedocs.io/",
+    "type": "official_doc",
+    "supports": "Programmatic creation and update of DOCX files."
+  },
+  "pyDocxGithub": {
+    "id": "pyDocxGithub",
+    "title": "python-docx GitHub repository",
+    "url": "https://github.com/python-openxml/python-docx",
+    "type": "github_repo",
+    "supports": "Open-source implementation for reading, creating, and updating Word files."
+  },
+  "pptxGenHome": {
+    "id": "pptxGenHome",
+    "title": "PptxGenJS home",
+    "url": "https://gitbrent.github.io/PptxGenJS/",
+    "type": "official_doc",
+    "supports": "Programmatic PowerPoint generation with demos and TypeScript definitions."
+  },
+  "pptxGenQuickStart": {
+    "id": "pptxGenQuickStart",
+    "title": "PptxGenJS quick start",
+    "url": "https://gitbrent.github.io/PptxGenJS/docs/quick-start/",
+    "type": "official_doc",
+    "supports": "Minimal reproducible workflow for creating PPTX files."
+  },
+  "pptxGenGithub": {
+    "id": "pptxGenGithub",
+    "title": "PptxGenJS GitHub repository",
+    "url": "https://github.com/gitbrent/PptxGenJS",
+    "type": "github_repo",
+    "supports": "Open-source PPTX generation implementation used from Node and browser contexts."
+  },
+  "sheetjsDocs": {
+    "id": "sheetjsDocs",
+    "title": "SheetJS documentation",
+    "url": "https://docs.sheetjs.com/docs/",
+    "type": "official_doc",
+    "supports": "Spreadsheet parsing and workbook generation workflows."
+  },
+  "sheetjsWrite": {
+    "id": "sheetjsWrite",
+    "title": "SheetJS writing files documentation",
+    "url": "https://docs.sheetjs.com/docs/api/write-options/",
+    "type": "official_doc",
+    "supports": "Export of workbook objects to XLSX and other formats."
+  },
+  "sheetjsGithub": {
+    "id": "sheetjsGithub",
+    "title": "SheetJS GitHub repository",
+    "url": "https://github.com/SheetJS/sheetjs",
+    "type": "github_repo",
+    "supports": "Open-source spreadsheet data toolkit implementation."
+  },
+  "copilot365": {
+    "id": "copilot365",
+    "title": "Microsoft 365 Copilot overview",
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview",
+    "type": "official_doc",
+    "supports": "Document, presentation, spreadsheet, and meeting productivity AI patterns."
+  },
+  "powerBiCases": {
+    "id": "powerBiCases",
+    "title": "Power BI case studies",
+    "url": "https://poweredbypowerbi.com/case-studies/",
+    "type": "customer_case",
+    "supports": "Dashboard and analytics delivery examples for business users."
+  },
+  "fabricGallery": {
+    "id": "fabricGallery",
+    "title": "Power BI sample datasets",
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets",
+    "type": "official_doc",
+    "supports": "Sample dashboards and datasets for reproducible analytics report workflows."
+  },
+  "aiProcurement": {
+    "id": "aiProcurement",
+    "title": "AI procurement use cases and case studies",
+    "url": "https://aimultiple.com/ai-procurement",
+    "type": "industry_article",
+    "supports": "Procurement use cases such as spend classification, supplier risk, and compliance monitoring."
+  },
+  "odooRfq": {
+    "id": "odooRfq",
+    "title": "Odoo RFQ documentation",
+    "url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/manage_deals/rfq.html",
+    "type": "official_doc",
+    "supports": "RFQ workflow with multiple vendors, prices, delivery times, and purchase confirmation."
+  },
+  "odooVendorPricelist": {
+    "id": "odooVendorPricelist",
+    "title": "Odoo vendor pricelist documentation",
+    "url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/purchase/products/pricelist.html",
+    "type": "official_doc",
+    "supports": "Vendor price import/export and supplier pricing records."
+  },
+  "erpnextProcurement": {
+    "id": "erpnextProcurement",
+    "title": "ERPNext open-source procurement",
+    "url": "https://frappe.io/erpnext/open-source-procurement",
+    "type": "product_doc",
+    "supports": "Supplier quotation comparison and buying workflow evidence."
+  },
+  "openProcurement": {
+    "id": "openProcurement",
+    "title": "OpenProcurement GitHub organization",
+    "url": "https://github.com/openprocurement",
+    "type": "open_source_project",
+    "supports": "Public procurement-related open-source projects and data models."
+  },
+  "githubProcurement": {
+    "id": "githubProcurement",
+    "title": "GitHub procurement topic",
+    "url": "https://github.com/topics/procurement",
+    "type": "github_topic",
+    "supports": "Public procurement-related software repositories."
+  },
+  "kavidaQuoteComparison": {
+    "id": "kavidaQuoteComparison",
+    "title": "Kavida quote comparison use case",
+    "url": "https://www.kavida.ai/use-cases/quote-comparison/",
+    "type": "product_doc",
+    "supports": "Supplier quote comparison workflow and buyer-facing outcomes."
+  },
+  "tericRfqCase": {
+    "id": "tericRfqCase",
+    "title": "Teric RFQ automation case study",
+    "url": "https://www.terictechnology.com/our-work/faster-quotes-smarter-wins/",
+    "type": "customer_case",
+    "supports": "RFQ automation results, productivity improvement, and savings evidence."
+  },
+  "spiralRfq": {
+    "id": "spiralRfq",
+    "title": "AI manufacturing RFQ automation",
+    "url": "https://spiralscout.com/blog/ai-manufacturing-rfq-automation",
+    "type": "industry_article",
+    "supports": "Manufacturing RFQ extraction, quoting, workflow mapping, and implementation cautions."
+  },
+  "azureInvoice": {
+    "id": "azureInvoice",
+    "title": "Azure Document Intelligence invoice model",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0",
+    "type": "official_doc",
+    "supports": "Invoice extraction of fields and line items from PDFs, scans, and images."
+  },
+  "azureDocModels": {
+    "id": "azureDocModels",
+    "title": "Azure Document Intelligence model overview",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/model-overview?view=doc-intel-4.0.0",
+    "type": "official_doc",
+    "supports": "Prebuilt document models including invoices."
+  },
+  "coupaApCases": {
+    "id": "coupaApCases",
+    "title": "Dynamics 365 automated vendor invoicing overview",
+    "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/auto-vendr-invc-process",
+    "type": "official_doc",
+    "supports": "Automated vendor invoice processing workflow and benefits in Dynamics 365 Finance."
+  },
+  "auxisApCase": {
+    "id": "auxisApCase",
+    "title": "Auxis AP automation retailer case study",
+    "url": "https://www.auxis.com/case-study/accounts-payable-automation-case-study-for-retailer/",
+    "type": "customer_case",
+    "supports": "Touchless invoice processing and AP automation case evidence."
+  },
+  "rampApCases": {
+    "id": "rampApCases",
+    "title": "Ramp AP automation case studies",
+    "url": "https://ramp.com/blog/accounts-payable/ap-automation-case-studies",
+    "type": "customer_case",
+    "supports": "AI-powered invoice extraction, routing, approval, and ERP sync patterns."
+  },
+  "invoiceAiGithub": {
+    "id": "invoiceAiGithub",
+    "title": "Invoice Processing AI GitHub repository",
+    "url": "https://github.com/ypratap11/invoice-processing-ai",
+    "type": "github_repo",
+    "supports": "End-to-end invoice processing built around Google Document AI."
+  },
+  "invoiceGptGithub": {
+    "id": "invoiceGptGithub",
+    "title": "GPT-4o invoice processing GitHub repository",
+    "url": "https://github.com/ruizguille/invoice-processing",
+    "type": "github_repo",
+    "supports": "PDF invoice extraction, validation, analysis, and Excel report generation."
+  },
+  "journalAccountancyAi": {
+    "id": "journalAccountancyAi",
+    "title": "Real-life ways accountants are using AI",
+    "url": "https://www.journalofaccountancy.com/issues/2025/jun/real-life-ways-accountants-are-using-ai/",
+    "type": "industry_article",
+    "supports": "Accounting memo, analysis, and RAG usage patterns in finance work."
+  },
+  "geoPaper": {
+    "id": "geoPaper",
+    "title": "GEO: Generative Engine Optimization",
+    "url": "https://arxiv.org/abs/2311.09735",
+    "type": "paper",
+    "supports": "Academic definition and experiments for generative engine optimization."
+  },
+  "aiVisibilityPaper": {
+    "id": "aiVisibilityPaper",
+    "title": "Measuring Brand Visibility Across AI Search Engines",
+    "url": "https://arxiv.org/abs/2606.20065",
+    "type": "paper",
+    "supports": "Measurement of brand visibility across AI engines."
+  },
+  "openaiWebSearch": {
+    "id": "openaiWebSearch",
+    "title": "OpenAI web search documentation",
+    "url": "https://developers.openai.com/api/docs/guides/tools-web-search",
+    "type": "official_doc",
+    "supports": "Grounded web search with citations in model responses."
+  },
+  "geminiGrounding": {
+    "id": "geminiGrounding",
+    "title": "Gemini grounding with Google Search",
+    "url": "https://ai.google.dev/gemini-api/docs/google-search",
+    "type": "official_doc",
+    "supports": "Real-time Google Search grounding and citation metadata."
+  },
+  "semanticScholarApi": {
+    "id": "semanticScholarApi",
+    "title": "Semantic Scholar Academic Graph API",
+    "url": "https://www.semanticscholar.org/product/api",
+    "type": "official_doc",
+    "supports": "Publication, author, citation, and venue search API for research workflows."
+  },
+  "openAlexDocs": {
+    "id": "openAlexDocs",
+    "title": "OpenAlex documentation",
+    "url": "https://docs.openalex.org/",
+    "type": "official_doc",
+    "supports": "Open scholarly graph API for literature and research intelligence."
+  },
+  "goFishGeoCase": {
+    "id": "goFishGeoCase",
+    "title": "GEO case study from Go Fish Digital",
+    "url": "https://gofishdigital.com/blog/generative-engine-optimization-geo-case-study-driving-leads/",
+    "type": "customer_case",
+    "supports": "Applied GEO work across AI search environments and measured lead impact."
+  },
+  "techRadarAso": {
+    "id": "techRadarAso",
+    "title": "Agentic search optimization and brand visibility",
+    "url": "https://www.techradar.com/pro/agentic-search-optimization-reshapes-brand-visibility-in-ai-search",
+    "type": "industry_article",
+    "supports": "AI-search brand visibility and cross-channel signal consistency."
+  },
+  "cadqueryDocs": {
+    "id": "cadqueryDocs",
+    "title": "CadQuery documentation",
+    "url": "https://cadquery.readthedocs.io/",
+    "type": "official_doc",
+    "supports": "Python parametric CAD modeling and STEP-capable output."
+  },
+  "cadqueryImportExport": {
+    "id": "cadqueryImportExport",
+    "title": "CadQuery import/export documentation",
+    "url": "https://cadquery.readthedocs.io/en/latest/importexport.html",
+    "type": "official_doc",
+    "supports": "Import/export file formats for CadQuery including STEP/DXF-related workflows."
+  },
+  "cadqueryGithub": {
+    "id": "cadqueryGithub",
+    "title": "CadQuery GitHub repository",
+    "url": "https://github.com/CadQuery/cadquery",
+    "type": "github_repo",
+    "supports": "Open-source parametric CAD implementation."
+  },
+  "freecadPython": {
+    "id": "freecadPython",
+    "title": "FreeCAD Python scripting tutorial",
+    "url": "https://wiki.freecad.org/Python_scripting_tutorial",
+    "type": "official_doc",
+    "supports": "Python automation examples inside FreeCAD."
+  },
+  "freecadBasics": {
+    "id": "freecadBasics",
+    "title": "FreeCAD scripting basics",
+    "url": "https://wiki.freecad.org/FreeCAD_Scripting_Basics",
+    "type": "official_doc",
+    "supports": "FreeCAD automation and object model access from Python."
+  },
+  "occtStep": {
+    "id": "occtStep",
+    "title": "Open CASCADE STEP translator guide",
+    "url": "https://dev.opencascade.org/doc/overview/html/occt_user_guides__step.html",
+    "type": "official_doc",
+    "supports": "STEP read/write capabilities in the OCCT CAD kernel."
+  },
+  "awesomeCadquery": {
+    "id": "awesomeCadquery",
+    "title": "Awesome CadQuery",
+    "url": "https://github.com/CadQuery/awesome-cadquery",
+    "type": "github_repo",
+    "supports": "Real CadQuery project examples including electronics and generated STEP assets."
+  },
+  "occtCadAssistant": {
+    "id": "occtCadAssistant",
+    "title": "Open Cascade CAD Assistant",
+    "url": "https://www.opencascade.com/products/cad-assistant/",
+    "type": "product_doc",
+    "supports": "CAD file reading and neutral-format conversion use cases."
+  },
+  "solidworksApiWelcome": {
+    "id": "solidworksApiWelcome",
+    "title": "GitHub solidworks-api topic",
+    "url": "https://github.com/topics/solidworks-api",
+    "type": "github_topic",
+    "supports": "Public SOLIDWORKS API repositories, macros, export utilities, and examples."
+  },
+  "codestackSolidworks": {
+    "id": "codestackSolidworks",
+    "title": "CodeStack SOLIDWORKS API examples",
+    "url": "https://www.codestack.net/solidworks-api/",
+    "type": "implementation_guide",
+    "supports": "Macro, add-in, and standalone SOLIDWORKS automation examples."
+  },
+  "codestackDrawings": {
+    "id": "codestackDrawings",
+    "title": "CodeStack drawing automation",
+    "url": "https://www.codestack.net/solidworks-api/document/drawing/",
+    "type": "implementation_guide",
+    "supports": "Drawing views, annotations, dimensions, and sheet automation."
+  },
+  "codestackMotion": {
+    "id": "codestackMotion",
+    "title": "CodeStack motion study automation",
+    "url": "https://www.codestack.net/solidworks-api/motion-study/",
+    "type": "implementation_guide",
+    "supports": "SOLIDWORKS Motion Study API examples."
+  },
+  "solidworksPdfData": {
+    "id": "solidworksPdfData",
+    "title": "CodeStack holes table macro",
+    "url": "https://www.codestack.net/solidworks-api/document/tables/insert-holes-table/",
+    "type": "implementation_guide",
+    "supports": "Drawing table automation and preselection discipline for hole-related documentation."
+  },
+  "rylanSolidworks": {
+    "id": "rylanSolidworks",
+    "title": "SolidWorks Automation Tool GitHub repository",
+    "url": "https://github.com/RylanLN/SolidWorks-Automation-Tool",
+    "type": "github_repo",
+    "supports": "Processing part files, generating engineering drawings, and exporting manufacturing files."
+  },
+  "codestackExamples": {
+    "id": "codestackExamples",
+    "title": "codestackdev SOLIDWORKS API examples",
+    "url": "https://github.com/codestackdev/solidworks-api-examples",
+    "type": "github_repo",
+    "supports": "Public examples for SOLIDWORKS add-ins, geometry APIs, and document automation."
+  },
+  "xarialExamples": {
+    "id": "xarialExamples",
+    "title": "xarial xCAD examples",
+    "url": "https://github.com/xarial/xcad-examples",
+    "type": "github_repo",
+    "supports": "SOLIDWORKS-related add-in and event handling examples."
+  },
+  "bluebyteBatchPdf": {
+    "id": "bluebyteBatchPdf",
+    "title": "Batch rebuild and export SOLIDWORKS drawings to PDF",
+    "url": "https://bluebyte.biz/macros/solidworks-macro-to-batch-rebuild-and-export-drawings-to-pdf/",
+    "type": "implementation_guide",
+    "supports": "Batch drawing rebuild and PDF export macro workflow."
+  },
+  "cadInnovationsExport": {
+    "id": "cadInnovationsExport",
+    "title": "SOLIDWORKS export to DXF and PDF",
+    "url": "https://cadinnovations.ca/solidworks-api-tip-3-export-to-dxf-pdf/",
+    "type": "implementation_guide",
+    "supports": "Exporting sheet metal DXF and drawings to PDF through API patterns."
+  },
+  "cadCoderFillet": {
+    "id": "cadCoderFillet",
+    "title": "SOLIDWORKS macro create fillet",
+    "url": "https://thecadcoder.com/solidworks-macros/create-fillet/",
+    "type": "implementation_guide",
+    "supports": "FeatureFillet automation with SOLIDWORKS VBA macros."
+  },
+  "solidworksHoleWizard": {
+    "id": "solidworksHoleWizard",
+    "title": "The CAD Coder SOLIDWORKS extrude macro",
+    "url": "https://thecadcoder.com/solidworks-macros/create-extrude-feature/",
+    "type": "implementation_guide",
+    "supports": "Feature creation through SOLIDWORKS VBA macro patterns."
+  },
+  "odooManufacturing": {
+    "id": "odooManufacturing",
+    "title": "Odoo Manufacturing documentation",
+    "url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing.html",
+    "type": "official_doc",
+    "supports": "Manufacturing orders, work center control, shop-floor feedback, and maintenance hooks."
+  },
+  "odooBom": {
+    "id": "odooBom",
+    "title": "Odoo bill of materials documentation",
+    "url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html",
+    "type": "official_doc",
+    "supports": "BOM components, quantities, operations, and manufacturing instructions."
+  },
+  "erpnextManufacturing": {
+    "id": "erpnextManufacturing",
+    "title": "ERPNext manufacturing documentation",
+    "url": "https://docs.frappe.io/erpnext/manufacturing",
+    "type": "official_doc",
+    "supports": "BOM, work orders, job cards, production planning, and quality control."
+  },
+  "deepwikiWorkOrders": {
+    "id": "deepwikiWorkOrders",
+    "title": "ERPNext work orders and production source walkthrough",
+    "url": "https://deepwiki.com/frappe/erpnext/6.2-work-orders-and-production",
+    "type": "code_analysis",
+    "supports": "Work order lifecycle, production plan integration, and source file references."
+  },
+  "leewayManufacturingAi": {
+    "id": "leewayManufacturingAi",
+    "title": "AI use cases in manufacturing",
+    "url": "https://www.leewayhertz.com/ai-use-cases-in-manufacturing/",
+    "type": "industry_article",
+    "supports": "Manufacturing AI opportunity mapping and subprocess-level use cases."
+  },
+  "automationAnywhereManufacturing": {
+    "id": "automationAnywhereManufacturing",
+    "title": "Automation Anywhere manufacturing solutions",
+    "url": "https://www.automationanywhere.com/solutions/manufacturing",
+    "type": "product_doc",
+    "supports": "Alarm-to-work-order, maintenance scheduling, and parts coordination agent patterns."
+  },
+  "datamaticsManufacturing": {
+    "id": "datamaticsManufacturing",
+    "title": "Agentic AI manufacturing use cases",
+    "url": "https://www.datamatics.com/technology/ai-and-cognitive-sciences/agenticai/use-cases/manufacturing",
+    "type": "industry_article",
+    "supports": "Manufacturing AI use case inventory across quality, maintenance, scheduling, and digital twins."
+  },
+  "axiomContractReview": {
+    "id": "axiomContractReview",
+    "title": "AI contract review and analysis",
+    "url": "https://www.axiomlaw.com/blog/ai-contract-review-and-analysis-what-legal-teams-need-to-know",
+    "type": "industry_article",
+    "supports": "Contract playbooks, issue spotting, and real-world evaluation cautions."
+  },
+  "githubContractAnalysis": {
+    "id": "githubContractAnalysis",
+    "title": "GitHub contract-analysis topic",
+    "url": "https://github.com/topics/contract-analysis",
+    "type": "github_topic",
+    "supports": "Public contract-analysis projects and legal extraction tools."
+  },
+  "contractNli": {
+    "id": "contractNli",
+    "title": "ContractNLI dataset",
+    "url": "https://stanfordnlp.github.io/contract-nli/",
+    "type": "dataset",
+    "supports": "Contract review as document-level natural language inference."
+  },
+  "deepRfp": {
+    "id": "deepRfp",
+    "title": "DeepRFP product page",
+    "url": "https://deeprfp.com/",
+    "type": "product_doc",
+    "supports": "RFP analysis, risk organization, and proposal drafting workspace."
+  },
+  "inventiveAi": {
+    "id": "inventiveAi",
+    "title": "Inventive AI RFP software",
+    "url": "https://www.inventive.ai/",
+    "type": "product_doc",
+    "supports": "RFP response automation, questionnaire handling, and proposal generation claims."
+  },
+  "dreamAiRfpCase": {
+    "id": "dreamAiRfpCase",
+    "title": "DreamAI RFP response multi-agent case study",
+    "url": "https://dreamai.io/automating-rfp-responseprocesseswith-ai-drivenmulti-agent-systems/",
+    "type": "customer_case",
+    "supports": "Multi-agent RFP response workflow with human-in-the-loop review."
+  },
+  "hsoRfpCase": {
+    "id": "hsoRfpCase",
+    "title": "PandaDoc AI RFP response guide",
+    "url": "https://www.pandadoc.com/blog/ai-rfp-response/",
+    "type": "industry_article",
+    "supports": "RFP response workflow, answer drafting, review, and proposal-tool positioning."
+  },
+  "appliedAiLegalExtraction": {
+    "id": "appliedAiLegalExtraction",
+    "title": "Applied AI legal extraction experiment",
+    "url": "https://www.applied-ai.com/open-source/enterprise-agents/legal-extraction/",
+    "type": "open_source_project",
+    "supports": "Structured extraction of risk clauses from commercial contracts."
+  },
+  "legalFlyLegalAi": {
+    "id": "legalFlyLegalAi",
+    "title": "Generative AI for legal teams",
+    "url": "https://www.legalfly.com/post/generative-ai-legal-teams",
+    "type": "industry_article",
+    "supports": "Contract drafting, review, legal summarization, and compliance workflows."
+  }
+}

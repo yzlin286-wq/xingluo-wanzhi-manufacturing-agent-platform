@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T08:19:01.223Z",
+  "tool": "cad_generate_elliptical_spiral_tube",
+  "workspace": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current",
+  "result": {
+    "ok": true,
+    "facts": {
+      "basename": "xlwz_v04_spiral_tube_gate",
+      "material": "6061-T6",
+      "units": "mm",
+      "bbox_mm": {
+        "x": 419.467,
+        "y": 160.001,
+        "z": 120
+      },
+      "expected_bbox_mm": {
+        "x": 420,
+        "y": 160,
+        "z": 120
+      },
+      "tube_length_mm": 1971.22,
+      "tube_outer_diameter_mm": 18,
+      "wall_thickness_mm": 2,
+      "solid_count": 5,
+      "volume_mm3": 198246.09,
+      "step_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current\\xlwz_v04_spiral_tube_gate.step",
+      "preview_png_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current\\xlwz_v04_spiral_tube_gate.png"
+    },
+    "files": {
+      "source": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current\\xlwz_v04_spiral_tube_gate.py",
+      "step": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current\\xlwz_v04_spiral_tube_gate.step",
+      "facts": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current\\xlwz_v04_spiral_tube_gate.facts.json",
+      "previewPng": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\cad-generator-real-current\\xlwz_v04_spiral_tube_gate.png"
+    },
+    "stdout": "{\r\n  \"basename\": \"xlwz_v04_spiral_tube_gate\",\r\n  \"material\": \"6061-T6\",\r\n  \"units\": \"mm\",\r\n  \"bbox_mm\": {\r\n    \"x\": 419.467,\r\n    \"y\": 160.001,\r\n    \"z\": 120.0\r\n  },\r\n  \"expected_bbox_mm\": {\r\n    \"x\": 420.0,\r\n    \"y\": 160.0,\r\n    \"z\": 120.0\r\n  },\r\n  \"tube_length_mm\": 1971.22,\r\n  \"tube_outer_diameter_mm\": 18.0,\r\n  \"wall_thickness_mm\": 2.0,\r\n  \"solid_count\": 5,\r\n  \"volume_mm3\": 198246.09,\r\n  \"step_path\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\cad-generator-real-current\\\\xlwz_v04_spiral_tube_gate.step\",\r\n  \"preview_png_path\": \"C:\\\\Users\\\\Vision\\\\Documents\\\\AionUI\\\\outputs\\\\xlwz-v0.4\\\\cad-generator-real-current\\\\xlwz_v04_spiral_tube_gate.png\"\r\n}\r\n",
+    "stderr": ""
+  }
+}

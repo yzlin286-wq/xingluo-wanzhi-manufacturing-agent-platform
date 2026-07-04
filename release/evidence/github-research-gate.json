@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T07:17:24.020Z",
+  "agents_checked": 10,
+  "skills_checked": 44,
+  "repositories_checked": 18,
+  "missing_research_docs": [],
+  "missing_provenance": [],
+  "missing_license": [],
+  "incompatible_license": [],
+  "missing_commit": [],
+  "missing_sha256": [],
+  "duplicate_skills": [],
+  "copied_without_attribution": [],
+  "blocked_items": []
+}

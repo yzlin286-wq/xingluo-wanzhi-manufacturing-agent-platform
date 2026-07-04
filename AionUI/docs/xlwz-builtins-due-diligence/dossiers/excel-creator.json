@@ -1,0 +1,93 @@
+{
+  "agent_id": "excel-creator",
+  "display_name": "Excel Creator",
+  "display_name_zh": "Excel 表格助手",
+  "category": "office-productivity",
+  "archetype": "office",
+  "manifest_rule_file": "rules/excel-creator.{locale}.md",
+  "home_visible": true,
+  "status": "pass",
+  "score": 86,
+  "target_user": "Business operator, analyst, PM, or founder producing repeatable Office artifacts.",
+  "paid_motivation": "Saves document production time while keeping final files editable in standard Office tools.",
+  "real_cases": [
+    {
+      "title": "Workbook export to XLSX",
+      "organization_or_project": "SheetJS project",
+      "source_id": "sheetjsWrite",
+      "evidence_url": "https://docs.sheetjs.com/docs/api/write-options/",
+      "source_type": "official_doc",
+      "evidence_summary": "Official docs describe writing workbook objects to local files.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "Spreadsheet data toolkit",
+      "organization_or_project": "SheetJS/sheetjs",
+      "source_id": "sheetjsGithub",
+      "evidence_url": "https://github.com/SheetJS/sheetjs",
+      "source_type": "github_repo",
+      "evidence_summary": "Repository provides open-source spreadsheet parsing and generation evidence.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://python-docx.readthedocs.io/"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://github.com/python-openxml/python-docx"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://gitbrent.github.io/PptxGenJS/"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Fits local Office file generation and real LLM planning; requires user-provided facts for factual reports.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Create an XLSX workbook with formulas, charts, and validation from supplied tabular data.",
+    "blocked_when": [
+      "No external enterprise document system sync by default.",
+      "Factual claims require supplied data or grounded sources."
+    ]
+  },
+  "capability_gaps": [
+    "No external enterprise document system sync by default.",
+    "Factual claims require supplied data or grounded sources."
+  ],
+  "evidence_urls": [
+    "https://python-docx.readthedocs.io/",
+    "https://github.com/python-openxml/python-docx",
+    "https://gitbrent.github.io/PptxGenJS/",
+    "https://gitbrent.github.io/PptxGenJS/docs/quick-start/",
+    "https://github.com/gitbrent/PptxGenJS",
+    "https://docs.sheetjs.com/docs/",
+    "https://docs.sheetjs.com/docs/api/write-options/",
+    "https://github.com/SheetJS/sheetjs",
+    "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview",
+    "https://poweredbypowerbi.com/case-studies/",
+    "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets"
+  ],
+  "evidence_source_ids": [
+    "pyDocxDocs",
+    "pyDocxGithub",
+    "pptxGenHome",
+    "pptxGenQuickStart",
+    "pptxGenGithub",
+    "sheetjsDocs",
+    "sheetjsWrite",
+    "sheetjsGithub",
+    "copilot365",
+    "powerBiCases",
+    "fabricGallery"
+  ],
+  "pm_decision": "PASS: excel-creator has real external usage evidence and a current local-platform path. It can be sold only with the stated input requirements and blocked conditions."
+}

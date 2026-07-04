@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "description": "Real local SolidWorks automation MCP server for solidworks-3d-to-2d.",
+      "command": "{python}",
+      "args": [
+        "{solidworks_automation_skill_dir}\\mcp-server\\server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "SW3D2D_SKILLS_ROOT": "{skills_root}",
+        "SOLIDWORKS_AUTOMATION_SKILL_DIR": "{solidworks_automation_skill_dir}",
+        "SW_DESIGNER_SKILL_DIR": "{sw_designer_skill_dir}"
+      }
+    }
+  }
+}

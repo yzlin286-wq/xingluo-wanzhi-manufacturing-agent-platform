@@ -1,0 +1,19 @@
+{
+  "research_status": "pass",
+  "agent_id": "inquiry-analysis-agent",
+  "selected_repositories": [
+    {
+      "repo": "frappe/erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "license": "GPL-3.0",
+      "usage": "reference_only",
+      "note": "Reference for CRM and quotation object vocabulary only."
+    }
+  ],
+  "copied_code": false,
+  "adapter_decision": "reference_only_for_v0.5",
+  "blocked_conditions": [
+    "license_or_provenance_missing_for_future_adapter",
+    "runtime_adapter_not_configured"
+  ]
+}

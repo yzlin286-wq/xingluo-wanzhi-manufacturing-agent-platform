@@ -1,0 +1,55 @@
+{
+  "project": {
+    "name_zh": "星罗万智-制造业智能体平台",
+    "name_en": "Xingluo Wanzhi Manufacturing Agent Platform",
+    "short_name": "XLWZ",
+    "app_id": "com.xingluowanzhi.manufacturingagent"
+  },
+  "publication": {
+    "owner": "yzlin286-wq",
+    "repository": "xingluo-wanzhi-manufacturing-agent-platform",
+    "visibility": "public",
+    "release_tag": "v0.4.0",
+    "generated_at": "2026-07-04T12:17:04.7042070+08:00"
+  },
+  "sources": {
+    "AionUI": {
+      "source_path": "C:\\Users\\Vision\\Documents\\AionUI",
+      "snapshot_path": "AionUI",
+      "upstream_remote": "https://github.com/iOfficeAI/AionUi.git",
+      "branch": "codex/aionui-secondary-dev",
+      "head": "ac2ad627c002748fe4ea2cb1a7e519f8d9b03e7b",
+      "is_shallow": false,
+      "dirty_entry_count_at_snapshot": 187
+    },
+    "AionCore": {
+      "source_path": "C:\\Users\\Vision\\Documents\\AionCore",
+      "snapshot_path": "AionCore",
+      "upstream_remote": "https://github.com/iOfficeAI/AionCore.git",
+      "branch": "codex/aioncore-secondary-dev",
+      "head": "155c278b7b603e8bf29e412295cec5ec50bb25fe",
+      "is_shallow": false,
+      "dirty_entry_count_at_snapshot": 380
+    }
+  },
+  "windows_installer": {
+    "filename": "XingluoWanzhi-2.1.27-windows-x64.exe",
+    "source_path": "C:\\Users\\Vision\\Documents\\AionUI\\out\\XingluoWanzhi-2.1.27-windows-x64.exe",
+    "size_bytes": 290314948,
+    "sha256": "D427C88389843C105F82C1B24E7E0A359283EA60C57CA415BCA6E84564D9D0F4",
+    "distribution": "github_release_asset"
+  },
+  "excluded_from_git": [
+    "local provider secrets",
+    "API keys and local API configuration",
+    "node_modules",
+    "Rust target directories",
+    "Electron out directories",
+    "bundled runtime binaries",
+    "large raw debug outputs"
+  ],
+  "evidence": {
+    "directory": "release/evidence",
+    "full_raw_outputs": "excluded"
+  }
+}

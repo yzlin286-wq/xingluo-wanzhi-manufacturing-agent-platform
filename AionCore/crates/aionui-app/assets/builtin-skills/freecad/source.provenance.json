@@ -1,0 +1,16 @@
+{
+  "slug": "freecad",
+  "repo": "https://github.com/znlgis/opengis-skills",
+  "source_path": "cad/freecad/SKILL.md",
+  "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+  "raw_url": "https://raw.githubusercontent.com/znlgis/opengis-skills/68a528e15d27f8706afbcf5b8700248a8f3928ec/cad/freecad/SKILL.md",
+  "source_sha256": "635d612495915dc0e96add794c9558b0cf406f51508748b05fa739ab1dc09b1f",
+  "packaged_skill_sha256": "2904d5df4b7f97e791e4a47c0b5b87c1bb4183c33892348532e4b215805eb1d8",
+  "imported_at": "2026-07-02T18:21:40.038Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+  },
+  "notes": []
+}

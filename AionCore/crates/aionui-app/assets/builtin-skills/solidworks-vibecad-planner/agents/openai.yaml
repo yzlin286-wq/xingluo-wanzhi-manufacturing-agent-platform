@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks VibeCAD Planner"
+  short_description: "Natural language to design plan"
+  default_prompt: "Use $solidworks-vibecad-planner to handle this SolidWorks task with real CAD validation."

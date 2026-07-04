@@ -1,0 +1,36 @@
+{
+  "id": "after-sales-service-agent",
+  "research_status": "pass",
+  "searched_at": "2026-07-03T07:13:39.142Z",
+  "queries": [
+    "open source CMMS service ticket github",
+    "maintenance management service case github",
+    "warranty service management open source"
+  ],
+  "selected_repositories": [
+    {
+      "repo": "SuperCMMS/Open-Source-CMMS",
+      "url": "https://github.com/SuperCMMS/Open-Source-CMMS",
+      "commit": "2a61ce8d7fa15e80d86c6d8c2ba1d198087085ff",
+      "license": "MIT",
+      "stars": 41,
+      "last_activity": "2026-05-31",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    }
+  ],
+  "rejected_repositories": [
+    {
+      "repo": "grashjs/cmms",
+      "reason": "reference only; white-label/commercial license risk blocks reuse"
+    }
+  ],
+  "implementation_decision": "adapt",
+  "blockers": []
+}

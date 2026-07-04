@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Drawing 3D to 2D"
+  short_description: "GB drawings, PDF, DXF, previews"
+  default_prompt: "Use $solidworks-drawing-3d-to-2d to handle this SolidWorks task with real CAD validation."

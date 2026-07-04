@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T07:18:45.657Z",
+  "verification_type": "real_backend_unit_tests",
+  "commands": [
+    "cargo test -p aionui-manufacturing"
+  ],
+  "covered_queries": [
+    "file matches",
+    "task matches",
+    "evidence matches",
+    "business_object matches",
+    "unsupported PDF text extraction blocker"
+  ],
+  "blockers": []
+}

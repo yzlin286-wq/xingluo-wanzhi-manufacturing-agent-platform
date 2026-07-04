@@ -1,0 +1,16 @@
+{
+  "slug": "occt",
+  "repo": "https://github.com/znlgis/opengis-skills",
+  "source_path": "cad/occt/SKILL.md",
+  "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+  "raw_url": "https://raw.githubusercontent.com/znlgis/opengis-skills/68a528e15d27f8706afbcf5b8700248a8f3928ec/cad/occt/SKILL.md",
+  "source_sha256": "41d95d382aeb59d0d8565778bbc129e25c5b9c4231a6f7958cac244f1b02f3b0",
+  "packaged_skill_sha256": "4f6b67539c75338c098c58a7d0c32199fd66daa8595d943013d471511de86c38",
+  "imported_at": "2026-07-02T18:21:46.249Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+  },
+  "notes": []
+}

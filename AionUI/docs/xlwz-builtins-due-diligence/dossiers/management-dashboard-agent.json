@@ -1,0 +1,89 @@
+{
+  "agent_id": "management-dashboard-agent",
+  "display_name": "Management Dashboard Agent",
+  "display_name_zh": "管理看板智能体",
+  "category": "business-dashboard",
+  "archetype": "dashboard",
+  "manifest_rule_file": "rules/management-dashboard-agent.md",
+  "home_visible": false,
+  "status": "partial",
+  "score": 72,
+  "target_user": "Owner, operations lead, finance lead, or growth manager who needs recurring KPI visibility.",
+  "paid_motivation": "Turns local tables and business objects into digestible dashboards and executive narratives.",
+  "real_cases": [
+    {
+      "title": "Business dashboard case studies",
+      "organization_or_project": "Power BI dashboard implementers",
+      "source_id": "powerBiCases",
+      "evidence_url": "https://poweredbypowerbi.com/case-studies/",
+      "source_type": "customer_case",
+      "evidence_summary": "Public case-study page documents dashboard and analytics deployments.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "Public dashboard gallery",
+      "organization_or_project": "Microsoft Fabric community",
+      "source_id": "fabricGallery",
+      "evidence_url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets",
+      "source_type": "official_doc",
+      "evidence_summary": "Community gallery provides real dashboard examples and visual design patterns.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://poweredbypowerbi.com/case-studies/"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Useful with imported spreadsheets or generated artifacts; blocked when no business data exists.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Create management dashboard from imported business objects and block missing KPIs.",
+    "blocked_when": [
+      "No live BI warehouse connector by default.",
+      "Cannot claim real-time metrics without imported data."
+    ]
+  },
+  "capability_gaps": [
+    "No live BI warehouse connector by default.",
+    "Cannot claim real-time metrics without imported data."
+  ],
+  "evidence_urls": [
+    "https://poweredbypowerbi.com/case-studies/",
+    "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets",
+    "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview",
+    "https://docs.sheetjs.com/docs/",
+    "https://docs.sheetjs.com/docs/api/write-options/",
+    "https://github.com/SheetJS/sheetjs",
+    "https://python-docx.readthedocs.io/",
+    "https://gitbrent.github.io/PptxGenJS/",
+    "https://github.com/gitbrent/PptxGenJS"
+  ],
+  "evidence_source_ids": [
+    "powerBiCases",
+    "fabricGallery",
+    "copilot365",
+    "sheetjsDocs",
+    "sheetjsWrite",
+    "sheetjsGithub",
+    "pyDocxDocs",
+    "pptxGenHome",
+    "pptxGenGithub"
+  ],
+  "pm_decision": "PARTIAL: management-dashboard-agent has real market/use evidence, but production delivery depends on user files, local tools, or domain data that must be verified per job."
+}

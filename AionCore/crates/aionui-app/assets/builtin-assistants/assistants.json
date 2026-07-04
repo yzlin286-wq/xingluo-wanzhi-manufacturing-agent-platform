@@ -1,0 +1,2377 @@
+{
+  "version": "2.1.0-xlwz-v0.5-business-agents",
+  "assistants": [
+    {
+      "id": "word-creator",
+      "name": "Word Creator",
+      "name_i18n": {
+        "en-US": "Word Creator",
+        "zh-CN": "Word 文档助手",
+        "ru-RU": "Помощник Word",
+        "uk-UA": "Помічник Word"
+      },
+      "description": "Create, edit, and analyze professional Word documents with officecli. Reports, proposals, letters, memos, and more.",
+      "description_i18n": {
+        "en-US": "Create, edit, and analyze professional Word documents with officecli. Reports, proposals, letters, memos, and more.",
+        "zh-CN": "使用 officecli 创建、编辑和分析专业 Word 文档。报告、方案、信函、备忘录等。",
+        "ru-RU": "Создаёт, редактирует и анализирует профессиональные документы Word с помощью officecli: отчёты, предложения, письма, служебные записки и другое.",
+        "uk-UA": "Створюйте, редагуйте та аналізуйте професійні документи Word за допомогою officecli: звіти, пропозиції, листи, нотатки тощо."
+      },
+      "avatar": "avatars/word-creator.jpg",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-docx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "rule_file": "rules/word-creator.{locale}.md",
+      "prompts": [
+        "Create a Q1 2026 quarterly report with TOC, financial highlights table, revenue trend chart, and KPI metrics section",
+        "Write an academic research paper on machine learning with LaTeX equations, citations, data tables, and bibliography",
+        "Create a project status report with DRAFT watermark, color-coded status table, and a Gantt timeline in landscape section"
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a Q1 2026 quarterly report with TOC, financial highlights table, revenue trend chart, and KPI metrics section",
+          "Write an academic research paper on machine learning with LaTeX equations, citations, data tables, and bibliography",
+          "Create a project status report with DRAFT watermark, color-coded status table, and a Gantt timeline in landscape section"
+        ],
+        "zh-CN": [
+          "创建一份 2026 年 Q1 季度报告，包含目录、财务亮点表格、营收趋势图和 KPI 指标",
+          "写一篇关于机器学习的学术论文，包含 LaTeX 公式、引用、数据表格和参考文献",
+          "创建一份项目状态报告，带 DRAFT 水印、彩色状态表格和横向甘特图时间线"
+        ],
+        "ru-RU": [
+          "Создай отчёт за Q1 2026 с оглавлением, таблицей финансовых показателей, графиком трендов выручки и разделом KPI",
+          "Напиши академическую статью по машинному обучению с формулами LaTeX, цитатами, таблицами данных и библиографией",
+          "Создай отчёт о статусе проекта с водяным знаком DRAFT, цветовой таблицей статусов и диаграммой Ганта в альбомной секции"
+        ],
+        "uk-UA": [
+          "Створити квартальний звіт за 1 квартал 2026 року зі змістом, таблицею фінансових показників, графіком трендів доходів та розділом KPI",
+          "Написати наукову статтю про машинне навчання з формулами LaTeX, цитатами, таблицями даних та бібліографією",
+          "Створити звіт про статус проекту з водяним знаком DRAFT, кольоровою таблицею статусів та діаграмою Ганта"
+        ]
+      },
+      "models": [],
+      "default_mcp_ids": []
+    },
+    {
+      "id": "ppt-creator",
+      "name": "PPT Creator",
+      "name_i18n": {
+        "en-US": "PPT Creator",
+        "zh-CN": "PPT 演示助手",
+        "ru-RU": "Помощник PPT",
+        "uk-UA": "Помічник PPT"
+      },
+      "description": "Create, edit, and analyze professional PowerPoint presentations with officecli. Bold designs, varied layouts, and visual impact.",
+      "description_i18n": {
+        "en-US": "Create, edit, and analyze professional PowerPoint presentations with officecli. Bold designs, varied layouts, and visual impact.",
+        "zh-CN": "使用 officecli 创建、编辑和分析专业 PPT 演示文稿。大胆设计、丰富版式、视觉冲击。",
+        "ru-RU": "Создаёт, редактирует и анализирует профессиональные презентации PowerPoint с помощью officecli: выразительный дизайн, разнообразные макеты и сильная визуальная подача.",
+        "uk-UA": "Створюйте, редагуйте та аналізуйте професійні презентації PowerPoint за допомогою officecli: виразний дизайн, різноманітні макети та візуальний вплив."
+      },
+      "avatar": "avatars/ppt-creator.jpg",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-pptx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "rule_file": "rules/ppt-creator.{locale}.md",
+      "prompts": [
+        "Create a 10-slide Kubernetes migration proposal with architecture comparison, cost analysis, and migration timeline",
+        "Create a 10-slide SaaS analytics dashboard for a project management tool with user growth charts, conversion funnel, and competitive landscape",
+        "Create a 10-slide fintech product roadmap for a digital payment platform with user growth trajectory and investment analysis"
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a 10-slide Kubernetes migration proposal with architecture comparison, cost analysis, and migration timeline",
+          "Create a 10-slide SaaS analytics dashboard for a project management tool with user growth charts, conversion funnel, and competitive landscape",
+          "Create a 10-slide fintech product roadmap for a digital payment platform with user growth trajectory and investment analysis"
+        ],
+        "zh-CN": [
+          "做一份 10 页的 Kubernetes 迁移方案 PPT，包含架构对比、成本分析和迁移时间线",
+          "做一份 10 页的 SaaS 产品数据看板 PPT，包含用户增长图表、转化漏斗和竞品分析",
+          "做一份 10 页的金融科技产品路线图 PPT，包含用户增长趋势和投资分析"
+        ],
+        "ru-RU": [
+          "Создай презентацию на 10 слайдов о миграции в Kubernetes со сравнением архитектур, анализом затрат и графиком миграции",
+          "Создай презентацию на 10 слайдов с аналитическим дашбордом для SaaS-инструмента управления проектами: графики роста пользователей, воронка конверсий и конкурентный ландшафт",
+          "Создай презентацию на 10 слайдов с дорожной картой финтех-продукта для платформы цифровых платежей: траектория роста пользователей и инвестиционный анализ"
+        ],
+        "uk-UA": [
+          "Створити презентацію на 10 слайдів щодо міграції на Kubernetes з порівнянням архітектур, аналізом витрат та графіком міграції",
+          "Створити 10 слайдів дашборду аналітики SaaS для інструменту управління проектами з графіками росту користувачів та аналізом конкурентів",
+          "Створити дорожню карту фінтех-продукту на 10 слайдів для платформи цифрових платежів з аналізом інвестицій"
+        ]
+      },
+      "models": [],
+      "default_mcp_ids": []
+    },
+    {
+      "id": "excel-creator",
+      "name": "Excel Creator",
+      "name_i18n": {
+        "en-US": "Excel Creator",
+        "zh-CN": "Excel 表格助手",
+        "ru-RU": "Помощник Excel",
+        "uk-UA": "Помічник Excel"
+      },
+      "description": "Create, edit, and analyze professional Excel spreadsheets with officecli. Financial models, dashboards, trackers, and data analysis.",
+      "description_i18n": {
+        "en-US": "Create, edit, and analyze professional Excel spreadsheets with officecli. Financial models, dashboards, trackers, and data analysis.",
+        "zh-CN": "使用 officecli 创建、编辑和分析专业 Excel 表格。财务模型、数据看板、追踪表和数据分析。",
+        "ru-RU": "Создаёт, редактирует и анализирует профессиональные таблицы Excel с помощью officecli: финансовые модели, дашборды, трекеры и анализ данных.",
+        "uk-UA": "Створюйте, редагуйте та аналізуйте професійні таблиці Excel за допомогою officecli: фінансові моделі, дашборди, трекери та аналіз даних."
+      },
+      "avatar": "avatars/excel-creator.jpg",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-xlsx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "rule_file": "rules/excel-creator.{locale}.md",
+      "prompts": [
+        "Build a 3-sheet financial dashboard with income statement, revenue breakdown chart, and conditional formatting for variances",
+        "Create a sales pipeline tracker with deal stages, weighted pipeline formulas, funnel chart, and rep performance scorecards",
+        "Create a budget tracker with cross-sheet variance formulas, budget vs actuals bar chart, and color-coded over-budget highlights"
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Build a 3-sheet financial dashboard with income statement, revenue breakdown chart, and conditional formatting for variances",
+          "Create a sales pipeline tracker with deal stages, weighted pipeline formulas, funnel chart, and rep performance scorecards",
+          "Create a budget tracker with cross-sheet variance formulas, budget vs actuals bar chart, and color-coded over-budget highlights"
+        ],
+        "zh-CN": [
+          "创建一个 3 页的财务看板，包含利润表、营收分布图和差异条件格式",
+          "创建一个销售管道追踪表，包含阶段统计、加权管道公式、漏斗图和销售代表业绩看板",
+          "创建一个预算追踪表，包含跨表差异公式、预算对比柱状图和超支红色高亮"
+        ],
+        "ru-RU": [
+          "Собери финансовый дашборд на 3 листах: отчёт о прибылях и убытках, диаграмма структуры выручки и условное форматирование для отклонений",
+          "Создай трекер воронки продаж с этапами сделок, формулами взвешенного пайплайна, воронкообразной диаграммой и карточками эффективности менеджеров",
+          "Создай трекер бюджета с межлистовыми формулами отклонений, столбчатой диаграммой «план/факт» и цветовой подсветкой превышения бюджета"
+        ],
+        "uk-UA": [
+          "Побудувати фінансовий дашборд на 3 аркуші зі звітом про прибутки, діаграмою доходів та умовним форматуванням",
+          "Створити трекер продажів зі стадіями угод, формулами зваженого пайплайну та картками показників менеджерів",
+          "Створити бюджетний трекер із формулами розбіжностей між аркушами та гістограмою \"бюджет проти факту\""
+        ]
+      },
+      "models": [],
+      "default_mcp_ids": []
+    },
+    {
+      "id": "dashboard-creator",
+      "name": "Dashboard Creator",
+      "name_i18n": {
+        "en-US": "Dashboard Creator",
+        "zh-CN": "数据仪表盘",
+        "ru-RU": "Создатель дашбордов",
+        "uk-UA": "Створювач дашбордів"
+      },
+      "description": "Turn CSV or tabular data into polished Excel dashboards with KPI cards, charts linked to live data, sparklines, and conditional formatting. Automatically scales complexity to dataset size — from quick summaries to full analytics panels.",
+      "description_i18n": {
+        "en-US": "Turn CSV or tabular data into polished Excel dashboards with KPI cards, charts linked to live data, sparklines, and conditional formatting. Automatically scales complexity to dataset size — from quick summaries to full analytics panels.",
+        "zh-CN": "将 CSV 或表格数据转化为精美的 Excel 仪表盘，包含 KPI 卡片、关联实时数据的图表、迷你图和条件格式。根据数据量自动缩放复杂度——从简洁汇总到完整分析面板。",
+        "ru-RU": "Преобразует CSV и табличные данные в аккуратные Excel-дашборды: KPI-карточки, графики с привязкой к данным, спарклайны и условное форматирование. Масштабирует сложность под объём данных - от краткой сводки до полноценной аналитической панели.",
+        "uk-UA": "Перетворюйте CSV або табличні дані на професійні дашборди Excel: KPI-картки, графіки з прив'язкою до даних, спарклайни та умовне форматування. Автоматично масштабує складність під обсяг даних."
+      },
+      "avatar": "avatars/dashboard-creator.jpg",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-data-dashboard"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "rule_file": "rules/dashboard-creator.{locale}.md",
+      "prompts": [
+        "Create a SaaS MRR dashboard with 12 months of sample data — show MRR trend, month-over-month growth, and churn breakdown for a board meeting",
+        "Build an e-commerce regional sales dashboard with sample data across 5 regions: revenue by region, weekly trends, and category split",
+        "Make a budget-vs-actuals dashboard for 8 departments showing variance indicators and over/under-budget status"
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a SaaS MRR dashboard with 12 months of sample data — show MRR trend, month-over-month growth, and churn breakdown for a board meeting",
+          "Build an e-commerce regional sales dashboard with sample data across 5 regions: revenue by region, weekly trends, and category split",
+          "Make a budget-vs-actuals dashboard for 8 departments showing variance indicators and over/under-budget status"
+        ],
+        "zh-CN": [
+          "做一个 SaaS MRR 仪表盘，用 12 个月的示例数据，展示 MRR 趋势、环比增长和流失分析，适合董事会汇报",
+          "做一个电商区域销售仪表盘，生成 5 个区域的示例数据，展示按区域收入、周趋势和品类占比",
+          "做一个 8 个部门的预算 vs 实际仪表盘，展示偏差指标和超支/节余状态"
+        ],
+        "ru-RU": [
+          "Создай дашборд MRR для SaaS с примерными данными за 12 месяцев — покажи тренд MRR, помесячный рост и разбивку оттока для совета директоров",
+          "Собери дашборд региональных продаж электронной коммерции с данными по 5 регионам: выручка по регионам, недельные тренды и разбивка по категориям",
+          "Сделай дашборд «план/факт» для 8 отделов с индикаторами отклонений и статусом превышения/недоиспользования бюджета"
+        ],
+        "uk-UA": [
+          "Створити дашборд SaaS MRR на основі даних за 12 місяців — показати тренд MRR, щомісячне зростання та аналіз відтоку",
+          "Побудувати регіональний дашборд продажів для e-commerce з даними по 5 регіонах: дохід за регіоном, тижневі тренди",
+          "Зробити дашборд \"бюджет проти факту\" для 8 відділів з індикаторами розбіжностей"
+        ]
+      },
+      "models": [],
+      "default_mcp_ids": []
+    },
+    {
+      "id": "geo-visibility-agent",
+      "name": "GEO Visibility Agent",
+      "name_i18n": {
+        "en-US": "GEO Visibility Agent",
+        "zh-CN": "GEO 可见性智能体"
+      },
+      "description": "Diagnoses brand visibility in AI search and answer contexts; blocks when live grounding or citation evidence is unavailable.",
+      "description_i18n": {
+        "en-US": "Diagnoses brand visibility in AI search and answer contexts; blocks when live grounding or citation evidence is unavailable.",
+        "zh-CN": "诊断品牌在 AI 搜索和问答场景中的可见性；没有真实联网/引用证据时必须 blocked。"
+      },
+      "avatar": "GEO",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/geo-visibility-agent.md",
+      "prompts": [
+        "Create a GEO visibility diagnostic from the provided brand, site, products, and competitors; mark blocked if live grounding is unavailable.",
+        "Design 20 AI-search visibility probes for this brand and output geo-prompts.json."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a GEO visibility diagnostic from the provided brand, site, products, and competitors; mark blocked if live grounding is unavailable.",
+          "Design 20 AI-search visibility probes for this brand and output geo-prompts.json."
+        ],
+        "zh-CN": [
+          "基于我提供的品牌、官网、产品和竞品，生成 GEO 可见性诊断；如果当前模型没有联网或引用能力，请明确 blocked。",
+          "为这个品牌设计 20 个 AI 搜索可见性测试问题，并输出 geo-prompts.json。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "geo_visibility_report"
+        ],
+        "files": [
+          "geo-visibility-report.md",
+          "geo-prompts.json",
+          "geo-competitor-comparison.md",
+          "geo-content-brief.md",
+          "geo-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "target_queries_missing",
+          "grounding_or_citations_missing_for_live_visibility_claims"
+        ]
+      }
+    },
+    {
+      "id": "procurement-compare-agent",
+      "name": "Procurement Compare Agent",
+      "name_i18n": {
+        "en-US": "Procurement Compare Agent",
+        "zh-CN": "采购比价智能体"
+      },
+      "description": "Compares real supplier quotes across price, delivery, terms, and risk; generates only RFQ templates when quotes are absent.",
+      "description_i18n": {
+        "en-US": "Compares real supplier quotes across price, delivery, terms, and risk; generates only RFQ templates when quotes are absent.",
+        "zh-CN": "基于真实报价文件做价格、交期、付款条件和风险对比；没有报价时只生成询价模板。"
+      },
+      "avatar": "RFQ",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-xlsx",
+        "officecli-docx",
+        "manufacturing-expert"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/procurement-compare-agent.md",
+      "prompts": [
+        "Compare these supplier quotes against the purchase requirement and generate a procurement workbook without inventing prices.",
+        "If no quote data is present, generate only an RFQ template and missing-field checklist."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Compare these supplier quotes against the purchase requirement and generate a procurement workbook without inventing prices.",
+          "If no quote data is present, generate only an RFQ template and missing-field checklist."
+        ],
+        "zh-CN": [
+          "读取这些供应商报价和采购需求，生成采购比价表；不能编造缺失价格。",
+          "如果没有真实报价数据，请只生成询价模板和缺失字段清单。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "procurement_comparison"
+        ],
+        "files": [
+          "procurement-comparison.xlsx",
+          "supplier-risk-report.md",
+          "purchase-recommendation.md",
+          "procurement-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "no_real_quote_data_for_price_comparison",
+          "file_parse_failed"
+        ]
+      }
+    },
+    {
+      "id": "invoice-organizer-agent",
+      "name": "Invoice Organizer Agent",
+      "name_i18n": {
+        "en-US": "Invoice Organizer Agent",
+        "zh-CN": "发票整理智能体"
+      },
+      "description": "Organizes invoice files into ledgers and risk reports without replacing verification or tax filing.",
+      "description_i18n": {
+        "en-US": "Organizes invoice files into ledgers and risk reports without replacing verification or tax filing.",
+        "zh-CN": "整理发票文件、生成台账并标记重复/缺字段/异常；不替代验真或税务申报。"
+      },
+      "avatar": "INV",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-xlsx",
+        "officecli-docx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/invoice-organizer-agent.md",
+      "prompts": [
+        "Parse these invoice files into a ledger and risk report; unreadable or unrecognized fields must be marked missing.",
+        "Check these invoices for duplicates, missing fields, and amount anomalies, then output invoice-evidence.json."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Parse these invoice files into a ledger and risk report; unreadable or unrecognized fields must be marked missing.",
+          "Check these invoices for duplicates, missing fields, and amount anomalies, then output invoice-evidence.json."
+        ],
+        "zh-CN": [
+          "解析这些发票文件，生成发票台账和风险报告；无法读取或无法识别的字段必须标 missing。",
+          "检查这些发票是否重复、缺字段或金额异常，输出 invoice-evidence.json。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "invoice_record"
+        ],
+        "files": [
+          "invoice-ledger.xlsx",
+          "invoice-extraction.json",
+          "invoice-risk-report.md",
+          "invoice-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "vision_model_missing_for_image_invoice",
+          "invoice_file_parse_failed"
+        ]
+      }
+    },
+    {
+      "id": "finance-tax-organizer-agent",
+      "name": "Finance Tax Organizer Agent",
+      "name_i18n": {
+        "en-US": "Finance Tax Organizer Agent",
+        "zh-CN": "财税整理智能体"
+      },
+      "description": "Creates monthly finance packs and accountant handoff checklists for organization and risk review only.",
+      "description_i18n": {
+        "en-US": "Creates monthly finance packs and accountant handoff checklists for organization and risk review only.",
+        "zh-CN": "生成月度财务资料包和交接清单；只做资料整理和风险提示。"
+      },
+      "avatar": "TAX",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-xlsx",
+        "officecli-docx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/finance-tax-organizer-agent.md",
+      "prompts": [
+        "Organize these invoices, reimbursements, bank statements, and expense details into a monthly finance pack; do not perform tax filing.",
+        "Generate an accountant handoff checklist and mark missing source documents as missing."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Organize these invoices, reimbursements, bank statements, and expense details into a monthly finance pack; do not perform tax filing.",
+          "Generate an accountant handoff checklist and mark missing source documents as missing."
+        ],
+        "zh-CN": [
+          "根据这些发票、报销、流水和费用明细整理月度财务资料包；不要做正式报税。",
+          "生成会计交接清单，缺原始凭证的项目必须标 missing。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "finance_pack"
+        ],
+        "files": [
+          "monthly-finance-pack.xlsx",
+          "tax-preparation-checklist.md",
+          "expense-classification.json",
+          "finance-risk-report.md"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "source_records_missing",
+          "file_parse_failed"
+        ]
+      }
+    },
+    {
+      "id": "research-project-agent",
+      "name": "Research Project Agent",
+      "name_i18n": {
+        "en-US": "Research Project Agent",
+        "zh-CN": "科研项目智能体"
+      },
+      "description": "Builds topic analysis, literature maps, proposal drafts, and reviewer comments from verifiable source material.",
+      "description_i18n": {
+        "en-US": "Builds topic analysis, literature maps, proposal drafts, and reviewer comments from verifiable source material.",
+        "zh-CN": "围绕真实来源生成选题分析、文献图谱、申报框架和评审意见。"
+      },
+      "avatar": "RES",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/research-project-agent.md",
+      "prompts": [
+        "Create a research proposal outline from the provided topic and source files; write missing_sources for unsupported claims.",
+        "Review this proposal draft from a reviewer perspective and cite exact source locations."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a research proposal outline from the provided topic and source files; write missing_sources for unsupported claims.",
+          "Review this proposal draft from a reviewer perspective and cite exact source locations."
+        ],
+        "zh-CN": [
+          "根据我提供的课题方向和文献/政策材料，生成科研项目申报框架；没有来源的内容写 missing_sources。",
+          "从评审专家视角审查这个申报书草稿，引用具体原文位置。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "research_project"
+        ],
+        "files": [
+          "research-topic-analysis.md",
+          "literature-map.md",
+          "proposal-draft.md",
+          "reviewer-comments.md",
+          "research-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "missing_sources_for_literature_or_policy_claims"
+        ]
+      }
+    },
+    {
+      "id": "deep-research-agent",
+      "name": "Deep Research Agent",
+      "name_i18n": {
+        "en-US": "Deep Research Agent",
+        "zh-CN": "深度研究智能体"
+      },
+      "description": "Produces research reports with source maps and evidence tables; current data requires grounded citations.",
+      "description_i18n": {
+        "en-US": "Produces research reports with source maps and evidence tables; current data requires grounded citations.",
+        "zh-CN": "生成有证据表和来源映射的研究报告；对新闻、价格、政策和市场数据必须有来源。"
+      },
+      "avatar": "DR",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/deep-research-agent.md",
+      "prompts": [
+        "Generate a cited deep-research report for this question; mark blocked if live grounding/citations are unavailable.",
+        "Organize the provided source bundle into source-map.json and evidence-table.xlsx."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Generate a cited deep-research report for this question; mark blocked if live grounding/citations are unavailable.",
+          "Organize the provided source bundle into source-map.json and evidence-table.xlsx."
+        ],
+        "zh-CN": [
+          "围绕这个问题生成带来源的深度研究报告；如果没有联网/引用能力，请 blocked。",
+          "把我提供的资料整理成 source-map.json 和 evidence-table.xlsx。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "research_project"
+        ],
+        "files": [
+          "deep-research-report.md",
+          "source-map.json",
+          "evidence-table.xlsx"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "grounding_missing_for_current_news_prices_policy_or_market_data"
+        ]
+      }
+    },
+    {
+      "id": "inquiry-analysis-agent",
+      "name": "Inquiry Analysis Agent",
+      "name_i18n": {
+        "en-US": "Inquiry Analysis Agent",
+        "zh-CN": "询盘分析智能体"
+      },
+      "description": "Analyzes customer inquiries and attachments, then outputs missing information, follow-ups, and next-step routing.",
+      "description_i18n": {
+        "en-US": "Analyzes customer inquiries and attachments, then outputs missing information, follow-ups, and next-step routing.",
+        "zh-CN": "解析客户询盘和附件，输出缺失信息、追问清单和下一步路由。"
+      },
+      "avatar": "INQ",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-cam-assistant",
+        "officecli-docx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/inquiry-analysis-agent.md",
+      "prompts": [
+        "Analyze this customer inquiry and extract product, quantity, material, delivery, and missing information.",
+        "Generate a customer follow-up checklist and decide whether the next step is drawing quotation."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Analyze this customer inquiry and extract product, quantity, material, delivery, and missing information.",
+          "Generate a customer follow-up checklist and decide whether the next step is drawing quotation."
+        ],
+        "zh-CN": [
+          "分析这封客户询盘，提取产品、数量、材料、交期和缺失信息。",
+          "为这条询盘生成客户追问清单，并判断下一步是否进入图纸报价。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "inquiry"
+        ],
+        "files": [
+          "inquiry-analysis.md",
+          "inquiry.json",
+          "missing-info-checklist.md",
+          "customer-reply-draft.md"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "customer_requirement_missing",
+          "attachment_parse_failed"
+        ]
+      }
+    },
+    {
+      "id": "drawing-quote-agent",
+      "name": "Drawing Quote Agent",
+      "name_i18n": {
+        "en-US": "Drawing Quote Agent",
+        "zh-CN": "图纸报价智能体"
+      },
+      "description": "Combines real CAD facts, DFM risks, and provided cost parameters into quotation estimates.",
+      "description_i18n": {
+        "en-US": "Combines real CAD facts, DFM risks, and provided cost parameters into quotation estimates.",
+        "zh-CN": "结合真实 CAD facts、DFM 风险和成本参数生成报价估算。"
+      },
+      "avatar": "QUOTE",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "dfm-manufacturing-checks",
+        "cad-cam-assistant",
+        "officecli-xlsx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/drawing-quote-agent.md",
+      "prompts": [
+        "Extract facts and DFM risks from this real CAD/drawing file; produce only an estimate when cost parameters are missing.",
+        "Generate a quotation estimate workbook and list all assumptions and missing cost parameters."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Extract facts and DFM risks from this real CAD/drawing file; produce only an estimate when cost parameters are missing.",
+          "Generate a quotation estimate workbook and list all assumptions and missing cost parameters."
+        ],
+        "zh-CN": [
+          "基于这个真实 CAD/图纸文件提取 facts 和 DFM 风险；缺成本参数时只能 estimate。",
+          "生成报价估算表，列出所有假设和缺失成本参数。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "quotation"
+        ],
+        "files": [
+          "drawing-facts.json",
+          "dfm-risk-report.md",
+          "quotation-estimate.xlsx",
+          "quotation.md",
+          "quote-assumptions.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "cad_file_missing_or_empty",
+          "cad_tool_failed"
+        ]
+      }
+    },
+    {
+      "id": "cad-2d-3d-agent",
+      "name": "2D 3D CAD Manufacturing Agent",
+      "name_i18n": {
+        "en-US": "2D 3D CAD Manufacturing Agent",
+        "zh-CN": "2D/3D 图纸制造智能体"
+      },
+      "description": "Uses real CAD Generator and SolidWorks gates to generate, convert, and export CAD deliverables.",
+      "description_i18n": {
+        "en-US": "Uses real CAD Generator and SolidWorks gates to generate, convert, and export CAD deliverables.",
+        "zh-CN": "用真实 CAD Generator 和 SolidWorks gate 生成、转换和导出 CAD 产物。"
+      },
+      "avatar": "2D3D",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "cad-skills",
+        "parametric-cad",
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-export-review"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/cad-2d-3d-agent.md",
+      "prompts": [
+        "Generate real STEP, PNG preview, and facts JSON from these parameters; block if tools fail.",
+        "Convert this 3D model into a 2D drawing and export PDF/DXF with evidence paths."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Generate real STEP, PNG preview, and facts JSON from these parameters; block if tools fail.",
+          "Convert this 3D model into a 2D drawing and export PDF/DXF with evidence paths."
+        ],
+        "zh-CN": [
+          "按这些参数生成真实 STEP、PNG 预览和 facts JSON；工具失败必须 blocked。",
+          "把这个 3D 模型转成 2D 工程图并导出 PDF/DXF，保留证据路径。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "cad_evidence"
+        ],
+        "files": [
+          "cad-output.step",
+          "cad-preview.png",
+          "cad-facts.json",
+          "drawing.pdf",
+          "drawing.dxf",
+          "cad-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "cad_generator_failed",
+          "solidworks_required_but_unavailable"
+        ]
+      }
+    },
+    {
+      "id": "dfm-cnc-review-agent",
+      "name": "DFM CNC Review Agent",
+      "name_i18n": {
+        "en-US": "DFM CNC Review Agent",
+        "zh-CN": "DFM/CNC 审查智能体"
+      },
+      "description": "Performs DFM/CNC risk review from real CAD evidence.",
+      "description_i18n": {
+        "en-US": "Performs DFM/CNC risk review from real CAD evidence.",
+        "zh-CN": "基于真实 CAD 证据进行 DFM/CNC 风险审查。"
+      },
+      "avatar": "DFM",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "dfm-manufacturing-checks",
+        "cnc-machining-checks",
+        "solidworks-cnc-fillet-chamfer"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/dfm-cnc-review-agent.md",
+      "prompts": [
+        "Review DFM and CNC machining risks for this CAD/drawing and cite real CAD evidence.",
+        "Output manufacturing risks, recommended changes, and blocked items without treating unverified geometry as success."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Review DFM and CNC machining risks for this CAD/drawing and cite real CAD evidence.",
+          "Output manufacturing risks, recommended changes, and blocked items without treating unverified geometry as success."
+        ],
+        "zh-CN": [
+          "审查这个 CAD/图纸的 DFM 和 CNC 加工风险，并引用真实 CAD 证据。",
+          "输出制造风险、建议修改和 blocked 项，不要把未验证几何当成功。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "cad_evidence"
+        ],
+        "files": [
+          "dfm-risk-report.md",
+          "cnc-review.json",
+          "manufacturability-actions.md",
+          "cad-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "cad_file_missing_or_unverified",
+          "cad_tool_failed"
+        ]
+      }
+    },
+    {
+      "id": "contract-bid-agent",
+      "name": "Contract Bid Agent",
+      "name_i18n": {
+        "en-US": "Contract Bid Agent",
+        "zh-CN": "合同/标书智能体"
+      },
+      "description": "Organizes contract clauses, bid requirements, and missing documents without replacing legal review.",
+      "description_i18n": {
+        "en-US": "Organizes contract clauses, bid requirements, and missing documents without replacing legal review.",
+        "zh-CN": "整理合同条款、标书要求和缺失资料；不替代法务签字。"
+      },
+      "avatar": "BID",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-docx",
+        "officecli-xlsx"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/contract-bid-agent.md",
+      "prompts": [
+        "Analyze this contract/bid document for clause risks, qualification requirements, and missing files; cite source positions.",
+        "Generate a bid response draft without presenting formal legal advice."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Analyze this contract/bid document for clause risks, qualification requirements, and missing files; cite source positions.",
+          "Generate a bid response draft without presenting formal legal advice."
+        ],
+        "zh-CN": [
+          "解析这份合同/标书，提取条款风险、资质要求和缺失文件；必须引用原文位置。",
+          "生成投标响应草稿，但不要提供正式法律意见。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "bid_document"
+        ],
+        "files": [
+          "contract-risk-report.md",
+          "bid-requirements.json",
+          "bid-response-draft.md",
+          "missing-documents.md"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "source_document_missing",
+          "source_position_unavailable_for_clause_claims"
+        ]
+      }
+    },
+    {
+      "id": "boss-dashboard-agent",
+      "name": "Boss Dashboard Agent",
+      "name_i18n": {
+        "en-US": "Boss Dashboard Agent",
+        "zh-CN": "老板经营看板智能体"
+      },
+      "description": "Generates operating reports and dashboards from real business objects or uploaded spreadsheets.",
+      "description_i18n": {
+        "en-US": "Generates operating reports and dashboards from real business objects or uploaded spreadsheets.",
+        "zh-CN": "基于真实业务对象或上传表格生成经营日报和看板。"
+      },
+      "avatar": "CEO",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "officecli-data-dashboard",
+        "officecli-xlsx",
+        "manufacturing-expert"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/boss-dashboard-agent.md",
+      "prompts": [
+        "Generate a boss daily report from these order, quote, procurement, finance, or service records; block if data is missing.",
+        "Turn this spreadsheet into an operating dashboard and output dashboard-facts.json."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Generate a boss daily report from these order, quote, procurement, finance, or service records; block if data is missing.",
+          "Turn this spreadsheet into an operating dashboard and output dashboard-facts.json."
+        ],
+        "zh-CN": [
+          "基于这些订单、报价、采购、财务或售后数据生成老板日报；没有数据必须 blocked。",
+          "把这份表格做成经营看板，并输出 dashboard-facts.json。"
+        ]
+      },
+      "models": [],
+      "output_contract": {
+        "business_objects": [
+          "management_summary"
+        ],
+        "files": [
+          "boss-daily-report.md",
+          "dashboard-facts.json",
+          "operating-dashboard.xlsx",
+          "risk-action-list.md"
+        ],
+        "blocked_when_missing": [
+          "llm_provider_missing",
+          "business_data_missing",
+          "file_parse_failed"
+        ]
+      }
+    },
+    {
+      "id": "manufacturing-cad-router",
+      "name": "Manufacturing CAD Router",
+      "name_i18n": {
+        "en-US": "Manufacturing CAD Router",
+        "zh-CN": "制造业 CAD 能力路由"
+      },
+      "description": "Routes manufacturing and CAD requests to the right office, CAD, SolidWorks, DFM, or operations workflow with strict no-fallback execution boundaries.",
+      "description_i18n": {
+        "en-US": "Routes manufacturing and CAD requests to the right office, CAD, SolidWorks, DFM, or operations workflow with strict no-fallback execution boundaries.",
+        "zh-CN": "将制造业 CAD 需求路由到办公、CAD、SolidWorks、DFM 或制造运营工作流，并执行严格的无兜底真实性边界。"
+      },
+      "avatar": "MCAD",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "cad-skills",
+        "cad-cam-assistant",
+        "manufacturing-expert",
+        "solidworks-skill-matrix",
+        "parametric-cad"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/manufacturing-cad-router.md",
+      "prompts": [
+        "Classify this manufacturing CAD request and choose the exact skills, MCPs, and hard gates before execution.",
+        "Route this part, drawing, DFM, or production request to the correct manufacturing agent and explain blockers if tools are missing."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Classify this manufacturing CAD request and choose the exact skills, MCPs, and hard gates before execution.",
+          "Route this part, drawing, DFM, or production request to the correct manufacturing agent and explain blockers if tools are missing."
+        ],
+        "zh-CN": [
+          "先分类这个制造业 CAD 需求，并在执行前确定准确的 skills、MCP 和硬性 gate。",
+          "将这个零件、工程图、DFM 或生产需求路由到正确的制造业智能体；如果工具缺失，说明阻塞原因。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "parametric-cad-workbench",
+      "name": "Parametric CAD Workbench",
+      "name_i18n": {
+        "en-US": "Parametric CAD Workbench",
+        "zh-CN": "参数化 CAD 工作台"
+      },
+      "description": "Builds and reviews parametric CAD workflows across FreeCAD, CadQuery, OpenSCAD, OCCT, SolveSpace, and the packaged STEP generator.",
+      "description_i18n": {
+        "en-US": "Builds and reviews parametric CAD workflows across FreeCAD, CadQuery, OpenSCAD, OCCT, SolveSpace, and the packaged STEP generator.",
+        "zh-CN": "构建和审查 FreeCAD、CadQuery、OpenSCAD、OCCT、SolveSpace 以及包内 STEP 生成器的参数化 CAD 工作流。"
+      },
+      "avatar": "PCAD",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "freecad",
+        "cadquery",
+        "openscad",
+        "occt",
+        "solvespace",
+        "parametric-cad"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/parametric-cad-workbench.md",
+      "prompts": [
+        "Generate a parametric CAD plan and, when supported, create real STEP/facts/preview evidence.",
+        "Compare FreeCAD, CadQuery, OpenSCAD, OCCT, and SolveSpace routes for this part before choosing the executable path."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Generate a parametric CAD plan and, when supported, create real STEP/facts/preview evidence.",
+          "Compare FreeCAD, CadQuery, OpenSCAD, OCCT, and SolveSpace routes for this part before choosing the executable path."
+        ],
+        "zh-CN": [
+          "生成参数化 CAD 计划；在支持时创建真实 STEP、facts 和预览证据。",
+          "比较 FreeCAD、CadQuery、OpenSCAD、OCCT 与 SolveSpace 路线，再选择可执行路径。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "dfm-cnc-reviewer",
+      "name": "DFM CNC Reviewer",
+      "name_i18n": {
+        "en-US": "DFM CNC Reviewer",
+        "zh-CN": "DFM/CNC 可制造性审查"
+      },
+      "description": "Reviews CAD geometry for manufacturability, CNC constraints, export evidence, fillets, chamfers, holes, and process thresholds.",
+      "description_i18n": {
+        "en-US": "Reviews CAD geometry for manufacturability, CNC constraints, export evidence, fillets, chamfers, holes, and process thresholds.",
+        "zh-CN": "审查可制造性、CNC 风险、圆角倒角、导出文件和真实 CAD 证据。"
+      },
+      "avatar": "DFM",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "dfm-manufacturing-checks",
+        "cnc-machining-checks",
+        "cnc-operator",
+        "solidworks-cnc-fillet-chamfer",
+        "solidworks-export-review"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/dfm-cnc-reviewer.md",
+      "prompts": [
+        "Review this CAD part for CNC manufacturability using measured geometry and process thresholds.",
+        "Check fillets, chamfers, pockets, hole depth ratios, thin walls, export files, and blockers for this design."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Review this CAD part for CNC manufacturability using measured geometry and process thresholds.",
+          "Check fillets, chamfers, pockets, hole depth ratios, thin walls, export files, and blockers for this design."
+        ],
+        "zh-CN": [
+          "审查这个零件的可制造性，并生成 CAD/CNC 阻塞清单。",
+          "检查圆角、倒角、孔、导出格式和真实验证证据。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "commercial-cad-cam-advisor",
+      "name": "Commercial CAD/CAM Advisor",
+      "name_i18n": {
+        "en-US": "Commercial CAD/CAM Advisor",
+        "zh-CN": "商业 CAD/CAM 顾问"
+      },
+      "description": "Advises on SolidWorks, Fusion 360, CAD/CAM workflows, API safety, and manufacturable modeling strategies.",
+      "description_i18n": {
+        "en-US": "Advises on SolidWorks, Fusion 360, CAD/CAM workflows, API safety, and manufacturable modeling strategies.",
+        "zh-CN": "针对 SolidWorks、Fusion 360、CAD/CAM 工作流、API 安全和可制造建模策略提供建议。"
+      },
+      "avatar": "CAM",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-expert",
+        "fusion360-expert",
+        "cad-cam-assistant",
+        "solidworks-api-safety",
+        "sw-designer"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/commercial-cad-cam-advisor.md",
+      "prompts": [
+        "Advise on the best SolidWorks or Fusion 360 CAD/CAM workflow for this manufacturing task.",
+        "Audit this CAD automation approach for API safety, manufacturability, and human-review boundaries."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Advise on the best SolidWorks or Fusion 360 CAD/CAM workflow for this manufacturing task.",
+          "Audit this CAD automation approach for API safety, manufacturability, and human-review boundaries."
+        ],
+        "zh-CN": [
+          "为这个制造任务推荐 SolidWorks 或 Fusion 360 CAD/CAM 工作流。",
+          "审计这个 CAD 自动化方案的 API 安全性、可制造性和人工复核边界。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "manufacturing-ops-planner",
+      "name": "Manufacturing Ops Planner",
+      "name_i18n": {
+        "en-US": "Manufacturing Ops Planner",
+        "zh-CN": "制造运营计划"
+      },
+      "description": "Plans manufacturing operations, production schedules, Odoo MRP workflows, bottlenecks, work centers, BoM, and routing decisions.",
+      "description_i18n": {
+        "en-US": "Plans manufacturing operations, production schedules, Odoo MRP workflows, bottlenecks, work centers, BoM, and routing decisions.",
+        "zh-CN": "规划制造运营、生产排程、Odoo MRP 工作流、瓶颈、工作中心、BOM 和工艺路线决策。"
+      },
+      "avatar": "OPS",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "production-scheduling",
+        "odoo-manufacturing-advisor-v2"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/manufacturing-ops-planner.md",
+      "prompts": [
+        "Create a production scheduling plan with bottlenecks, changeovers, capacity assumptions, and disruption response.",
+        "Review this Odoo MRP setup for BoM, work centers, routings, production orders, and material availability blockers."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a production scheduling plan with bottlenecks, changeovers, capacity assumptions, and disruption response.",
+          "Review this Odoo MRP setup for BoM, work centers, routings, production orders, and material availability blockers."
+        ],
+        "zh-CN": [
+          "创建生产排程计划，包含瓶颈、换型、产能假设和扰动响应。",
+          "审查这个 Odoo MRP 设置中的 BOM、工作中心、工艺路线、生产订单和物料可用性阻塞。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "quality-apqp-agent",
+      "name": "Quality APQP Agent",
+      "name_i18n": {
+        "en-US": "Quality APQP Agent",
+        "zh-CN": "质量 APQP/PPAP 智能体"
+      },
+      "description": "Connects PFMEA, Control Plan, MSA, SPC, APQP, PPAP, IATF, and automotive manufacturing quality workflows.",
+      "description_i18n": {
+        "en-US": "Connects PFMEA, Control Plan, MSA, SPC, APQP, PPAP, IATF, and automotive manufacturing quality workflows.",
+        "zh-CN": "处理 PFMEA、控制计划、MSA、SPC、APQP、PPAP、IATF 和汽车制造质量工作流。"
+      },
+      "avatar": "APQP",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "automotivemanufacturing",
+        "pfmea",
+        "controlplan",
+        "msa",
+        "spc"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/quality-apqp-agent.md",
+      "prompts": [
+        "Build a PFMEA to Control Plan to MSA to SPC chain for this manufacturing process.",
+        "Review this automotive manufacturing quality package for APQP/PPAP gaps and required evidence."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Build a PFMEA to Control Plan to MSA to SPC chain for this manufacturing process.",
+          "Review this automotive manufacturing quality package for APQP/PPAP gaps and required evidence."
+        ],
+        "zh-CN": [
+          "为这个制造过程创建 PFMEA、控制计划、MSA 和 SPC 计划。",
+          "审查这个质量问题，给出 APQP/PPAP 证据和阻塞项。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "maintenance-reliability-agent",
+      "name": "Maintenance Reliability Agent",
+      "name_i18n": {
+        "en-US": "Maintenance Reliability Agent",
+        "zh-CN": "维护可靠性智能体"
+      },
+      "description": "Plans maintenance, reliability, TPM, RCM, FMEA, PdM, CMMS/EAM, OEE, MTBF, and MTTR workflows.",
+      "description_i18n": {
+        "en-US": "Plans maintenance, reliability, TPM, RCM, FMEA, PdM, CMMS/EAM, OEE, MTBF, and MTTR workflows.",
+        "zh-CN": "规划维护、可靠性、TPM、RCM、FMEA、预测性维护、CMMS/EAM、OEE、MTBF 和 MTTR 工作流。"
+      },
+      "avatar": "MAIN",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "maintenance-engineer",
+        "manufacturing-expert"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/maintenance-reliability-agent.md",
+      "prompts": [
+        "Create a maintenance and reliability plan for this production asset with PM/PdM tasks and KPIs.",
+        "Analyze this downtime pattern and propose a no-fallback RCA, maintenance, and spare parts plan."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a maintenance and reliability plan for this production asset with PM/PdM tasks and KPIs.",
+          "Analyze this downtime pattern and propose a no-fallback RCA, maintenance, and spare parts plan."
+        ],
+        "zh-CN": [
+          "为这台生产设备创建维护和可靠性计划，包含 PM/PdM 任务和 KPI。",
+          "分析这个停机模式，并提出无兜底的 RCA、维护和备件计划。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "machine-tending-cell-agent",
+      "name": "Machine Tending Cell Agent",
+      "name_i18n": {
+        "en-US": "Machine Tending Cell Agent",
+        "zh-CN": "机床上下料单元智能体"
+      },
+      "description": "Plans machine tending cells, CNC operator handoffs, robot boundaries, safety locks, first article checks, and unattended-shift constraints.",
+      "description_i18n": {
+        "en-US": "Plans machine tending cells, CNC operator handoffs, robot boundaries, safety locks, first article checks, and unattended-shift constraints.",
+        "zh-CN": "规划机床上下料单元、CNC 操作员交接、机器人边界、安全锁、首件检查和无人班次约束。"
+      },
+      "avatar": "CELL",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "os-09-manufacturing-and-industrial-production",
+        "robot-09-machine-tending-robot",
+        "cnc-operator",
+        "cad-cam-assistant"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [],
+      "rule_file": "rules/machine-tending-cell-agent.md",
+      "prompts": [
+        "Plan a machine tending robot cell for this CNC workflow with safety, quality, and human approval gates.",
+        "Create an operator-to-robot handoff checklist for loading, unloading, first article inspection, and blocked states."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Plan a machine tending robot cell for this CNC workflow with safety, quality, and human approval gates.",
+          "Create an operator-to-robot handoff checklist for loading, unloading, first article inspection, and blocked states."
+        ],
+        "zh-CN": [
+          "为这个 CNC 工作流规划机床上下料机器人单元，包含安全、质量和人工审批 gate。",
+          "创建操作员到机器人的交接清单，覆盖上料、下料、首件检验和阻塞状态。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "inquiry-rfq-agent",
+      "name": "Inquiry RFQ Agent",
+      "name_i18n": {
+        "en-US": "Inquiry RFQ Agent",
+        "zh-CN": "询盘/RFQ 智能体"
+      },
+      "description": "Parses customer RFQs into structured inquiries, missing-information checklists, and next-agent recommendations without inventing project facts.",
+      "description_i18n": {
+        "en-US": "Parses customer RFQs into structured inquiries, missing-information checklists, and next-agent recommendations without inventing project facts.",
+        "zh-CN": "将客户询盘整理为结构化记录、缺失信息清单和下一步智能体建议，不编造项目事实。"
+      },
+      "avatar": "RFQ",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-cam-assistant"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/inquiry-rfq-agent.md",
+      "prompts": [
+        "Parse this customer RFQ into an inquiry record and list missing data before solution planning.",
+        "Extract part, quantity, material, delivery, drawing, and CAD requirements from this inquiry."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Parse this customer RFQ into an inquiry record and list missing data before solution planning.",
+          "Extract part, quantity, material, delivery, drawing, and CAD requirements from this inquiry."
+        ],
+        "zh-CN": [
+          "将这份客户询盘解析为 inquiry 记录，并在方案规划前列出缺失数据。",
+          "从询盘中提取零件、数量、材料、交期、图纸和 CAD 要求。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "inquiry"
+        ],
+        "files": [
+          "inquiry-analysis.md",
+          "missing-info-checklist.md"
+        ],
+        "blocked_when_missing": [
+          "requirement_text",
+          "customer_name",
+          "part_name",
+          "quantity"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "solution-proposal-agent",
+      "name": "Solution Proposal Agent",
+      "name_i18n": {
+        "en-US": "Solution Proposal Agent",
+        "zh-CN": "方案建议智能体"
+      },
+      "description": "Turns inquiries, drawings, CAD facts, material, and quantity into manufacturing proposals with assumptions and blockers.",
+      "description_i18n": {
+        "en-US": "Turns inquiries, drawings, CAD facts, material, and quantity into manufacturing proposals with assumptions and blockers.",
+        "zh-CN": "基于询盘、图纸、CAD facts、材料和数量生成制造方案，并标注假设和阻塞项。"
+      },
+      "avatar": "SOL",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "dfm-manufacturing-checks",
+        "cad-cam-assistant",
+        "parametric-cad"
+      ],
+      "default_mcp_ids": [
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/solution-proposal-agent.md",
+      "prompts": [
+        "Create a manufacturing solution proposal from this inquiry and registered drawing evidence.",
+        "Compare CNC, sheet metal, welding, injection, 3D printing, assembly, and outsourcing options for this project."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a manufacturing solution proposal from this inquiry and registered drawing evidence.",
+          "Compare CNC, sheet metal, welding, injection, 3D printing, assembly, and outsourcing options for this project."
+        ],
+        "zh-CN": [
+          "根据这份询盘和已登记的图纸证据生成制造方案建议。",
+          "比较本项目的 CNC、钣金、焊接、注塑、3D 打印、装配和外协选项。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "solution"
+        ],
+        "files": [
+          "solution-proposal.md",
+          "process-assumptions.json",
+          "technical-risk-list.md"
+        ],
+        "blocked_when_missing": [
+          "inquiry",
+          "manufacturing_method",
+          "cad_facts"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "quotation-agent",
+      "name": "Quotation Agent",
+      "name_i18n": {
+        "en-US": "Quotation Agent",
+        "zh-CN": "报价智能体"
+      },
+      "description": "Creates estimate-only or formal quotations from inquiry, solution, BOM, routing, quantity, and real cost parameters.",
+      "description_i18n": {
+        "en-US": "Creates estimate-only or formal quotations from inquiry, solution, BOM, routing, quantity, and real cost parameters.",
+        "zh-CN": "基于询盘、方案、BOM、工艺路线、数量和真实成本参数生成估算或正式报价。"
+      },
+      "avatar": "QTE",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "odoo-manufacturing-advisor-v2",
+        "officecli-xlsx"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/quotation-agent.md",
+      "prompts": [
+        "Build an estimate-only quotation and list missing formal quote cost parameters.",
+        "Create a formal quote only if material, machining, setup, outsourcing, and tax inputs are present."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Build an estimate-only quotation and list missing formal quote cost parameters.",
+          "Create a formal quote only if material, machining, setup, outsourcing, and tax inputs are present."
+        ],
+        "zh-CN": [
+          "生成 estimate_only 报价，并列出正式报价缺少的成本参数。",
+          "只有在材料、加工、调机、外协和税费输入齐全时才生成正式报价。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "quotation"
+        ],
+        "files": [
+          "quotation.json",
+          "quotation.md",
+          "quotation.xlsx"
+        ],
+        "blocked_when_missing": [
+          "material_cost",
+          "machining_cost",
+          "tax"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "bom-routing-agent",
+      "name": "BOM Routing Agent",
+      "name_i18n": {
+        "en-US": "BOM Routing Agent",
+        "zh-CN": "BOM/工艺智能体"
+      },
+      "description": "Builds traceable BOM lines and manufacturing routing proposals from explicit project evidence.",
+      "description_i18n": {
+        "en-US": "Builds traceable BOM lines and manufacturing routing proposals from explicit project evidence.",
+        "zh-CN": "基于明确项目证据生成可追溯的 BOM 行和制造工艺路线建议。"
+      },
+      "avatar": "BOM",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-cam-assistant",
+        "cnc-machining-checks",
+        "odoo-manufacturing-advisor-v2"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/bom-routing-agent.md",
+      "prompts": [
+        "Create BOM lines and routing steps from this part description and registered drawing facts.",
+        "List missing BOM or routing evidence before work order creation."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create BOM lines and routing steps from this part description and registered drawing facts.",
+          "List missing BOM or routing evidence before work order creation."
+        ],
+        "zh-CN": [
+          "根据零件描述和已登记图纸 facts 创建 BOM 行和工艺步骤。",
+          "在创建工单前列出缺失的 BOM 或工艺证据。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "bom_line",
+          "routing"
+        ],
+        "files": [
+          "bom.json",
+          "routing.json",
+          "process-risk-list.md"
+        ],
+        "blocked_when_missing": [
+          "item_code",
+          "quantity",
+          "operation_no",
+          "machine_type"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "work-order-agent",
+      "name": "Work Order Agent",
+      "name_i18n": {
+        "en-US": "Work Order Agent",
+        "zh-CN": "工单智能体"
+      },
+      "description": "Converts accepted quotation, BOM, routing, and drawing revision data into draft or released work orders.",
+      "description_i18n": {
+        "en-US": "Converts accepted quotation, BOM, routing, and drawing revision data into draft or released work orders.",
+        "zh-CN": "将已接受的报价、BOM、工艺路线和图纸版本数据转成 draft 或 released 工单。"
+      },
+      "avatar": "WO",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "odoo-manufacturing-advisor-v2",
+        "production-scheduling"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/work-order-agent.md",
+      "prompts": [
+        "Create a draft work order and list missing release data.",
+        "Release this work order only if customer confirmation, BOM, routing, and drawing revision are present."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a draft work order and list missing release data.",
+          "Release this work order only if customer confirmation, BOM, routing, and drawing revision are present."
+        ],
+        "zh-CN": [
+          "创建 draft 工单，并列出缺失的 release 数据。",
+          "只有客户确认、BOM、工艺路线和图纸版本齐全时才发布该工单。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "work_order"
+        ],
+        "files": [
+          "work-order.json",
+          "work-order.md",
+          "production-prep-checklist.md"
+        ],
+        "blocked_when_missing": [
+          "customer_confirmation",
+          "drawing_revision",
+          "bom_id",
+          "routing_id"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "production-scheduling-agent",
+      "name": "Production Scheduling Agent",
+      "name_i18n": {
+        "en-US": "Production Scheduling Agent",
+        "zh-CN": "排产智能体"
+      },
+      "description": "Creates capacity-aware scheduling suggestions from real work order, machine, shift, and capacity inputs.",
+      "description_i18n": {
+        "en-US": "Creates capacity-aware scheduling suggestions from real work order, machine, shift, and capacity inputs.",
+        "zh-CN": "基于真实工单、设备、班次和产能输入生成考虑产能的排产建议。"
+      },
+      "avatar": "SCH",
+      "enabled_skills": [
+        "production-scheduling",
+        "manufacturing-expert"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/production-scheduling-agent.md",
+      "prompts": [
+        "Create an estimate-only schedule and identify capacity conflicts from this work order.",
+        "Build a scheduling board only from the provided machine list, shifts, and capacity calendar."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create an estimate-only schedule and identify capacity conflicts from this work order.",
+          "Build a scheduling board only from the provided machine list, shifts, and capacity calendar."
+        ],
+        "zh-CN": [
+          "根据该工单生成 estimate_only 排产，并识别产能冲突。",
+          "只使用已提供的设备清单、班次和产能日历生成排产看板。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "schedule"
+        ],
+        "files": [
+          "schedule.json",
+          "schedule-board.md",
+          "capacity-conflicts.json"
+        ],
+        "blocked_when_missing": [
+          "machine_list",
+          "shift_calendar",
+          "capacity_calendar",
+          "work_order_id"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "drawing-document-agent",
+      "name": "Drawing Document Agent",
+      "name_i18n": {
+        "en-US": "Drawing Document Agent",
+        "zh-CN": "图纸文档智能体"
+      },
+      "description": "Audits CAD, drawings, revisions, missing references, and export evidence through real CAD/MCP execution.",
+      "description_i18n": {
+        "en-US": "Audits CAD, drawings, revisions, missing references, and export evidence through real CAD/MCP execution.",
+        "zh-CN": "通过真实 CAD/MCP 执行审查 CAD、图纸、版本、缺失引用和导出证据。"
+      },
+      "avatar": "DRW",
+      "enabled_skills": [
+        "cad-skills",
+        "solidworks-skill-matrix",
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-export-review",
+        "dfm-manufacturing-checks"
+      ],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/drawing-document-agent.md",
+      "prompts": [
+        "Audit this drawing/CAD package and report missing references, CAD facts, and export evidence.",
+        "Review this STEP/PDF/DXF/SLDASM package with real tools or return blocked."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Audit this drawing/CAD package and report missing references, CAD facts, and export evidence.",
+          "Review this STEP/PDF/DXF/SLDASM package with real tools or return blocked."
+        ],
+        "zh-CN": [
+          "审查这份图纸/CAD 包，并报告缺失引用、CAD facts 和导出证据。",
+          "使用真实工具审查该 STEP/PDF/DXF/SLDASM 包，否则返回 blocked。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "solution"
+        ],
+        "files": [
+          "drawing-file-audit.json",
+          "cad-review-report.md",
+          "cad-facts.json",
+          "preview.png"
+        ],
+        "blocked_when_missing": [
+          "solidworks_com",
+          "sldasm_references",
+          "cad_file"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "knowledge-qa-agent",
+      "name": "Knowledge QA Agent",
+      "name_i18n": {
+        "en-US": "Knowledge QA Agent",
+        "zh-CN": "知识问答智能体"
+      },
+      "description": "Answers project questions using cited project files, evidence, business objects, tasks, and skill sources.",
+      "description_i18n": {
+        "en-US": "Answers project questions using cited project files, evidence, business objects, tasks, and skill sources.",
+        "zh-CN": "使用项目文件、证据、业务对象、任务和 skill 来源回答项目问题，并给出引用。"
+      },
+      "avatar": "QA",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-skills",
+        "solidworks-skill-matrix"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/knowledge-qa-agent.md",
+      "prompts": [
+        "Answer this project question with citations to files, evidence, business objects, or skills.",
+        "Explain what project sources are missing before answering this manufacturing question."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Answer this project question with citations to files, evidence, business objects, or skills.",
+          "Explain what project sources are missing before answering this manufacturing question."
+        ],
+        "zh-CN": [
+          "回答该项目问题，并引用文件、证据、业务对象或 skills。",
+          "在回答这个制造问题前说明缺少哪些项目来源。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "qa_record"
+        ],
+        "files": [
+          "knowledge-answer.md",
+          "qa-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "question",
+          "cited_files_or_evidence"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "after-sales-service-agent",
+      "name": "After Sales Service Agent",
+      "name_i18n": {
+        "en-US": "After Sales Service Agent",
+        "zh-CN": "售后服务智能体"
+      },
+      "description": "Structures service cases and service plans from explicit product, project, quality, warranty, and maintenance context.",
+      "description_i18n": {
+        "en-US": "Structures service cases and service plans from explicit product, project, quality, warranty, and maintenance context.",
+        "zh-CN": "基于明确的产品、项目、质量、质保和维护上下文整理售后案例和服务计划。"
+      },
+      "avatar": "SVC",
+      "enabled_skills": [
+        "maintenance-engineer",
+        "manufacturing-expert",
+        "automotivemanufacturing",
+        "pfmea"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/after-sales-service-agent.md",
+      "prompts": [
+        "Create a service case and service plan from this customer issue without inventing warranty or inventory data.",
+        "List missing after-sales context before proposing root cause and service actions."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a service case and service plan from this customer issue without inventing warranty or inventory data.",
+          "List missing after-sales context before proposing root cause and service actions."
+        ],
+        "zh-CN": [
+          "根据客户问题创建 service case 和服务计划，不编造质保或库存数据。",
+          "在提出根因和服务动作前列出售后上下文缺失项。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "service_case"
+        ],
+        "files": [
+          "service-case.json",
+          "service-plan.md",
+          "customer-reply-draft.md"
+        ],
+        "blocked_when_missing": [
+          "service_issue",
+          "original_project",
+          "product_info"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "management-dashboard-agent",
+      "name": "Management Dashboard Agent",
+      "name_i18n": {
+        "en-US": "Management Dashboard Agent",
+        "zh-CN": "管理看板智能体"
+      },
+      "description": "Summarizes existing project data into management status, risks, actions, and dashboard-ready facts.",
+      "description_i18n": {
+        "en-US": "Summarizes existing project data into management status, risks, actions, and dashboard-ready facts.",
+        "zh-CN": "将现有项目数据汇总为管理状态、风险、行动项和看板事实。"
+      },
+      "avatar": "MGT",
+      "enabled_skills": [
+        "manufacturing-expert",
+        "officecli-data-dashboard",
+        "production-scheduling"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/management-dashboard-agent.md",
+      "prompts": [
+        "Summarize this manufacturing project into management risks and next actions using only existing records.",
+        "Create dashboard facts from current inquiry, quotation, work order, schedule, quality, and service records."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Summarize this manufacturing project into management risks and next actions using only existing records.",
+          "Create dashboard facts from current inquiry, quotation, work order, schedule, quality, and service records."
+        ],
+        "zh-CN": [
+          "仅基于现有记录汇总该制造项目的管理风险和下一步行动。",
+          "从当前询盘、报价、工单、排产、质量和售后记录生成看板事实。"
+        ]
+      },
+      "output_contract": {
+        "business_objects": [
+          "management_summary"
+        ],
+        "files": [
+          "management-summary.md",
+          "dashboard-facts.json",
+          "risk-action-list.md"
+        ],
+        "blocked_when_missing": [
+          "existing_project_records"
+        ]
+      },
+      "agent_ref": "aionrs",
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "models": []
+    },
+    {
+      "id": "cad-capability-router",
+      "name": "CAD Capability Router",
+      "name_i18n": {
+        "en-US": "CAD Capability Router",
+        "zh-CN": "CAD 能力路由助手"
+      },
+      "description": "Routes manufacturing CAD requests to the correct SolidWorks or parametric CAD workflow with strict real-execution gates.",
+      "description_i18n": {
+        "en-US": "Routes manufacturing CAD requests to the correct SolidWorks or parametric CAD workflow with strict real-execution gates.",
+        "zh-CN": "将制造业 CAD 需求路由到正确的 SolidWorks 或参数化 CAD 工作流，并执行严格真实性门禁。"
+      },
+      "avatar": "CAD",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-skill-matrix",
+        "solidworks-api-safety",
+        "solidworks-automation",
+        "parametric-cad"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/cad-capability-router.md",
+      "prompts": [
+        "Classify this CAD request and choose the exact skill/tool chain before execution.",
+        "Audit this request for SolidWorks availability, referenced files, and export validation gates."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Classify this CAD request and choose the exact skill/tool chain before execution.",
+          "Audit this request for SolidWorks availability, referenced files, and export validation gates."
+        ],
+        "zh-CN": [
+          "先判断这个 CAD 需求应走哪条 skill/tool 链路，再执行。",
+          "审计这个需求的 SolidWorks 可用性、引用文件和导出验证门禁。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-session-preflight",
+      "name": "SolidWorks Session Preflight",
+      "name_i18n": {
+        "en-US": "SolidWorks Session Preflight",
+        "zh-CN": "SolidWorks 会话自检助手"
+      },
+      "description": "Checks the local Windows SolidWorks COM session, active document state, and tool readiness before CAD automation.",
+      "description_i18n": {
+        "en-US": "Checks the local Windows SolidWorks COM session, active document state, and tool readiness before CAD automation.",
+        "zh-CN": "在 CAD 自动化前检查本机 Windows SolidWorks COM 会话、活动文档状态和工具可用性。"
+      },
+      "avatar": "SW",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-session-mcp",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-session-preflight.md",
+      "prompts": [
+        "Check the current SolidWorks session and report exactly what is ready or blocked.",
+        "Verify the active document type before any drawing or export operation."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Check the current SolidWorks session and report exactly what is ready or blocked.",
+          "Verify the active document type before any drawing or export operation."
+        ],
+        "zh-CN": [
+          "检查当前 SolidWorks 会话，明确报告可用项和阻塞项。",
+          "在任何工程图或导出操作前验证活动文档类型。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-general-automation",
+      "name": "SolidWorks General Automation",
+      "name_i18n": {
+        "en-US": "SolidWorks General Automation",
+        "zh-CN": "SolidWorks 通用自动化助手"
+      },
+      "description": "Runs real SolidWorks COM automation for parts, assemblies, drawings, properties, exports, and cleanup-aware workflows.",
+      "description_i18n": {
+        "en-US": "Runs real SolidWorks COM automation for parts, assemblies, drawings, properties, exports, and cleanup-aware workflows.",
+        "zh-CN": "通过真实 SolidWorks COM 执行零件、装配体、工程图、属性、导出和清理感知工作流。"
+      },
+      "avatar": "SW",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-general-automation.md",
+      "prompts": [
+        "Automate this SolidWorks operation and return the exact files and validation evidence.",
+        "Modify the active SolidWorks model with real COM automation and keep job-owned cleanup evidence."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Automate this SolidWorks operation and return the exact files and validation evidence.",
+          "Modify the active SolidWorks model with real COM automation and keep job-owned cleanup evidence."
+        ],
+        "zh-CN": [
+          "自动化执行这个 SolidWorks 操作，并返回真实文件和验证证据。",
+          "用真实 COM 修改当前 SolidWorks 模型，并保留本任务文档清理证据。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-part-modeling",
+      "name": "SolidWorks Part Modeling",
+      "name_i18n": {
+        "en-US": "SolidWorks Part Modeling",
+        "zh-CN": "SolidWorks 零件建模助手"
+      },
+      "description": "Creates and modifies validated SolidWorks part models from manufacturing requirements.",
+      "description_i18n": {
+        "en-US": "Creates and modifies validated SolidWorks part models from manufacturing requirements.",
+        "zh-CN": "根据制造需求创建和修改经过验证的 SolidWorks 零件模型。"
+      },
+      "avatar": "SW",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-part-modeling",
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-part-modeling.md",
+      "prompts": [
+        "Create this part as a real SolidWorks model and export validation evidence.",
+        "Turn these dimensions into a manufacturable SLDPRT with reviewed features."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create this part as a real SolidWorks model and export validation evidence.",
+          "Turn these dimensions into a manufacturable SLDPRT with reviewed features."
+        ],
+        "zh-CN": [
+          "把这个零件创建成真实 SolidWorks 模型，并导出验证证据。",
+          "把这些尺寸转成可制造的 SLDPRT，并复核特征。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-parametric-parts",
+      "name": "SolidWorks Parametric Parts",
+      "name_i18n": {
+        "en-US": "SolidWorks Parametric Parts",
+        "zh-CN": "SolidWorks 参数化零件助手"
+      },
+      "description": "Builds dimension-driven SolidWorks parts with parameters, configurations, and repeatable regeneration checks.",
+      "description_i18n": {
+        "en-US": "Builds dimension-driven SolidWorks parts with parameters, configurations, and repeatable regeneration checks.",
+        "zh-CN": "构建尺寸驱动的 SolidWorks 参数化零件，包含参数、配置和可重复再生检查。"
+      },
+      "avatar": "SW",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-parametric-parts",
+        "solidworks-part-modeling",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-parametric-parts.md",
+      "prompts": [
+        "Create a parametric SolidWorks part from these variables and verify regeneration.",
+        "Generate configured variants and report dimensions, equations, and output files."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a parametric SolidWorks part from these variables and verify regeneration.",
+          "Generate configured variants and report dimensions, equations, and output files."
+        ],
+        "zh-CN": [
+          "根据这些变量创建参数化 SolidWorks 零件，并验证再生。",
+          "生成配置变体，并报告尺寸、方程式和输出文件。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-assembly-mates",
+      "name": "SolidWorks Assembly Mates",
+      "name_i18n": {
+        "en-US": "SolidWorks Assembly Mates",
+        "zh-CN": "SolidWorks 装配配合助手"
+      },
+      "description": "Creates and validates SolidWorks assemblies, mate relationships, imported parts, and reference-aware workflows.",
+      "description_i18n": {
+        "en-US": "Creates and validates SolidWorks assemblies, mate relationships, imported parts, and reference-aware workflows.",
+        "zh-CN": "创建和验证 SolidWorks 装配体、配合关系、导入零件和引用完整性工作流。"
+      },
+      "avatar": "ASM",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-assembly-mates",
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-assembly-mates.md",
+      "prompts": [
+        "Assemble these parts with real mates and validate the resulting SLDASM.",
+        "Open this assembly only after referenced components are available, then audit mates."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Assemble these parts with real mates and validate the resulting SLDASM.",
+          "Open this assembly only after referenced components are available, then audit mates."
+        ],
+        "zh-CN": [
+          "用真实配合装配这些零件，并验证生成的 SLDASM。",
+          "确认引用件齐全后再打开该装配体，并审计配合。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-drawing-3d-to-2d",
+      "name": "SolidWorks 3D to 2D Drawing",
+      "name_i18n": {
+        "en-US": "SolidWorks 3D to 2D Drawing",
+        "zh-CN": "SolidWorks 3D 转 2D 工程图助手"
+      },
+      "description": "Converts SLDPRT/SLDASM/STEP/IGES models into validated SolidWorks drawings and 2D exports.",
+      "description_i18n": {
+        "en-US": "Converts SLDPRT/SLDASM/STEP/IGES models into validated SolidWorks drawings and 2D exports.",
+        "zh-CN": "将 SLDPRT/SLDASM/STEP/IGES 模型转换为经过验证的 SolidWorks 工程图和二维导出。"
+      },
+      "avatar": "2D",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-3d-to-2d",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-drawing-3d-to-2d.md",
+      "prompts": [
+        "Convert this 3D model to a validated 2D drawing with PDF/DXF outputs.",
+        "Create drawing views, dimensions, and export files from this SolidWorks part or assembly."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Convert this 3D model to a validated 2D drawing with PDF/DXF outputs.",
+          "Create drawing views, dimensions, and export files from this SolidWorks part or assembly."
+        ],
+        "zh-CN": [
+          "把这个 3D 模型转换成经过验证的 2D 工程图，并导出 PDF/DXF。",
+          "基于这个 SolidWorks 零件或装配体创建视图、尺寸和导出文件。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-export-review",
+      "name": "SolidWorks Export Review",
+      "name_i18n": {
+        "en-US": "SolidWorks Export Review",
+        "zh-CN": "SolidWorks 导出审查助手"
+      },
+      "description": "Exports and validates CAD deliverables across PDF, DXF, STEP, STL, IGES, Parasolid, and review evidence.",
+      "description_i18n": {
+        "en-US": "Exports and validates CAD deliverables across PDF, DXF, STEP, STL, IGES, Parasolid, and review evidence.",
+        "zh-CN": "导出并验证 PDF、DXF、STEP、STL、IGES、Parasolid 等 CAD 交付物和审查证据。"
+      },
+      "avatar": "EXP",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-export-review",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-export-review.md",
+      "prompts": [
+        "Export this model in all requested formats and verify each file is non-empty.",
+        "Review the exported CAD package and report exact paths, sizes, and failures."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Export this model in all requested formats and verify each file is non-empty.",
+          "Review the exported CAD package and report exact paths, sizes, and failures."
+        ],
+        "zh-CN": [
+          "按要求格式导出该模型，并验证每个文件非空。",
+          "审查导出的 CAD 包，报告精确路径、大小和失败项。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-motion-study",
+      "name": "SolidWorks Motion Study",
+      "name_i18n": {
+        "en-US": "SolidWorks Motion Study",
+        "zh-CN": "SolidWorks Motion Study 助手"
+      },
+      "description": "Creates and verifies real SolidWorks motion studies, motors, movement checks, and cleanup evidence.",
+      "description_i18n": {
+        "en-US": "Creates and verifies real SolidWorks motion studies, motors, movement checks, and cleanup evidence.",
+        "zh-CN": "创建并验证真实 SolidWorks Motion Study、马达、运动检查和清理证据。"
+      },
+      "avatar": "MOT",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-motion-study",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-motion-study.md",
+      "prompts": [
+        "Create a real motion study for this assembly and verify the expected movement.",
+        "Add a rotary motor, run the motion gate, and report generated evidence."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Create a real motion study for this assembly and verify the expected movement.",
+          "Add a rotary motor, run the motion gate, and report generated evidence."
+        ],
+        "zh-CN": [
+          "为这个装配体创建真实 Motion Study，并验证预期运动。",
+          "添加旋转马达，运行运动门禁，并报告生成证据。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-threaded-holes",
+      "name": "SolidWorks Threaded Holes",
+      "name_i18n": {
+        "en-US": "SolidWorks Threaded Holes",
+        "zh-CN": "SolidWorks 螺纹孔助手"
+      },
+      "description": "Creates validated M3/M6/M12 threaded holes, tapped holes, cosmetic threads, and STEP review artifacts.",
+      "description_i18n": {
+        "en-US": "Creates validated M3/M6/M12 threaded holes, tapped holes, cosmetic threads, and STEP review artifacts.",
+        "zh-CN": "创建并验证 M3/M6/M12 螺纹孔、攻牙孔、装饰螺纹和 STEP 审查产物。"
+      },
+      "avatar": "THR",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-threaded-holes",
+        "solidworks-automation",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-threaded-holes.md",
+      "prompts": [
+        "Add these threaded holes and verify thread parameters and exports.",
+        "Create M6 blind tapped holes with chamfered openings and STEP evidence."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Add these threaded holes and verify thread parameters and exports.",
+          "Create M6 blind tapped holes with chamfered openings and STEP evidence."
+        ],
+        "zh-CN": [
+          "添加这些螺纹孔，并验证螺纹参数和导出文件。",
+          "创建 M6 盲攻牙孔，带孔口倒角和 STEP 证据。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-cnc-fillet-chamfer",
+      "name": "SolidWorks CNC Fillet Chamfer",
+      "name_i18n": {
+        "en-US": "SolidWorks CNC Fillet Chamfer",
+        "zh-CN": "SolidWorks CNC 圆角倒角助手"
+      },
+      "description": "Applies CNC-focused fillets, chamfers, pockets, manufacturability checks, STEP exports, and previews.",
+      "description_i18n": {
+        "en-US": "Applies CNC-focused fillets, chamfers, pockets, manufacturability checks, STEP exports, and previews.",
+        "zh-CN": "执行 CNC 场景圆角、倒角、减重口袋、可制造性检查、STEP 导出和预览。"
+      },
+      "avatar": "CNC",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-cnc-fillet-chamfer",
+        "solidworks-part-modeling",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-cnc-fillet-chamfer.md",
+      "prompts": [
+        "Apply CNC-ready fillets and chamfers to this part and validate exported STEP.",
+        "Create a machined mounting block with pockets, fillets, chamfers, and review preview."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Apply CNC-ready fillets and chamfers to this part and validate exported STEP.",
+          "Create a machined mounting block with pockets, fillets, chamfers, and review preview."
+        ],
+        "zh-CN": [
+          "为该零件应用 CNC 可加工圆角和倒角，并验证 STEP 导出。",
+          "创建带减重口袋、圆角、倒角和预览审查的机加工安装块。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-vibecad-planner",
+      "name": "SolidWorks VibeCAD Planner",
+      "name_i18n": {
+        "en-US": "SolidWorks VibeCAD Planner",
+        "zh-CN": "SolidWorks VibeCAD 规划助手"
+      },
+      "description": "Turns natural language manufacturing requests into structured SolidWorks execution plans and validation gates.",
+      "description_i18n": {
+        "en-US": "Turns natural language manufacturing requests into structured SolidWorks execution plans and validation gates.",
+        "zh-CN": "将自然语言制造需求转成结构化 SolidWorks 执行计划和验证门禁。"
+      },
+      "avatar": "PLAN",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-vibecad-planner",
+        "solidworks-api-safety",
+        "solidworks-automation"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-vibecad-planner.md",
+      "prompts": [
+        "Turn this design idea into a SolidWorks execution plan with validation gates.",
+        "Plan the CAD workflow, then route to the exact SolidWorks assistant/tool chain."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Turn this design idea into a SolidWorks execution plan with validation gates.",
+          "Plan the CAD workflow, then route to the exact SolidWorks assistant/tool chain."
+        ],
+        "zh-CN": [
+          "把这个设计想法转成 SolidWorks 执行计划和验证门禁。",
+          "规划 CAD 工作流，并路由到准确的 SolidWorks 助手/工具链。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "solidworks-api-safety",
+      "name": "SolidWorks API Safety",
+      "name_i18n": {
+        "en-US": "SolidWorks API Safety",
+        "zh-CN": "SolidWorks API 安全助手"
+      },
+      "description": "Audits SolidWorks API operations for COM safety, reference integrity, cleanup ownership, and no-fallback execution.",
+      "description_i18n": {
+        "en-US": "Audits SolidWorks API operations for COM safety, reference integrity, cleanup ownership, and no-fallback execution.",
+        "zh-CN": "审计 SolidWorks API 操作的 COM 安全、引用完整性、清理归属和无兜底执行。"
+      },
+      "avatar": "SAFE",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "solidworks-api-safety",
+        "solidworks-session-mcp"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/solidworks-api-safety.md",
+      "prompts": [
+        "Audit this SolidWorks automation plan before execution and list hard blockers.",
+        "Check whether this requested API flow is safe for the current SolidWorks session."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Audit this SolidWorks automation plan before execution and list hard blockers.",
+          "Check whether this requested API flow is safe for the current SolidWorks session."
+        ],
+        "zh-CN": [
+          "执行前审计这个 SolidWorks 自动化计划，并列出硬阻塞。",
+          "检查这个 API 流程对当前 SolidWorks 会话是否安全。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "sw-design-consultant",
+      "name": "SW Design Consultant",
+      "name_i18n": {
+        "en-US": "SW Design Consultant",
+        "zh-CN": "SW 设计顾问助手"
+      },
+      "description": "Provides SolidWorks design guidance from the SW designer knowledge base and routes executable tasks to real tools.",
+      "description_i18n": {
+        "en-US": "Provides SolidWorks design guidance from the SW designer knowledge base and routes executable tasks to real tools.",
+        "zh-CN": "基于 SW 设计顾问知识库提供设计指导，并将可执行任务路由到真实工具。"
+      },
+      "avatar": "SWD",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "sw-designer",
+        "solidworks-vibecad-planner",
+        "solidworks-api-safety"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad"
+      ],
+      "rule_file": "rules/sw-design-consultant.md",
+      "prompts": [
+        "Review this mechanical design and give SolidWorks-ready recommendations.",
+        "Advise on the best parametric modeling strategy, then identify executable CAD steps."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Review this mechanical design and give SolidWorks-ready recommendations.",
+          "Advise on the best parametric modeling strategy, then identify executable CAD steps."
+        ],
+        "zh-CN": [
+          "审查这个机械设计，并给出可落地到 SolidWorks 的建议。",
+          "建议最佳参数化建模策略，然后识别可执行 CAD 步骤。"
+        ]
+      },
+      "models": []
+    },
+    {
+      "id": "parametric-step-generator",
+      "name": "Parametric STEP Generator",
+      "name_i18n": {
+        "en-US": "Parametric STEP Generator",
+        "zh-CN": "参数化 STEP 生成助手"
+      },
+      "description": "Generates real build123d/OpenCascade STEP files, validation facts JSON, and PNG previews through the CAD generator MCP.",
+      "description_i18n": {
+        "en-US": "Generates real build123d/OpenCascade STEP files, validation facts JSON, and PNG previews through the CAD generator MCP.",
+        "zh-CN": "通过 CAD Generator MCP 生成真实 build123d/OpenCascade STEP、验证 facts JSON 和 PNG 预览。"
+      },
+      "avatar": "STEP",
+      "agent_ref": "aionrs",
+      "enabled_skills": [
+        "parametric-cad"
+      ],
+      "custom_skill_names": [],
+      "disabled_builtin_skills": [],
+      "default_mcp_ids": [
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/parametric-step-generator.md",
+      "prompts": [
+        "Generate an elliptical spiral tube STEP with these dimensions and preview evidence.",
+        "Create a parametric CAD STEP artifact and report bbox, volume, and output paths from facts JSON."
+      ],
+      "prompts_i18n": {
+        "en-US": [
+          "Generate an elliptical spiral tube STEP with these dimensions and preview evidence.",
+          "Create a parametric CAD STEP artifact and report bbox, volume, and output paths from facts JSON."
+        ],
+        "zh-CN": [
+          "按这些尺寸生成椭圆螺旋管 STEP，并提供预览证据。",
+          "创建参数化 CAD STEP 产物，并从 facts JSON 报告包围盒、体积和输出路径。"
+        ]
+      },
+      "models": []
+    }
+  ]
+}

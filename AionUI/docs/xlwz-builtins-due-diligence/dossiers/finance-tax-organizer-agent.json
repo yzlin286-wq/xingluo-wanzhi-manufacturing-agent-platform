@@ -1,0 +1,89 @@
+{
+  "agent_id": "finance-tax-organizer-agent",
+  "display_name": "Finance Tax Organizer Agent",
+  "display_name_zh": "财税整理智能体",
+  "category": "finance-docs",
+  "archetype": "finance",
+  "manifest_rule_file": "rules/finance-tax-organizer-agent.md",
+  "home_visible": true,
+  "status": "partial",
+  "score": 68,
+  "target_user": "Finance, AP, admin, tax organizer, or SMB owner organizing invoices and financial documents.",
+  "paid_motivation": "Reduces manual ledger preparation and document reconciliation effort.",
+  "real_cases": [
+    {
+      "title": "Prebuilt invoice extraction model",
+      "organization_or_project": "Microsoft Azure Document Intelligence",
+      "source_id": "azureInvoice",
+      "evidence_url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0",
+      "source_type": "official_doc",
+      "evidence_summary": "Official docs describe extracting fields and line items from PDFs, scans, and images.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "GPT-4o invoice processing pipeline",
+      "organization_or_project": "ruizguille/invoice-processing",
+      "source_id": "invoiceGptGithub",
+      "evidence_url": "https://github.com/ruizguille/invoice-processing",
+      "source_type": "github_repo",
+      "evidence_summary": "Repository processes PDF invoices, validates data, performs analysis, and generates Excel output.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/model-overview?view=doc-intel-4.0.0"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/auto-vendr-invc-process"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Works for provided PDFs, images, text, and spreadsheets when readable by local tools or a vision-capable model.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Organize supplied finance/tax documents into a checklist, ledger, and risk notes without filing advice.",
+    "blocked_when": [
+      "No formal tax filing or regulated advice.",
+      "Image/PDF extraction blocks if no vision/OCR path is available."
+    ]
+  },
+  "capability_gaps": [
+    "No formal tax filing or regulated advice.",
+    "Image/PDF extraction blocks if no vision/OCR path is available."
+  ],
+  "evidence_urls": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0",
+    "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/model-overview?view=doc-intel-4.0.0",
+    "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/auto-vendr-invc-process",
+    "https://www.auxis.com/case-study/accounts-payable-automation-case-study-for-retailer/",
+    "https://ramp.com/blog/accounts-payable/ap-automation-case-studies",
+    "https://github.com/ypratap11/invoice-processing-ai",
+    "https://github.com/ruizguille/invoice-processing",
+    "https://www.journalofaccountancy.com/issues/2025/jun/real-life-ways-accountants-are-using-ai/",
+    "https://docs.sheetjs.com/docs/"
+  ],
+  "evidence_source_ids": [
+    "azureInvoice",
+    "azureDocModels",
+    "coupaApCases",
+    "auxisApCase",
+    "rampApCases",
+    "invoiceAiGithub",
+    "invoiceGptGithub",
+    "journalAccountancyAi",
+    "sheetjsDocs"
+  ],
+  "pm_decision": "PARTIAL: finance-tax-organizer-agent has real market/use evidence, but production delivery depends on user files, local tools, or domain data that must be verified per job."
+}

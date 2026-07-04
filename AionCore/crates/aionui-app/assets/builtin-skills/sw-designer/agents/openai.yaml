@@ -1,0 +1,4 @@
+interface:
+  display_name: "SW Designer"
+  short_description: "SolidWorks design knowledge foundation"
+  default_prompt: "Use $sw-designer to handle this SolidWorks task with real CAD validation."

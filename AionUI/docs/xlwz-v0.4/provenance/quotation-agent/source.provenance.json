@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "frappe/erpnext",
+  "url": "https://github.com/frappe/erpnext",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/quotation-agent.md",
+  "commit": "ecc8ec672bab513619ae35cdb7dde49b264cc722",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "a42018dc01c912640be6a8a0d5e84568bc43931fa030a64f6ef47d924ebeecbf",
+  "license": "GPL-3.0",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

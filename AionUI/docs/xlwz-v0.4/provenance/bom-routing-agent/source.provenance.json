@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "frappe/erpnext;OCA/manufacture",
+  "url": "https://github.com/frappe/erpnext;https://github.com/OCA/manufacture",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/bom-routing-agent.md",
+  "commit": "ecc8ec672bab513619ae35cdb7dde49b264cc722;bb254b850423e9eafe24a9cd966dbf26c5406ffd",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "0c02364f878e2f284bd60a63de94d6c67a89c8818089c5fef8bbc91171c61d2d",
+  "license": "GPL-3.0;AGPL-3.0",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

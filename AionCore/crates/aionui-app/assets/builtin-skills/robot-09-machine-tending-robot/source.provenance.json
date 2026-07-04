@@ -1,0 +1,16 @@
+{
+  "slug": "robot-09-machine-tending-robot",
+  "repo": "https://github.com/TuringWorks/civstack",
+  "source_path": "skills/09-manufacturing-and-industrial-production/robots/machine-tending-robot/SKILL.md",
+  "commit": "dce74595d8d9d33bf7a38e3714707e4c5d47e46f",
+  "raw_url": "https://raw.githubusercontent.com/TuringWorks/civstack/dce74595d8d9d33bf7a38e3714707e4c5d47e46f/skills/09-manufacturing-and-industrial-production/robots/machine-tending-robot/SKILL.md",
+  "source_sha256": "286ef7dd5156bd345850ae525ac244a5ba7201e07b680adb31b89be18fe6ecdd",
+  "packaged_skill_sha256": "65478f41883ca8a9311f5e0dff79d1077f728c81ffed85f8453fe016438ce7a2",
+  "imported_at": "2026-07-02T18:22:19.414Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "sha256": "d82166344c79ad466fe7c9e8ea9612c9b7ce3b81ea5b34f8db23c0f996277cc8"
+  },
+  "notes": []
+}

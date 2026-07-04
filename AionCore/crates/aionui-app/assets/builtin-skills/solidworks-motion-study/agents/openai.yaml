@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Motion Study"
+  short_description: "Motion studies and motors"
+  default_prompt: "Use $solidworks-motion-study to handle this SolidWorks task with real CAD validation."

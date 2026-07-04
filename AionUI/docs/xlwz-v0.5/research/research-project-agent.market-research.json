@@ -1,0 +1,29 @@
+{
+  "research_status": "pass",
+  "agent_id": "research-project-agent",
+  "buyer_persona": "高校教师、科研秘书、企业研发负责人、咨询顾问",
+  "willingness_to_pay": "medium",
+  "market_maturity": "medium",
+  "platform_maturity": "adapter",
+  "runtime_policy": [
+    "Use only the configured real LLM provider plus local files, Office skills, CAD Generator, SolidWorks MCP, and existing AionCore objects.",
+    "Do not call Tavily, Brave, Azure OCR, Google Document AI, Odoo, ERPNext, QuickBooks, Xero, or similar external SaaS APIs at runtime unless a future explicit adapter is configured and verified.",
+    "When the configured LLM or local tools cannot prove a claim, output blocked or missing with evidence instead of fabricating data."
+  ],
+  "outputs": [
+    "research-topic-analysis.md",
+    "literature-map.md",
+    "proposal-draft.md",
+    "reviewer-comments.md",
+    "research-evidence.json"
+  ],
+  "blocked_conditions": [
+    "llm_provider_missing",
+    "missing_sources_for_literature_or_policy_claims"
+  ],
+  "official_sources": [
+    "https://developers.openalex.org/api-reference/introduction",
+    "https://www.semanticscholar.org/product/api",
+    "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+  ]
+}

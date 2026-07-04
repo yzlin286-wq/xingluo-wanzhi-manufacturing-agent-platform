@@ -1,0 +1,89 @@
+{
+  "agent_id": "parametric-step-generator",
+  "display_name": "Parametric STEP Generator",
+  "display_name_zh": "参数化 STEP 生成助手",
+  "category": "cad-manufacturing",
+  "archetype": "cad",
+  "manifest_rule_file": "rules/parametric-step-generator.md",
+  "home_visible": false,
+  "status": "pass",
+  "score": 84,
+  "target_user": "Mechanical engineer, CAD operator, CNC programmer, or technical sales engineer.",
+  "paid_motivation": "Reduces repetitive CAD generation, review preparation, and manufacturing-document handoff.",
+  "real_cases": [
+    {
+      "title": "Parametric CAD generation with STEP output",
+      "organization_or_project": "CadQuery project",
+      "source_id": "cadqueryDocs",
+      "evidence_url": "https://cadquery.readthedocs.io/",
+      "source_type": "official_doc",
+      "evidence_summary": "Official docs describe scriptable parametric CAD modeling and high-quality CAD exports.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "Python scripting for CAD automation",
+      "organization_or_project": "FreeCAD project",
+      "source_id": "freecadPython",
+      "evidence_url": "https://wiki.freecad.org/Python_scripting_tutorial",
+      "source_type": "official_doc",
+      "evidence_summary": "Official FreeCAD docs show Python scripting as an automation path for CAD workflows.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://cadquery.readthedocs.io/"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://cadquery.readthedocs.io/en/latest/importexport.html"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://github.com/CadQuery/cadquery"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Fits local CAD Generator and file artifact validation; formal manufacturing approval still needs engineering review.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Generate parameterized STEP artifacts with validation facts and image preview.",
+    "blocked_when": [
+      "No default CAM quoting database.",
+      "Generated geometry must be validated with real files and screenshots."
+    ]
+  },
+  "capability_gaps": [
+    "No default CAM quoting database.",
+    "Generated geometry must be validated with real files and screenshots."
+  ],
+  "evidence_urls": [
+    "https://cadquery.readthedocs.io/",
+    "https://cadquery.readthedocs.io/en/latest/importexport.html",
+    "https://github.com/CadQuery/cadquery",
+    "https://wiki.freecad.org/Python_scripting_tutorial",
+    "https://wiki.freecad.org/FreeCAD_Scripting_Basics",
+    "https://dev.opencascade.org/doc/overview/html/occt_user_guides__step.html",
+    "https://github.com/CadQuery/awesome-cadquery",
+    "https://www.opencascade.com/products/cad-assistant/",
+    "https://github.com/RylanLN/SolidWorks-Automation-Tool"
+  ],
+  "evidence_source_ids": [
+    "cadqueryDocs",
+    "cadqueryImportExport",
+    "cadqueryGithub",
+    "freecadPython",
+    "freecadBasics",
+    "occtStep",
+    "awesomeCadquery",
+    "occtCadAssistant",
+    "rylanSolidworks"
+  ],
+  "pm_decision": "PASS: parametric-step-generator has real external usage evidence and a current local-platform path. It can be sold only with the stated input requirements and blocked conditions."
+}

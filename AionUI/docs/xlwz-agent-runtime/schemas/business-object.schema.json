@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business Object Import Evidence",
+  "type": "object",
+  "required": [
+    "objects"
+  ],
+  "properties": {
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "object_type",
+          "object_id",
+          "source_ref"
+        ],
+        "properties": {
+          "object_type": {
+            "type": "string",
+            "enum": [
+              "supplier_quote",
+              "invoice",
+              "rfq",
+              "bom",
+              "routing",
+              "work_order",
+              "capacity_calendar",
+              "cost_table"
+            ]
+          },
+          "object_id": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "object",
+            "required": [
+              "path",
+              "row_or_pointer"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "row_or_pointer": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

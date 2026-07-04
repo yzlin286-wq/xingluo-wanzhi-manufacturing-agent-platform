@@ -1,0 +1,28 @@
+{
+  "research_status": "pass",
+  "agent_id": "invoice-organizer-agent",
+  "buyer_persona": "财务、行政、报销专员、中小企业老板",
+  "willingness_to_pay": "high",
+  "market_maturity": "high",
+  "platform_maturity": "adapter",
+  "runtime_policy": [
+    "Use only the configured real LLM provider plus local files, Office skills, CAD Generator, SolidWorks MCP, and existing AionCore objects.",
+    "Do not call Tavily, Brave, Azure OCR, Google Document AI, Odoo, ERPNext, QuickBooks, Xero, or similar external SaaS APIs at runtime unless a future explicit adapter is configured and verified.",
+    "When the configured LLM or local tools cannot prove a claim, output blocked or missing with evidence instead of fabricating data."
+  ],
+  "outputs": [
+    "invoice-ledger.xlsx",
+    "invoice-extraction.json",
+    "invoice-risk-report.md",
+    "invoice-evidence.json"
+  ],
+  "blocked_conditions": [
+    "llm_provider_missing",
+    "vision_model_missing_for_image_invoice",
+    "invoice_file_parse_failed"
+  ],
+  "official_sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice",
+    "https://docs.cloud.google.com/document-ai/docs/processors-list"
+  ]
+}

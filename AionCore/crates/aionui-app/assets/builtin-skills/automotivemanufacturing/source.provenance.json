@@ -1,0 +1,16 @@
+{
+  "slug": "automotivemanufacturing",
+  "repo": "https://github.com/majiayu000/claude-skill-registry",
+  "source_path": "skills/data/automotivemanufacturing/SKILL.md",
+  "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+  "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/8271354d5dc55bdf9161be71af42c4a877f14554/skills/data/automotivemanufacturing/SKILL.md",
+  "source_sha256": "04b8579e6e7bf1bf36750edd46d48001a52a87b5a2b9725e41f19a01f76030a6",
+  "packaged_skill_sha256": "3e2416b6ebb1b551584df4ffe521a113e91480192454688a398f6d7aed467209",
+  "imported_at": "2026-07-02T18:22:08.845Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+  },
+  "notes": []
+}

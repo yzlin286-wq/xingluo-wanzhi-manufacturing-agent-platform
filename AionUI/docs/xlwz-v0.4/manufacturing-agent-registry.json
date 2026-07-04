@@ -1,0 +1,316 @@
+{
+  "version": "xlwz-v0.4",
+  "generated_at": "2026-07-03T07:13:39.142Z",
+  "agents": [
+    {
+      "id": "inquiry-rfq-agent",
+      "title": "Inquiry RFQ Agent",
+      "workflow": "RFQ_TO_SOLUTION",
+      "business_objects": [
+        "inquiry"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-cam-assistant"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/inquiry-rfq-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "inquiry"
+        ],
+        "files": [
+          "inquiry-analysis.md",
+          "missing-info-checklist.md"
+        ],
+        "blocked_when_missing": [
+          "requirement_text",
+          "customer_name",
+          "part_name",
+          "quantity"
+        ]
+      }
+    },
+    {
+      "id": "solution-proposal-agent",
+      "title": "Solution Proposal Agent",
+      "workflow": "RFQ_TO_SOLUTION",
+      "business_objects": [
+        "solution"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "dfm-manufacturing-checks",
+        "cad-cam-assistant",
+        "parametric-cad"
+      ],
+      "default_mcp_ids": [
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/solution-proposal-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "solution"
+        ],
+        "files": [
+          "solution-proposal.md",
+          "process-assumptions.json",
+          "technical-risk-list.md"
+        ],
+        "blocked_when_missing": [
+          "inquiry",
+          "manufacturing_method",
+          "cad_facts"
+        ]
+      }
+    },
+    {
+      "id": "quotation-agent",
+      "title": "Quotation Agent",
+      "workflow": "SOLUTION_TO_QUOTE",
+      "business_objects": [
+        "quotation"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "odoo-manufacturing-advisor-v2",
+        "officecli-xlsx"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/quotation-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "quotation"
+        ],
+        "files": [
+          "quotation.json",
+          "quotation.md",
+          "quotation.xlsx"
+        ],
+        "blocked_when_missing": [
+          "material_cost",
+          "machining_cost",
+          "tax"
+        ]
+      }
+    },
+    {
+      "id": "bom-routing-agent",
+      "title": "BOM Routing Agent",
+      "workflow": "QUOTE_TO_WORK_ORDER",
+      "business_objects": [
+        "bom_line",
+        "routing"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-cam-assistant",
+        "cnc-machining-checks",
+        "odoo-manufacturing-advisor-v2"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/bom-routing-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "bom_line",
+          "routing"
+        ],
+        "files": [
+          "bom.json",
+          "routing.json",
+          "process-risk-list.md"
+        ],
+        "blocked_when_missing": [
+          "item_code",
+          "quantity",
+          "operation_no",
+          "machine_type"
+        ]
+      }
+    },
+    {
+      "id": "work-order-agent",
+      "title": "Work Order Agent",
+      "workflow": "QUOTE_TO_WORK_ORDER",
+      "business_objects": [
+        "work_order"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "odoo-manufacturing-advisor-v2",
+        "production-scheduling"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/work-order-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "work_order"
+        ],
+        "files": [
+          "work-order.json",
+          "work-order.md",
+          "production-prep-checklist.md"
+        ],
+        "blocked_when_missing": [
+          "customer_confirmation",
+          "drawing_revision",
+          "bom_id",
+          "routing_id"
+        ]
+      }
+    },
+    {
+      "id": "production-scheduling-agent",
+      "title": "Production Scheduling Agent",
+      "workflow": "WORK_ORDER_TO_SCHEDULE",
+      "business_objects": [
+        "schedule"
+      ],
+      "enabled_skills": [
+        "production-scheduling",
+        "manufacturing-expert"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/production-scheduling-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "schedule"
+        ],
+        "files": [
+          "schedule.json",
+          "schedule-board.md",
+          "capacity-conflicts.json"
+        ],
+        "blocked_when_missing": [
+          "machine_list",
+          "shift_calendar",
+          "capacity_calendar",
+          "work_order_id"
+        ]
+      }
+    },
+    {
+      "id": "drawing-document-agent",
+      "title": "Drawing Document Agent",
+      "workflow": "DRAWING_CAD_REVIEW",
+      "business_objects": [
+        "solution"
+      ],
+      "enabled_skills": [
+        "cad-skills",
+        "solidworks-skill-matrix",
+        "solidworks-drawing-3d-to-2d",
+        "solidworks-export-review",
+        "dfm-manufacturing-checks"
+      ],
+      "default_mcp_ids": [
+        "builtin-solidworks-cad",
+        "builtin-cad-generator"
+      ],
+      "rule_file": "rules/drawing-document-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "solution"
+        ],
+        "files": [
+          "drawing-file-audit.json",
+          "cad-review-report.md",
+          "cad-facts.json",
+          "preview.png"
+        ],
+        "blocked_when_missing": [
+          "solidworks_com",
+          "sldasm_references",
+          "cad_file"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-qa-agent",
+      "title": "Knowledge QA Agent",
+      "workflow": "PROJECT_KNOWLEDGE_QA",
+      "business_objects": [
+        "qa_record"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "cad-skills",
+        "solidworks-skill-matrix"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/knowledge-qa-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "qa_record"
+        ],
+        "files": [
+          "knowledge-answer.md",
+          "qa-evidence.json"
+        ],
+        "blocked_when_missing": [
+          "question",
+          "cited_files_or_evidence"
+        ]
+      }
+    },
+    {
+      "id": "after-sales-service-agent",
+      "title": "After Sales Service Agent",
+      "workflow": "AFTER_SALES_SERVICE",
+      "business_objects": [
+        "service_case"
+      ],
+      "enabled_skills": [
+        "maintenance-engineer",
+        "manufacturing-expert",
+        "automotivemanufacturing",
+        "pfmea"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/after-sales-service-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "service_case"
+        ],
+        "files": [
+          "service-case.json",
+          "service-plan.md",
+          "customer-reply-draft.md"
+        ],
+        "blocked_when_missing": [
+          "service_issue",
+          "original_project",
+          "product_info"
+        ]
+      }
+    },
+    {
+      "id": "management-dashboard-agent",
+      "title": "Management Dashboard Agent",
+      "workflow": "PROJECT_KNOWLEDGE_QA",
+      "business_objects": [
+        "management_summary"
+      ],
+      "enabled_skills": [
+        "manufacturing-expert",
+        "officecli-data-dashboard",
+        "production-scheduling"
+      ],
+      "default_mcp_ids": [],
+      "rule_file": "rules/management-dashboard-agent.md",
+      "output_contract": {
+        "business_objects": [
+          "management_summary"
+        ],
+        "files": [
+          "management-summary.md",
+          "dashboard-facts.json",
+          "risk-action-list.md"
+        ],
+        "blocked_when_missing": [
+          "existing_project_records"
+        ]
+      }
+    }
+  ]
+}

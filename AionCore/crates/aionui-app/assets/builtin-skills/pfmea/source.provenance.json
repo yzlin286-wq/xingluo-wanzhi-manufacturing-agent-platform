@@ -1,0 +1,18 @@
+{
+  "slug": "pfmea",
+  "repo": "https://github.com/majiayu000/claude-skill-registry",
+  "source_path": "skills/data/Pfmea/SKILL.md",
+  "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+  "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/8271354d5dc55bdf9161be71af42c4a877f14554/skills/data/Pfmea/SKILL.md",
+  "source_sha256": "eee825ada57bb0dbe361252f9c16efc59373b45ba2fc974a2e44ecd63b7ef97d",
+  "packaged_skill_sha256": "145573cd5e7471a323c10242da0d9d7167e7f538acc4d86605004c499c2c1e86",
+  "imported_at": "2026-07-02T18:22:10.349Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+  },
+  "notes": [
+    "Uses the licensed registry source instead of the registry-data mirror, whose repository has no root license."
+  ]
+}

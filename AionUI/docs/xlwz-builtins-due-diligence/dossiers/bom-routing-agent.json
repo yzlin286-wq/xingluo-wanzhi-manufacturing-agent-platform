@@ -1,0 +1,89 @@
+{
+  "agent_id": "bom-routing-agent",
+  "display_name": "BOM Routing Agent",
+  "display_name_zh": "BOM/工艺智能体",
+  "category": "manufacturing-ops",
+  "archetype": "manufacturing",
+  "manifest_rule_file": "rules/bom-routing-agent.md",
+  "home_visible": false,
+  "status": "partial",
+  "score": 72,
+  "target_user": "Manufacturing owner, planner, quality engineer, maintenance lead, or quoting team.",
+  "paid_motivation": "Turns messy manufacturing documents into structured decisions, checklists, and planning artifacts.",
+  "real_cases": [
+    {
+      "title": "Manufacturing orders and shop-floor work centers",
+      "organization_or_project": "Odoo Manufacturing",
+      "source_id": "odooManufacturing",
+      "evidence_url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing.html",
+      "source_type": "official_doc",
+      "evidence_summary": "Official docs describe manufacturing scheduling, work centers, and shop-floor feedback.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "BOM, work-order, job-card, and production planning workflow",
+      "organization_or_project": "ERPNext Manufacturing",
+      "source_id": "erpnextManufacturing",
+      "evidence_url": "https://docs.frappe.io/erpnext/manufacturing",
+      "source_type": "official_doc",
+      "evidence_summary": "Official docs show a full manufacturing workflow from BOM to production execution.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing.html"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://docs.frappe.io/erpnext/manufacturing"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Useful with local drawings, BOMs, routings, work orders, and user-provided business data.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Extract or draft BOM/routing from real product/process inputs and flag unknown operations.",
+    "blocked_when": [
+      "No MES/ERP/PLC integration by default.",
+      "Formal schedules, costs, and release decisions require plant data."
+    ]
+  },
+  "capability_gaps": [
+    "No MES/ERP/PLC integration by default.",
+    "Formal schedules, costs, and release decisions require plant data."
+  ],
+  "evidence_urls": [
+    "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing.html",
+    "https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html",
+    "https://docs.frappe.io/erpnext/manufacturing",
+    "https://deepwiki.com/frappe/erpnext/6.2-work-orders-and-production",
+    "https://www.leewayhertz.com/ai-use-cases-in-manufacturing/",
+    "https://www.automationanywhere.com/solutions/manufacturing",
+    "https://www.datamatics.com/technology/ai-and-cognitive-sciences/agenticai/use-cases/manufacturing",
+    "https://spiralscout.com/blog/ai-manufacturing-rfq-automation",
+    "https://www.terictechnology.com/our-work/faster-quotes-smarter-wins/"
+  ],
+  "evidence_source_ids": [
+    "odooManufacturing",
+    "odooBom",
+    "erpnextManufacturing",
+    "deepwikiWorkOrders",
+    "leewayManufacturingAi",
+    "automationAnywhereManufacturing",
+    "datamaticsManufacturing",
+    "spiralRfq",
+    "tericRfqCase"
+  ],
+  "pm_decision": "PARTIAL: bom-routing-agent has real market/use evidence, but production delivery depends on user files, local tools, or domain data that must be verified per job."
+}

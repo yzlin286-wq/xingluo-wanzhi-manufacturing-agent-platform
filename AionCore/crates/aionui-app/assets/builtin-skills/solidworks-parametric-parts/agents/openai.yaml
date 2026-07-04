@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Parametric Parts"
+  short_description: "Parameter-driven reusable parts"
+  default_prompt: "Use $solidworks-parametric-parts to handle this SolidWorks task with real CAD validation."

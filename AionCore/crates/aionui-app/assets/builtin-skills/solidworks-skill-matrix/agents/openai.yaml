@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Skill Matrix"
+  short_description: "SolidWorks built-in skill router"
+  default_prompt: "Use $solidworks-skill-matrix to handle this SolidWorks task with real CAD validation."

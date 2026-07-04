@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T07:18:45.657Z",
+  "verification_type": "real_backend_unit_and_repository_tests",
+  "commands": [
+    "cargo test -p aionui-api-types manufacturing",
+    "cargo test -p aionui-db business_objects_can_be_created_filtered_and_updated",
+    "cargo test -p aionui-manufacturing"
+  ],
+  "covered_objects": [
+    "inquiry",
+    "solution",
+    "quotation",
+    "bom_line",
+    "routing",
+    "work_order",
+    "schedule",
+    "qa_record",
+    "service_case",
+    "management_summary"
+  ],
+  "covered_behaviors": [
+    "create/update/list/filter business objects",
+    "quotation formal status rejects missing real costs",
+    "solution-to-quote workflow creates estimate_only object when costs are missing",
+    "business object search indexing"
+  ],
+  "blockers": []
+}

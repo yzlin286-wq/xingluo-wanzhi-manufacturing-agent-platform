@@ -1,0 +1,18 @@
+{
+  "slug": "maintenance-engineer",
+  "repo": "https://github.com/theneoai/awesome-skills",
+  "source_path": "skills/persona/manufacturing/maintenance-engineer/SKILL.md",
+  "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+  "raw_url": "https://raw.githubusercontent.com/theneoai/awesome-skills/61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd/skills/persona/manufacturing/maintenance-engineer/SKILL.md",
+  "source_sha256": "48c6c0a7e95665bd0b820b70dc5e84d8b44f5268b2fb95505d246ee1db568d38",
+  "packaged_skill_sha256": "ff51cc6acc047335fcc91a2173dc301c21e21d9b275ad17a50a510643b47f4a1",
+  "imported_at": "2026-07-02T18:22:06.893Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License with Attribution Requirement",
+    "sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+  },
+  "notes": [
+    "Uses the licensed upstream source instead of the VECTOR mirror, whose repository has no root license."
+  ]
+}

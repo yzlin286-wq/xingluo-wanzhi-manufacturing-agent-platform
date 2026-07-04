@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Threaded Holes"
+  short_description: "Tapped holes and thread semantics"
+  default_prompt: "Use $solidworks-threaded-holes to handle this SolidWorks task with real CAD validation."

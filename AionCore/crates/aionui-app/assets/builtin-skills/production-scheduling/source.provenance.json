@@ -1,0 +1,16 @@
+{
+  "slug": "production-scheduling",
+  "repo": "https://github.com/diegosouzapw/awesome-omni-skills",
+  "source_path": "skills/production-scheduling/SKILL.md",
+  "commit": "eb0888e610c027b5ac37daec092e64e83cd802a3",
+  "raw_url": "https://raw.githubusercontent.com/diegosouzapw/awesome-omni-skills/eb0888e610c027b5ac37daec092e64e83cd802a3/skills/production-scheduling/SKILL.md",
+  "source_sha256": "35b15e90b56575648aed6d782170ecd5fb2971ed3d21b701894dba4b7405e196",
+  "packaged_skill_sha256": "fb3626d83f226418dbb8752efd26614c473abbfad9c22d8f68b1ea844bb820ef",
+  "imported_at": "2026-07-02T18:22:03.067Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "3a472645cdbafc4388bb5fb973a8784a76837584cf5354df3fbd7b4565393204"
+  },
+  "notes": []
+}

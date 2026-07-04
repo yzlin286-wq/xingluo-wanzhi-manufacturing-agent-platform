@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T07:17:24.020Z",
+  "assistant_count": 37,
+  "manufacturing_agent_count": 10,
+  "duplicate_agent_ids": [],
+  "missing_agents": [],
+  "missing_rule_files": [],
+  "missing_research": [],
+  "missing_enabled_skills": [],
+  "missing_output_contract": [],
+  "missing_required_mcp": [],
+  "unknown_skills": [],
+  "blocked_items": []
+}

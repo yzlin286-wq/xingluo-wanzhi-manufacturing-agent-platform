@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "description": "Real local SolidWorks automation MCP server for the SolidWorks skill matrix.",
+      "command": "{python}",
+      "args": [
+        "{builtin_skills_root}\\solidworks-automation\\mcp-server\\server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "SW3D2D_SKILLS_ROOT": "{builtin_skills_root}",
+        "SOLIDWORKS_AUTOMATION_SKILL_DIR": "{builtin_skills_root}\\solidworks-automation",
+        "SW_DESIGNER_SKILL_DIR": "{builtin_skills_root}\\sw-designer"
+      }
+    }
+  }
+}

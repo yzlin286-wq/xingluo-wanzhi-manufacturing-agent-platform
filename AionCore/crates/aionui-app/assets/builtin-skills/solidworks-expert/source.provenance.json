@@ -1,0 +1,16 @@
+{
+  "slug": "solidworks-expert",
+  "repo": "https://github.com/theneoai/awesome-skills",
+  "source_path": "skills/tool/cad/solidworks-expert/SKILL.md",
+  "commit": "61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd",
+  "raw_url": "https://raw.githubusercontent.com/theneoai/awesome-skills/61fe4f2bb47d6b61505b1b78c2b8ae5fd1ca38dd/skills/tool/cad/solidworks-expert/SKILL.md",
+  "source_sha256": "a10e96c7642ef95056aca9d04df75655ba65e58d79612f2cad7c814bb44f2c27",
+  "packaged_skill_sha256": "6e49cfa0a09e94a97023ce77980a12288945d3e13d3a95e890384ad3401b8821",
+  "imported_at": "2026-07-02T18:21:51.327Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License with Attribution Requirement",
+    "sha256": "5d7e7a5594ba40a194f38d6e491f54023b5dd3a6ce894a1df986582cec57ca20"
+  },
+  "notes": []
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "manufacturing-expert",
+  "repo": "https://github.com/personamanagmentlayer/pcl",
+  "source_path": "stdlib/domains/manufacturing-expert/SKILL.md",
+  "commit": "5d3e0058cf1872c5a808ae2a83ebac8a7ce0a553",
+  "raw_url": "https://raw.githubusercontent.com/personamanagmentlayer/pcl/5d3e0058cf1872c5a808ae2a83ebac8a7ce0a553/stdlib/domains/manufacturing-expert/SKILL.md",
+  "source_sha256": "32e8c950e895fac71f91e626ed828464a4d8512efb10e51f95119fc2312e6670",
+  "packaged_skill_sha256": "eb4a8cae203893aef64b3c632179884e8e8462d86e51c214f8a36e62a5b7212a",
+  "imported_at": "2026-07-02T18:22:01.276Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "Apache License",
+    "sha256": "3eccb711c3f58bc047f463cb2748dc92078edfebf0236530fec8786aa60a63b5"
+  },
+  "notes": []
+}

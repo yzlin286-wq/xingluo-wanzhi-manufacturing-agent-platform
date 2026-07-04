@@ -1,0 +1,22 @@
+{
+  "basename": "xlwz_v04_installed_spiral_tube_gate_final2",
+  "material": "316L stainless steel",
+  "units": "mm",
+  "bbox_mm": {
+    "x": 418.624,
+    "y": 160.001,
+    "z": 120.0
+  },
+  "expected_bbox_mm": {
+    "x": 420.0,
+    "y": 160.0,
+    "z": 120.0
+  },
+  "tube_length_mm": 1226.17,
+  "tube_outer_diameter_mm": 18.0,
+  "wall_thickness_mm": 2.0,
+  "solid_count": 3,
+  "volume_mm3": 123307.667,
+  "step_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.step",
+  "preview_png_path": "C:\\Users\\Vision\\Documents\\AionUI\\outputs\\xlwz-v0.4\\installed-cad-generator-real-final2\\xlwz_v04_installed_spiral_tube_gate_final2.png"
+}

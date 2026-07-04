@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "frappe/erpnext",
+  "url": "https://github.com/frappe/erpnext",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/inquiry-rfq-agent.md",
+  "commit": "ecc8ec672bab513619ae35cdb7dde49b264cc722",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "10afafcf971506057994c2a1c4b2d416e0a01f734ce8d7e2b593a0faa3a076fd",
+  "license": "GPL-3.0",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

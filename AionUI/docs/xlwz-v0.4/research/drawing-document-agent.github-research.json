@@ -1,0 +1,63 @@
+{
+  "id": "drawing-document-agent",
+  "research_status": "pass",
+  "searched_at": "2026-07-03T07:13:39.142Z",
+  "queries": [
+    "FreeCAD parametric CAD github",
+    "build123d OpenCascade STEP generation",
+    "OpenCascade CAD kernel github"
+  ],
+  "selected_repositories": [
+    {
+      "repo": "gumyr/build123d",
+      "url": "https://github.com/gumyr/build123d",
+      "commit": "8371dca80715d041872929e2163ab8e5fb5a2864",
+      "license": "Apache-2.0",
+      "stars": 2552,
+      "last_activity": "2026-07-02",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    },
+    {
+      "repo": "FreeCAD/FreeCAD",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "commit": "c719516c82d21097d75fb0bf43df229a7b4c497e",
+      "license": "LGPL-2.1",
+      "stars": 31889,
+      "last_activity": "2026-07-02",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "medium",
+      "usage": "referenced_only"
+    },
+    {
+      "repo": "Open-Cascade-SAS/OCCT",
+      "url": "https://github.com/Open-Cascade-SAS/OCCT",
+      "commit": "4f95ecaa3b690e34988d42e2ca7fe882e7a8bc7d",
+      "license": "LGPL-2.1",
+      "stars": 2605,
+      "last_activity": "2026-06-17",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "medium",
+      "usage": "referenced_only"
+    }
+  ],
+  "rejected_repositories": [],
+  "implementation_decision": "adapt",
+  "blockers": []
+}

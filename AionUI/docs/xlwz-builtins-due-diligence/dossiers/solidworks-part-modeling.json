@@ -1,0 +1,95 @@
+{
+  "agent_id": "solidworks-part-modeling",
+  "display_name": "SolidWorks Part Modeling",
+  "display_name_zh": "SolidWorks 零件建模助手",
+  "category": "solidworks-automation",
+  "archetype": "solidworks",
+  "manifest_rule_file": "rules/solidworks-part-modeling.md",
+  "home_visible": false,
+  "status": "partial",
+  "score": 76,
+  "target_user": "SOLIDWORKS engineer, CAD automation owner, fixture designer, or manufacturing engineering team.",
+  "paid_motivation": "Automates repetitive SOLIDWORKS operations, exports, drawings, and parameterized modeling.",
+  "real_cases": [
+    {
+      "title": "Public SOLIDWORKS API macro and add-in ecosystem",
+      "organization_or_project": "GitHub solidworks-api topic",
+      "source_id": "solidworksApiWelcome",
+      "evidence_url": "https://github.com/topics/solidworks-api",
+      "source_type": "github_topic",
+      "evidence_summary": "GitHub topic page lists public SOLIDWORKS API repositories, macros, exporters, and add-in examples.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "Open-source SolidWorks processing and drawing automation",
+      "organization_or_project": "RylanLN/SolidWorks-Automation-Tool",
+      "source_id": "rylanSolidworks",
+      "evidence_url": "https://github.com/RylanLN/SolidWorks-Automation-Tool",
+      "source_type": "github_repo",
+      "evidence_summary": "Repository automates part processing, engineering drawings, and manufacturing file exports.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://github.com/topics/solidworks-api"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://www.codestack.net/solidworks-api/"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://www.codestack.net/solidworks-api/document/drawing/"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Strong when local SOLIDWORKS COM is available and validated; otherwise must block explicitly.",
+    "has_current_platform_path": false,
+    "acceptance_task": "Create or edit a part from explicit dimensions and save traceable SLDPRT/STEP outputs.",
+    "blocked_when": [
+      "Requires installed/licensed SOLIDWORKS and healthy COM/type library.",
+      "Must manage document cleanup and user confirmation for destructive edits."
+    ]
+  },
+  "capability_gaps": [
+    "Requires installed/licensed SOLIDWORKS and healthy COM/type library.",
+    "Must manage document cleanup and user confirmation for destructive edits."
+  ],
+  "evidence_urls": [
+    "https://github.com/topics/solidworks-api",
+    "https://www.codestack.net/solidworks-api/",
+    "https://www.codestack.net/solidworks-api/document/drawing/",
+    "https://www.codestack.net/solidworks-api/motion-study/",
+    "https://www.codestack.net/solidworks-api/document/tables/insert-holes-table/",
+    "https://github.com/RylanLN/SolidWorks-Automation-Tool",
+    "https://github.com/codestackdev/solidworks-api-examples",
+    "https://github.com/xarial/xcad-examples",
+    "https://bluebyte.biz/macros/solidworks-macro-to-batch-rebuild-and-export-drawings-to-pdf/",
+    "https://cadinnovations.ca/solidworks-api-tip-3-export-to-dxf-pdf/",
+    "https://thecadcoder.com/solidworks-macros/create-fillet/",
+    "https://thecadcoder.com/solidworks-macros/create-extrude-feature/"
+  ],
+  "evidence_source_ids": [
+    "solidworksApiWelcome",
+    "codestackSolidworks",
+    "codestackDrawings",
+    "codestackMotion",
+    "solidworksPdfData",
+    "rylanSolidworks",
+    "codestackExamples",
+    "xarialExamples",
+    "bluebyteBatchPdf",
+    "cadInnovationsExport",
+    "cadCoderFillet",
+    "solidworksHoleWizard"
+  ],
+  "pm_decision": "PARTIAL: solidworks-part-modeling has real market/use evidence, but production delivery depends on user files, local tools, or domain data that must be verified per job."
+}

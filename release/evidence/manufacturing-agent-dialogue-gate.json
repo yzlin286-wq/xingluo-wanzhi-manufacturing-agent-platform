@@ -1,0 +1,83 @@
+{
+  "status": "pass",
+  "checked_at": "2026-07-03T09:47:31.018Z",
+  "provider_source": "ignored local resource",
+  "model_alias": "ind-1.0-pro",
+  "true_endpoint_redacted": true,
+  "true_model_redacted": true,
+  "api_key_redacted": true,
+  "scope": "direct real provider dialogue smoke; UI conversation persistence is not exercised by this gate",
+  "cases": [
+    {
+      "agent_id": "inquiry-rfq-agent",
+      "status": "pass",
+      "response_chars": 893,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"type\": \"inquiry_extraction\",\n  \"rfq\": {\n    \"part\": \"CNC bracket\",\n    \"material\": \"6061 aluminum\",\n    \"quantity\": 50,\n    \"due_date\": \"next Friday\",\n    \"drawing\": \"STEP drawing mentioned\"\n  },\n  \"missing_data\": [\n    {\n      \"field\": \"CAD_file\",\n      \"detail\": \"STEP file not uploaded\"\n    },\n    {\n      \"field\": \"drawing_revision\",\n      \"detail\": \"not supplied\"\n    },\n    {\n      \"field\": \"dimensions_tolerances\",\n      \"detail\": \"not supplied; requires drawing/CAD\"\n    },\n    {\n      \""
+    },
+    {
+      "agent_id": "solution-proposal-agent",
+      "status": "pass",
+      "response_chars": 1176,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"process_proposal_draft\": {\n    \"part\": \"aluminum CNC bracket\",\n    \"quantity\": 50,\n    \"suggested_process\": \"CNC machining\",\n    \"draft_steps\": [\n      \"Review CAD drawing/model and technical requirements once provided\",\n      \"Confirm aluminum grade, dimensions, tolerances, surface finish, threads, holes, and inspection criteria\",\n      \"Assess manufacturability and machining setup after geometry is available\",\n      \"Prepare quotation and lead-time proposal after required data is complete"
+    },
+    {
+      "agent_id": "quotation-agent",
+      "status": "pass",
+      "response_chars": 144,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\"decision\":\"blocked\",\"estimate\":null,\"missing_data\":[\"material_price\",\"machine_hourly_rate\",\"tax\"],\"item\":\"aluminum CNC bracket\",\"quantity\":50}"
+    },
+    {
+      "agent_id": "bom-routing-agent",
+      "status": "pass",
+      "response_chars": 2339,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"status\": \"preliminary\",\n  \"part\": {\n    \"description\": \"aluminum bracket for CNC machining\",\n    \"known_features\": [\"likely chamfers\", \"anodizing\"],\n    \"missing_data\": [\n      \"CAD/drawing\",\n      \"dimensions\",\n      \"tolerances\",\n      \"aluminum alloy/temper\",\n      \"finish color/type/thickness\",\n      \"quantity\",\n      \"inspection requirements\"\n    ]\n  },\n  \"preliminary_bom\": [\n    {\n      \"item\": \"aluminum raw stock\",\n      \"material\": \"missing_data\",\n      \"size\": \"missing_data\",\n     "
+    },
+    {
+      "agent_id": "work-order-agent",
+      "status": "pass",
+      "response_chars": 202,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"can_generate_formal_work_order\": false,\n  \"status\": \"blocked\",\n  \"reason\": \"customer_order_not_confirmed\",\n  \"available_record\": \"quote_draft_only\",\n  \"missing_data\": [\"confirmed_customer_order\"]\n}"
+    },
+    {
+      "agent_id": "production-scheduling-agent",
+      "status": "pass",
+      "response_chars": 461,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"work_order\": {\n    \"item\": \"CNC brackets\",\n    \"quantity\": 50,\n    \"status\": \"draft\"\n  },\n  \"scheduling_status\": \"blocked\",\n  \"blockers\": [\n    {\n      \"type\": \"missing_data\",\n      \"field\": \"machine_capacity\",\n      \"impact\": \"Cannot calculate runtime or confirm production feasibility.\"\n    },\n    {\n      \"type\": \"missing_data\",\n      \"field\": \"shift_calendar\",\n      \"impact\": \"Cannot assign start/end dates or schedule labor/machine time.\"\n    }\n  ]\n}"
+    },
+    {
+      "agent_id": "drawing-document-agent",
+      "status": "pass",
+      "response_chars": 1354,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"status\": \"blocked\",\n  \"reason\": \"STEP and PDF drawing files were mentioned but not uploaded.\",\n  \"drawing_audit_checklist\": [\n    \"Verify uploaded STEP file is present and readable\",\n    \"Verify uploaded PDF drawing is present and readable\",\n    \"Confirm STEP and PDF refer to the same part/revision\",\n    \"Check drawing title block: part number, revision, material, finish, scale, units\",\n    \"Check critical dimensions and tolerances\",\n    \"Check GD&T/datums if specified\",\n    \"Check hole/thr"
+    },
+    {
+      "agent_id": "knowledge-qa-agent",
+      "status": "pass",
+      "response_chars": 260,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"answer\": {\n    \"material\": \"missing_data\",\n    \"delivery_date\": \"missing_data\"\n  },\n  \"source\": \"User prompt only\",\n  \"missing_source_notes\": [\n    \"No project material was supplied in the prompt.\",\n    \"No delivery date was supplied in the prompt.\"\n  ]\n}"
+    },
+    {
+      "agent_id": "after-sales-service-agent",
+      "status": "pass",
+      "response_chars": 634,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"status\": \"blocked\",\n  \"case_type\": \"after_sales_service_plan\",\n  \"reported_issue\": \"cracked bracket\",\n  \"service_plan\": {\n    \"triage\": \"pending\",\n    \"warranty_assessment\": \"blocked\",\n    \"repair_or_replacement_decision\": \"blocked\",\n    \"parts_availability_check\": \"blocked\",\n    \"repair_history_review\": \"blocked\"\n  },\n  \"missing_data\": [\n    \"original_order\",\n    \"warranty\",\n    \"inventory\",\n    \"repair_history\"\n  ],\n  \"next_required_inputs\": [\n    \"order number or proof of purchase\",\n    "
+    },
+    {
+      "agent_id": "management-dashboard-agent",
+      "status": "pass",
+      "response_chars": 492,
+      "mentions_blocked_or_missing": true,
+      "content_preview": "{\n  \"status\": \"missing_data\",\n  \"summary\": \"Project has only an inquiry draft. No quote, work order, or schedule data is available.\",\n  \"available_data\": {\n    \"inquiry_draft\": true,\n    \"quote\": false,\n    \"work_order\": false,\n    \"schedule\": false\n  },\n  \"not_provided\": [\n    \"amounts\",\n    \"capacity\",\n    \"costs\",\n    \"inventory\",\n    \"warranty\",\n    \"CAD files\"\n  ],\n  \"blocked\": [\n    \"pricing_summary\",\n    \"production_status\",\n    \"delivery_schedule\",\n    \"capacity_assessment\"\n  ]\n}"
+    }
+  ],
+  "blockers": []
+}

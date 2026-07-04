@@ -1,0 +1,16 @@
+{
+  "slug": "cnc-machining-checks",
+  "repo": "https://github.com/cad-dev-skills/cad-dev-skills",
+  "source_path": "skills/dfm-manufacturing-checks/cnc-machining-checks.md",
+  "commit": "11c3b9dfaaba39590a02967357173c47b8c33bb4",
+  "raw_url": "https://raw.githubusercontent.com/cad-dev-skills/cad-dev-skills/11c3b9dfaaba39590a02967357173c47b8c33bb4/skills/dfm-manufacturing-checks/cnc-machining-checks.md",
+  "source_sha256": "069742c56986d3f07c9601574bd7b37c3a6d55c919feb40ebc14943d46ea4edc",
+  "packaged_skill_sha256": "ebeab91f00940276a6070fc72c26c4e7e8e37581f36d938812ca232fae9304f7",
+  "imported_at": "2026-07-02T18:21:49.473Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "b53e404835a6a62316ee13bab377b80556f23e56044be26660acfcc71ac8b796"
+  },
+  "notes": []
+}

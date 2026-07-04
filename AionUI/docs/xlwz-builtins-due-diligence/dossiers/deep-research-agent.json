@@ -1,0 +1,89 @@
+{
+  "agent_id": "deep-research-agent",
+  "display_name": "Deep Research Agent",
+  "display_name_zh": "深度研究智能体",
+  "category": "research-growth",
+  "archetype": "research",
+  "manifest_rule_file": "rules/deep-research-agent.md",
+  "home_visible": true,
+  "status": "blocked",
+  "score": 48,
+  "target_user": "Research, market, strategy, SEO, or product team needing source-grounded analysis.",
+  "paid_motivation": "Compresses source discovery, synthesis, and report drafting when citations are verifiable.",
+  "real_cases": [
+    {
+      "title": "Web-search grounded answers with citations",
+      "organization_or_project": "OpenAI Responses API",
+      "source_id": "openaiWebSearch",
+      "evidence_url": "https://developers.openai.com/api/docs/guides/tools-web-search",
+      "source_type": "official_doc",
+      "evidence_summary": "Official docs describe model access to up-to-date web information and sourced citations.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "Scholarly graph API for papers and citations",
+      "organization_or_project": "Semantic Scholar",
+      "source_id": "semanticScholarApi",
+      "evidence_url": "https://www.semanticscholar.org/product/api",
+      "source_type": "official_doc",
+      "evidence_summary": "Official API supports paper, author, citation, and venue discovery for research agents.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://arxiv.org/abs/2311.09735"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://arxiv.org/abs/2606.20065"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://developers.openai.com/api/docs/guides/tools-web-search"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Current runtime can synthesize supplied sources; live search claims require a verified grounding provider.",
+    "has_current_platform_path": false,
+    "acceptance_task": "Produce a cited deep-research report only with live grounding/citation evidence.",
+    "blocked_when": [
+      "Live web search and citations are not enabled by default.",
+      "Must not invent references, rankings, or literature."
+    ]
+  },
+  "capability_gaps": [
+    "Live web search and citations are not enabled by default.",
+    "Must not invent references, rankings, or literature."
+  ],
+  "evidence_urls": [
+    "https://arxiv.org/abs/2311.09735",
+    "https://arxiv.org/abs/2606.20065",
+    "https://developers.openai.com/api/docs/guides/tools-web-search",
+    "https://ai.google.dev/gemini-api/docs/google-search",
+    "https://www.semanticscholar.org/product/api",
+    "https://docs.openalex.org/",
+    "https://gofishdigital.com/blog/generative-engine-optimization-geo-case-study-driving-leads/",
+    "https://www.techradar.com/pro/agentic-search-optimization-reshapes-brand-visibility-in-ai-search",
+    "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview"
+  ],
+  "evidence_source_ids": [
+    "geoPaper",
+    "aiVisibilityPaper",
+    "openaiWebSearch",
+    "geminiGrounding",
+    "semanticScholarApi",
+    "openAlexDocs",
+    "goFishGeoCase",
+    "techRadarAso",
+    "copilot365"
+  ],
+  "pm_decision": "BLOCKED: deep-research-agent has real demand evidence, but the current default runtime lacks a required verified capability. It must block instead of simulating success."
+}

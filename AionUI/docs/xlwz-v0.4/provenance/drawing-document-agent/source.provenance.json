@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "gumyr/build123d;FreeCAD/FreeCAD;Open-Cascade-SAS/OCCT",
+  "url": "https://github.com/gumyr/build123d;https://github.com/FreeCAD/FreeCAD;https://github.com/Open-Cascade-SAS/OCCT",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/drawing-document-agent.md",
+  "commit": "8371dca80715d041872929e2163ab8e5fb5a2864;c719516c82d21097d75fb0bf43df229a7b4c497e;4f95ecaa3b690e34988d42e2ca7fe882e7a8bc7d",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "cc42760896aab85f108cf0a5fd000e0d6401adeb805576e6e0ac63d271413ac2",
+  "license": "Apache-2.0;LGPL-2.1;LGPL-2.1",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

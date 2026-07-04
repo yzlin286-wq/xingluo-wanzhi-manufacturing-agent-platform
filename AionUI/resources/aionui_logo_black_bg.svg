@@ -1,0 +1,31 @@
+<svg width="2200" height="600" viewBox="0 0 2200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071225"/>
+      <stop offset="0.55" stop-color="#123A8A"/>
+      <stop offset="1" stop-color="#7A3DF0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="10" dy="14" stdDeviation="7" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g transform="translate(70 60)">
+    <rect width="480" height="480" rx="96" fill="url(#bg)"/>
+    <path d="M240 92 L369 166 L369 314 L240 388 L111 314 L111 166 Z" fill="none" stroke="#80E8FF" stroke-opacity="0.42" stroke-width="8"/>
+    <path d="M111 166 L240 240 L369 166 M111 314 L240 240 L369 314 M240 92 L240 240 L240 388" fill="none" stroke="#ABF5FF" stroke-opacity="0.32" stroke-width="5"/>
+    <g fill="#7EEFFF" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2">
+      <circle cx="111" cy="166" r="10"/><circle cx="240" cy="92" r="10"/><circle cx="369" cy="166" r="10"/>
+      <circle cx="369" cy="314" r="10"/><circle cx="240" cy="388" r="10"/><circle cx="111" cy="314" r="10"/>
+      <circle cx="240" cy="240" r="14"/>
+    </g>
+    <path d="M85 360 H150 L178 330 M395 118 H330 L302 148 M112 114 L168 170 M392 366 L336 310" stroke="#FFD369" stroke-opacity="0.72" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <text x="240" y="285" text-anchor="middle" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="210" font-weight="800" fill="#FFFFFF" filter="url(#shadow)">星</text>
+    <rect x="202" y="380" width="76" height="42" rx="16" fill="#FFD369" fill-opacity="0.92"/>
+    <text x="240" y="411" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800" fill="#091837">AI</text>
+  </g>
+  <g transform="translate(620 0)">
+    <text x="0" y="225" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="156" font-weight="800" fill="#0D1C43">星罗万智</text>
+    <text x="0" y="352" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="82" font-weight="700" fill="#274696">制造业智能体平台</text>
+    <text x="0" y="443" font-family="Inter, Arial, sans-serif" font-size="42" letter-spacing="3" fill="#52668E">XINGLUO WANZHI · MANUFACTURING AGENT PLATFORM</text>
+  </g>
+</svg>

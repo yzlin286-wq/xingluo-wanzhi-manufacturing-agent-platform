@@ -1,0 +1,16 @@
+{
+  "slug": "cad-cam-assistant",
+  "repo": "https://github.com/TuringWorks/civstack",
+  "source_path": "skills/09-manufacturing-and-industrial-production/roles/cad-cam-assistant/SKILL.md",
+  "commit": "dce74595d8d9d33bf7a38e3714707e4c5d47e46f",
+  "raw_url": "https://raw.githubusercontent.com/TuringWorks/civstack/dce74595d8d9d33bf7a38e3714707e4c5d47e46f/skills/09-manufacturing-and-industrial-production/roles/cad-cam-assistant/SKILL.md",
+  "source_sha256": "75083abdb0e0b2ad8e56116a4f7034b359d53810202e21c65e760fa3ec5be7be",
+  "packaged_skill_sha256": "a3bc65fd6dcdc763da869261c25798be4832d41be62aacce4e2db74a2ac54304",
+  "imported_at": "2026-07-02T18:21:56.147Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "sha256": "d82166344c79ad466fe7c9e8ea9612c9b7ce3b81ea5b34f8db23c0f996277cc8"
+  },
+  "notes": []
+}

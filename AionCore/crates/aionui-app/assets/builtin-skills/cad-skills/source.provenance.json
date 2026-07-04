@@ -1,0 +1,16 @@
+{
+  "slug": "cad-skills",
+  "repo": "https://github.com/znlgis/opengis-skills",
+  "source_path": "cad/SKILL.md",
+  "commit": "68a528e15d27f8706afbcf5b8700248a8f3928ec",
+  "raw_url": "https://raw.githubusercontent.com/znlgis/opengis-skills/68a528e15d27f8706afbcf5b8700248a8f3928ec/cad/SKILL.md",
+  "source_sha256": "876d21aae35bf6466b946df8b4b5554e1145fc01607a316c70ed15233e0b3bac",
+  "packaged_skill_sha256": "55af3cd66888e77456abb438986f45de86a3a2c1dc13f017628f55d71ceb36a3",
+  "imported_at": "2026-07-02T18:21:38.376Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "e77864ebc59204aa837e275986f4f8f634cf1df6f81f8d9756aebd431a529c51"
+  },
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bom-routing-agent",
+  "research_status": "pass",
+  "searched_at": "2026-07-03T07:13:39.142Z",
+  "queries": [
+    "open source MRP BOM routing",
+    "OCA manufacture routing",
+    "ERPNext manufacturing BOM work order"
+  ],
+  "selected_repositories": [
+    {
+      "repo": "frappe/erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "commit": "ecc8ec672bab513619ae35cdb7dde49b264cc722",
+      "license": "GPL-3.0",
+      "stars": 36484,
+      "last_activity": "2026-07-03",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "medium",
+      "usage": "referenced_only"
+    },
+    {
+      "repo": "OCA/manufacture",
+      "url": "https://github.com/OCA/manufacture",
+      "commit": "bb254b850423e9eafe24a9cd966dbf26c5406ffd",
+      "license": "AGPL-3.0",
+      "stars": 258,
+      "last_activity": "2026-07-02",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "high",
+      "usage": "referenced_only"
+    }
+  ],
+  "rejected_repositories": [
+    {
+      "repo": "odoo/odoo",
+      "reason": "rejected for reuse because GitHub API does not expose a single repo license; reference only for concepts"
+    }
+  ],
+  "implementation_decision": "adapt",
+  "blockers": []
+}

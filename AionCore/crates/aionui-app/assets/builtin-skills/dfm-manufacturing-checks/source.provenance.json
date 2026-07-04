@@ -1,0 +1,16 @@
+{
+  "slug": "dfm-manufacturing-checks",
+  "repo": "https://github.com/cad-dev-skills/cad-dev-skills",
+  "source_path": "skills/dfm-manufacturing-checks/SKILL.md",
+  "commit": "11c3b9dfaaba39590a02967357173c47b8c33bb4",
+  "raw_url": "https://raw.githubusercontent.com/cad-dev-skills/cad-dev-skills/11c3b9dfaaba39590a02967357173c47b8c33bb4/skills/dfm-manufacturing-checks/SKILL.md",
+  "source_sha256": "ffbdb3b620da3a4929bdcdb5abe156bc9855c1afecd1f30b889de4f207e2c611",
+  "packaged_skill_sha256": "a7fb45ff50ad8d6b916d138c5453c261c2ff4737d4ecfdf17ae0efee38dc1db8",
+  "imported_at": "2026-07-02T18:21:47.945Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "b53e404835a6a62316ee13bab377b80556f23e56044be26660acfcc71ac8b796"
+  },
+  "notes": []
+}

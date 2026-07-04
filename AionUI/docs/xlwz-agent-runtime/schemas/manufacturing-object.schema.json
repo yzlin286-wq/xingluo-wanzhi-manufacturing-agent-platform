@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Read-only Manufacturing Object Evidence",
+  "type": "object",
+  "required": [
+    "provider",
+    "mode",
+    "objects"
+  ],
+  "properties": {
+    "provider": {
+      "type": "string",
+      "enum": [
+        "local_import",
+        "odoo_read_only",
+        "erpnext_read_only"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "read_only"
+      ]
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "object_type",
+          "object_id",
+          "source_ref"
+        ],
+        "properties": {
+          "object_type": {
+            "type": "string",
+            "enum": [
+              "bom",
+              "routing",
+              "work_order",
+              "supplier_quote",
+              "inventory",
+              "capacity_calendar"
+            ]
+          },
+          "object_id": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

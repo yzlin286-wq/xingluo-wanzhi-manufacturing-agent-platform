@@ -1,0 +1,4 @@
+interface:
+  display_name: "SolidWorks Session MCP"
+  short_description: "COM preflight and MCP health"
+  default_prompt: "Use $solidworks-session-mcp to handle this SolidWorks task with real CAD validation."

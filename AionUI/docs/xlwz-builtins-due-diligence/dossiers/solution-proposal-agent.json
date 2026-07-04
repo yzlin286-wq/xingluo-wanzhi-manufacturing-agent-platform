@@ -1,0 +1,89 @@
+{
+  "agent_id": "solution-proposal-agent",
+  "display_name": "Solution Proposal Agent",
+  "display_name_zh": "方案建议智能体",
+  "category": "contract-bid",
+  "archetype": "contract",
+  "manifest_rule_file": "rules/solution-proposal-agent.md",
+  "home_visible": false,
+  "status": "partial",
+  "score": 70,
+  "target_user": "Sales, legal operations, bid, or procurement team reviewing contracts, RFPs, and response packages.",
+  "paid_motivation": "Speeds review, risk extraction, compliance matrix creation, and bid/no-bid triage.",
+  "real_cases": [
+    {
+      "title": "Contract playbook and issue-spotting evaluation",
+      "organization_or_project": "Axiom legal operations",
+      "source_id": "axiomContractReview",
+      "evidence_url": "https://www.axiomlaw.com/blog/ai-contract-review-and-analysis-what-legal-teams-need-to-know",
+      "source_type": "industry_article",
+      "evidence_summary": "Article describes real-world contract review mechanics and multi-team tool evaluation.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    },
+    {
+      "title": "Contract review benchmark dataset",
+      "organization_or_project": "Stanford ContractNLI",
+      "source_id": "contractNli",
+      "evidence_url": "https://stanfordnlp.github.io/contract-nli/",
+      "source_type": "dataset",
+      "evidence_summary": "Dataset frames contract review as document-level inference over contract text.",
+      "pm_read": "Real enough for product evidence, but the assistant must still cite user files or runtime tool outputs before making customer-specific claims."
+    }
+  ],
+  "usage_patterns": [
+    {
+      "pattern": "Evidence-first intake",
+      "required_input": "User-provided files, structured data, or a verified grounded source path.",
+      "output": "A missing-info checklist before any claim that depends on unavailable data.",
+      "evidence_url": "https://www.axiomlaw.com/blog/ai-contract-review-and-analysis-what-legal-teams-need-to-know"
+    },
+    {
+      "pattern": "Structured artifact generation",
+      "required_input": "Explicit task parameters and domain constraints.",
+      "output": "Editable file, report, table, CAD artifact, or review matrix with source traceability.",
+      "evidence_url": "https://github.com/topics/contract-analysis"
+    },
+    {
+      "pattern": "Human review gate",
+      "required_input": "Generated output and the source evidence used to create it.",
+      "output": "PM-safe status: completed, estimate_only, review_completed_not_formal_approval, blocked, or missing.",
+      "evidence_url": "https://stanfordnlp.github.io/contract-nli/"
+    }
+  ],
+  "delivery_fit": {
+    "current_platform_path": "Works on local files with explicit citation to source positions; legal advice and portal submission stay blocked.",
+    "has_current_platform_path": true,
+    "acceptance_task": "Draft a proposal from local RFP/customer notes and cite source sections.",
+    "blocked_when": [
+      "Not a licensed legal opinion.",
+      "Needs source documents and approved playbooks for strong recommendations."
+    ]
+  },
+  "capability_gaps": [
+    "Not a licensed legal opinion.",
+    "Needs source documents and approved playbooks for strong recommendations."
+  ],
+  "evidence_urls": [
+    "https://www.axiomlaw.com/blog/ai-contract-review-and-analysis-what-legal-teams-need-to-know",
+    "https://github.com/topics/contract-analysis",
+    "https://stanfordnlp.github.io/contract-nli/",
+    "https://deeprfp.com/",
+    "https://www.inventive.ai/",
+    "https://dreamai.io/automating-rfp-responseprocesseswith-ai-drivenmulti-agent-systems/",
+    "https://www.pandadoc.com/blog/ai-rfp-response/",
+    "https://www.applied-ai.com/open-source/enterprise-agents/legal-extraction/",
+    "https://www.legalfly.com/post/generative-ai-legal-teams"
+  ],
+  "evidence_source_ids": [
+    "axiomContractReview",
+    "githubContractAnalysis",
+    "contractNli",
+    "deepRfp",
+    "inventiveAi",
+    "dreamAiRfpCase",
+    "hsoRfpCase",
+    "appliedAiLegalExtraction",
+    "legalFlyLegalAi"
+  ],
+  "pm_decision": "PARTIAL: solution-proposal-agent has real market/use evidence, but production delivery depends on user files, local tools, or domain data that must be verified per job."
+}

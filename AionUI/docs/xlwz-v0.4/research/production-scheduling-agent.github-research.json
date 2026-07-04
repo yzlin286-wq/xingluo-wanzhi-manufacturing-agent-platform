@@ -1,0 +1,52 @@
+{
+  "id": "production-scheduling-agent",
+  "research_status": "pass",
+  "searched_at": "2026-07-03T07:13:39.142Z",
+  "queries": [
+    "Google OR-Tools flexible job shop scheduling",
+    "PyJobShop production scheduling github",
+    "constraint programming manufacturing scheduling"
+  ],
+  "selected_repositories": [
+    {
+      "repo": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "commit": "98c165af62df62b3056c2ee0fca66b24e79097cb",
+      "license": "Apache-2.0",
+      "stars": 13715,
+      "last_activity": "2026-07-02",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    },
+    {
+      "repo": "PyJobShop/PyJobShop",
+      "url": "https://github.com/PyJobShop/PyJobShop",
+      "commit": "20d51abc40c11d32880898f038c4addc1e6e77c5",
+      "license": "MIT",
+      "stars": 142,
+      "last_activity": "2026-06-30",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    }
+  ],
+  "rejected_repositories": [
+    {
+      "repo": "frappe/erpnext",
+      "reason": "reference only; no copied code"
+    }
+  ],
+  "implementation_decision": "adapt",
+  "blockers": []
+}

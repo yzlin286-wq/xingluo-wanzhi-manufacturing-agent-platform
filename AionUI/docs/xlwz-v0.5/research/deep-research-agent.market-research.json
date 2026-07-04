@@ -1,0 +1,26 @@
+{
+  "research_status": "pass",
+  "agent_id": "deep-research-agent",
+  "buyer_persona": "战略分析师、咨询顾问、投研人员、产品经理",
+  "willingness_to_pay": "medium",
+  "market_maturity": "medium",
+  "platform_maturity": "adapter",
+  "runtime_policy": [
+    "Use only the configured real LLM provider plus local files, Office skills, CAD Generator, SolidWorks MCP, and existing AionCore objects.",
+    "Do not call Tavily, Brave, Azure OCR, Google Document AI, Odoo, ERPNext, QuickBooks, Xero, or similar external SaaS APIs at runtime unless a future explicit adapter is configured and verified.",
+    "When the configured LLM or local tools cannot prove a claim, output blocked or missing with evidence instead of fabricating data."
+  ],
+  "outputs": [
+    "deep-research-report.md",
+    "source-map.json",
+    "evidence-table.xlsx"
+  ],
+  "blocked_conditions": [
+    "llm_provider_missing",
+    "grounding_missing_for_current_news_prices_policy_or_market_data"
+  ],
+  "official_sources": [
+    "https://developers.openai.com/api/docs/guides/tools-web-search",
+    "https://ai.google.dev/gemini-api/docs/google-search"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "andresrodriguez55/knowledge-base;hkuds/rag-anything",
+  "url": "https://github.com/andresrodriguez55/knowledge-base;https://github.com/HKUDS/RAG-Anything",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/knowledge-qa-agent.md",
+  "commit": "e21c9a29257c12f19e2a013fe31866d681332b86;32eef6ecc2cc9d84befe9fa042b0559b2a862901",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "a3e369e069d8157f5eab67e49bc6d038fa5ec9d69ae55f8ba78386e054c94436",
+  "license": "Apache-2.0;MIT",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

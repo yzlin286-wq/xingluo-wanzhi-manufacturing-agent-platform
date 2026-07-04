@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "frappe/erpnext;google/or-tools",
+  "url": "https://github.com/frappe/erpnext;https://github.com/google/or-tools",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/management-dashboard-agent.md",
+  "commit": "ecc8ec672bab513619ae35cdb7dde49b264cc722;98c165af62df62b3056c2ee0fca66b24e79097cb",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "01082ff4ae7d56e7e62dae40d3acc67d7dfe07f4c752644756f925f6cef0bbd4",
+  "license": "GPL-3.0;Apache-2.0",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

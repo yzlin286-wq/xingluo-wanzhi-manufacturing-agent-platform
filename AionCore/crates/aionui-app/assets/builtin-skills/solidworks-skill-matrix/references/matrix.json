@@ -1,0 +1,32 @@
+{
+  "package": "solidworks-skill-matrix-aion-builtin",
+  "foundation_skills": [
+    "solidworks-automation",
+    "solidworks-3d-to-2d",
+    "sw-designer"
+  ],
+  "matrix_skills": [
+    "solidworks-skill-matrix",
+    "solidworks-session-mcp",
+    "solidworks-part-modeling",
+    "solidworks-parametric-parts",
+    "solidworks-assembly-mates",
+    "solidworks-drawing-3d-to-2d",
+    "solidworks-export-review",
+    "solidworks-motion-study",
+    "solidworks-threaded-holes",
+    "solidworks-cnc-fillet-chamfer",
+    "solidworks-vibecad-planner",
+    "solidworks-api-safety"
+  ],
+  "no_fallback": true,
+  "execution_foundation": "solidworks-automation Python COM wrappers and MCP server",
+  "heads": {
+    "solidworks-automation": null,
+    "solidworks-3d-to-2d": null,
+    "sw-designer": null,
+    "solidworks-api-skill": "875429a339878bab9db730095a38cb46401b838f",
+    "solidworks-parametric-skill": "dcd579ae0f073d39944a122b2cf97e0cf611bf7d",
+    "SolidworksMCP-TS": "c50ba5867f1d1632a5f6857a2b4aa5ad9b1838b7"
+  }
+}

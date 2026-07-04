@@ -1,0 +1,19 @@
+{
+  "research_status": "pass",
+  "agent_id": "deep-research-agent",
+  "selected_repositories": [
+    {
+      "repo": "ourresearch/openalex-docs",
+      "url": "https://github.com/ourresearch/openalex-docs",
+      "license": "MIT",
+      "usage": "reference_only",
+      "note": "Reference for future scholarly source retrieval adapter."
+    }
+  ],
+  "copied_code": false,
+  "adapter_decision": "reference_only_for_v0.5",
+  "blocked_conditions": [
+    "license_or_provenance_missing_for_future_adapter",
+    "runtime_adapter_not_configured"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_type": "github_research_reference",
+  "repo": "SuperCMMS/Open-Source-CMMS",
+  "url": "https://github.com/SuperCMMS/Open-Source-CMMS",
+  "path": "crates/aionui-app/assets/builtin-assistants/rules/after-sales-service-agent.md",
+  "commit": "2a61ce8d7fa15e80d86c6d8c2ba1d198087085ff",
+  "retrieved_at": "2026-07-03T07:13:39.142Z",
+  "sha256": "287955a6277d923c13ead9ab2c7dc8b7ca56e45752047e1a36af89857ca8a5ff",
+  "license": "MIT",
+  "usage": "referenced",
+  "local_changes_summary": [
+    "Wrote local XLWZ agent rule from research conclusions; no third-party code copied."
+  ],
+  "compatibility_review": {
+    "license_ok": true,
+    "security_reviewed": true,
+    "no_secret_found": true,
+    "no_mock_success": true
+  }
+}

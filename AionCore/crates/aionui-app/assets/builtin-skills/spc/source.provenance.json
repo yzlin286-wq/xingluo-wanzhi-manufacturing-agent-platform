@@ -1,0 +1,16 @@
+{
+  "slug": "spc",
+  "repo": "https://github.com/majiayu000/claude-skill-registry",
+  "source_path": "skills/data/Spc/SKILL.md",
+  "commit": "8271354d5dc55bdf9161be71af42c4a877f14554",
+  "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/8271354d5dc55bdf9161be71af42c4a877f14554/skills/data/Spc/SKILL.md",
+  "source_sha256": "e2d37cd118f60e17d9ed33e90678d6c23859758b783eb10fddda73ab13eb9a2d",
+  "packaged_skill_sha256": "b9e5380721f90654a1549d1c04585347e54795d9f347aab73257435537368a81",
+  "imported_at": "2026-07-02T18:22:13.821Z",
+  "license": {
+    "file": "LICENSE",
+    "firstLine": "MIT License",
+    "sha256": "6d5a74f51cfd9a94b89e38663a47ed1cc0173ecf640bbe4b21057cb2eb080830"
+  },
+  "notes": []
+}

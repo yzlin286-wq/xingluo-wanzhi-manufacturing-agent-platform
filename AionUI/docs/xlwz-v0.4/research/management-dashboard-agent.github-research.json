@@ -1,0 +1,52 @@
+{
+  "id": "management-dashboard-agent",
+  "research_status": "pass",
+  "searched_at": "2026-07-03T07:13:39.142Z",
+  "queries": [
+    "manufacturing KPI dashboard github",
+    "MES dashboard OEE github",
+    "production reporting open source"
+  ],
+  "selected_repositories": [
+    {
+      "repo": "frappe/erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "commit": "ecc8ec672bab513619ae35cdb7dde49b264cc722",
+      "license": "GPL-3.0",
+      "stars": 36484,
+      "last_activity": "2026-07-03",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "medium",
+      "usage": "referenced_only"
+    },
+    {
+      "repo": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "commit": "98c165af62df62b3056c2ee0fca66b24e79097cb",
+      "license": "Apache-2.0",
+      "stars": 13715,
+      "last_activity": "2026-07-02",
+      "reused_for": [
+        "data_model",
+        "workflow",
+        "validation",
+        "tests"
+      ],
+      "risk": "low",
+      "usage": "referenced_or_adaptable"
+    }
+  ],
+  "rejected_repositories": [
+    {
+      "repo": "industrial-edge/Performance-Insight-OEE-Dashboard",
+      "reason": "rejected for reuse because license is not asserted; reference only for dashboard vocabulary"
+    }
+  ],
+  "implementation_decision": "adapt",
+  "blockers": []
+}

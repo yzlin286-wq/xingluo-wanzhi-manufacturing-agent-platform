@@ -1,0 +1,27 @@
+{
+  "research_status": "pass",
+  "agent_id": "procurement-compare-agent",
+  "buyer_persona": "采购经理、老板、供应链负责人",
+  "willingness_to_pay": "high",
+  "market_maturity": "high",
+  "platform_maturity": "adapter",
+  "runtime_policy": [
+    "Use only the configured real LLM provider plus local files, Office skills, CAD Generator, SolidWorks MCP, and existing AionCore objects.",
+    "Do not call Tavily, Brave, Azure OCR, Google Document AI, Odoo, ERPNext, QuickBooks, Xero, or similar external SaaS APIs at runtime unless a future explicit adapter is configured and verified.",
+    "When the configured LLM or local tools cannot prove a claim, output blocked or missing with evidence instead of fabricating data."
+  ],
+  "outputs": [
+    "procurement-comparison.xlsx",
+    "supplier-risk-report.md",
+    "purchase-recommendation.md",
+    "procurement-evidence.json"
+  ],
+  "blocked_conditions": [
+    "llm_provider_missing",
+    "no_real_quote_data_for_price_comparison",
+    "file_parse_failed"
+  ],
+  "official_sources": [
+    "https://www.odoo.com/documentation/19.0/developer/reference/external_api.html"
+  ]
+}

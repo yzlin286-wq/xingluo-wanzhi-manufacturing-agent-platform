@@ -1,0 +1,7 @@
+interface:
+  display_name: "SolidWorks 3D to 2D"
+  short_description: "Operate SolidWorks and convert 3D CAD to drawings"
+  default_prompt: "Use $solidworks-3d-to-2d to convert this SolidWorks 3D model into a validated GB metric drawing with PDF/DXF outputs."
+
+policy:
+  allow_implicit_invocation: true
